@@ -2,15 +2,17 @@
 const {albums,songs}=window.SOSA_DATA;
 const app=document.getElementById("app"), sidebar=document.getElementById("sidebar");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const norm=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const norm=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9\u4e00-\u9fff]+/g," ").trim();
+const songAliases={"duerme negrita":"duerme-negrito","duerme negrito":"duerme-negrito"};
+function findSong(title){const n=norm(title);return songs.find(x=>norm(x.es)===n)||songs.find(x=>x.id===songAliases[n]);}
 const typeName={studio:"录音室专辑",live:"现场专辑",ep:"EP",compilation:"精选辑"};
 const featured=albums.find(a=>a.id==="mercedes-sosa-en-argentina-1982");
 function cover(a,cls="cover"){return `<div class="${cls} g${a.hue}" aria-hidden="true"><div class="yr">${a.year} · ${esc(typeName[a.type])}</div><div class="es">${esc(a.title)}</div><div class="cn">${esc(a.cn)}</div></div>`}
 function trackList(a){
   if(!a.tracks.length)return `<div class="note">曲目单待补充：启动包未收录本张专辑的完整曲目，本站不凭空补齐。${a.note?esc(a.note):""}</div>`;
   return `<ol class="tracks">${a.tracks.map(t=>{
-    const s=songs.find(x=>norm(x.es)===norm(t.es)||norm(x.es)===norm(t.es.replace(",","")));
-    const name=s?`<a href="#/song/${s.id}">${esc(t.es)}</a>`:esc(t.es);
+    const s=findSong(t.es);
+    const name=s?`<a href="#/song/${s.id}">${esc(t.es)}</a> <span class="badge">必听 ${s.rank} · 深度解读</span>`:esc(t.es);
     return `<li>${name}${t.cn?` <span class="muted">（${esc(t.cn)}）</span>`:""}${t.note?` <span class="muted">— ${esc(t.note)}</span>`:""}</li>`}).join("")}</ol>`;
 }
 function albumCard(a){return `<a class="card" href="#/album/${a.id}">${cover(a)}<div class="meta"><strong>${esc(a.cn)}</strong><br><span class="muted">${a.year} · ${esc(a.label)}${a.tracks.length?` · ${a.tracks.length} 首`:""}</span></div></a>`}
@@ -29,7 +31,7 @@ function home(){
   return `<p class="tag">Mercedes Sosa · 1935–2009</p>
   <h1>拉丁美洲的良心</h1>
   <p class="lede">梅赛德斯·索萨（Haydée Mercedes Sosa），阿根廷民谣歌后，人称“La Negra”。一把深沉的女低音，唱出了整个拉丁美洲底层人民的声音——“无声者的声音”“拉丁美洲的良心”。</p>
-  <p>她在中文世界里几乎没有系统的介绍。这个档案从专辑、曲目和中文解读开始，为中国读者搭一座桥。受版权保护的歌曲不刊完整歌词，只给一句话与中文解读。</p>
+  <p>她在中文世界里几乎没有系统的介绍。这个档案从专辑、曲目和中文解读开始，为中国读者搭一座桥。受版权保护的歌曲不刊完整歌词：每首必听给一句话概括、深度解读、关键句短引，并附经核实的原歌词外链。</p>
   <p><a href="#/about">关于她</a> · <a href="#/timeline">时间线</a> · <a href="#/movement">什么是新歌运动</a> · <a href="#/playlist">先听这30首</a></p>
   <h2>首页主打 · 回归之夜</h2>
   <div class="hero">${cover(featured)}<div>
@@ -50,14 +52,27 @@ function albumPage(a){
   ${a.intro?`<p>${esc(a.intro)}</p>`:""}${a.note?`<p class="note">${esc(a.note)}</p>`:""}
   </div></div><h2>曲目${a.tracks.length?`（${a.tracks.length}首）`:""}</h2>${trackList(a)}`;
 }
+function paragraphs(text){return String(text||"").split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p.trim())}</p>`).join("")}
 function songPage(s){
+  const prev=songs.find(x=>x.rank===s.rank-1), next=songs.find(x=>x.rank===s.rank+1);
+  const lyrics=s.lyricsUrl
+    ? `<p><a class="lyrics-btn" href="${esc(s.lyricsUrl)}" target="_blank" rel="noopener noreferrer">读原歌词（西班牙语）↗</a> <span class="muted">来源：${esc(s.lyricsSource||"外部歌词站")}，在新窗口打开。本站不转载完整歌词。</span></p>`
+    : `<p class="note">原歌词链接：暂未找到可靠的原歌词页面，故不提供链接，以免误导。找到经核实的来源后补上。</p>`;
   return `<p><a href="#/playlist">← 必听歌单</a></p>
   <p class="tag">必听 ${s.rank} / 30</p>
   <h1>${esc(s.es)}</h1><p class="lede">${esc(s.cn)}</p>
-  <p><strong>词曲：</strong>${esc(s.author)}<br><strong>代表专辑／年份：</strong>${esc(s.album)}</p>
-  <h2>中文解读</h2><p>${esc(s.desc)}</p>
-  <h2>版权状态</h2><p class="note">${esc(s.copyright)}</p>
-  <p class="muted">本站对受版权保护的歌曲不刊载完整歌词与完整中文翻译。试听方式待核实中国平台收录情况后再定，本站不托管音频。</p>`;
+  <p class="one-line">${esc(s.desc)}</p>
+  <h2>深度解读</h2><div class="deep">${paragraphs(s.deep)||`<p>${esc(s.desc)}</p>`}</div>
+  ${s.keyLineEs?`<h2>关键句</h2><blockquote class="keyline"><p class="es-line">${esc(s.keyLineEs)}</p><p>${esc(s.keyLineCn||"")}</p></blockquote>`:""}
+  <h2>原歌词</h2>${lyrics}
+  <h2>档案信息</h2>
+  <dl class="meta-list">
+    <dt>词曲</dt><dd>${esc(s.author)}</dd>
+    <dt>代表专辑／年份</dt><dd>${esc(s.album)}</dd>
+    <dt>版权状态</dt><dd>${esc(s.copyright)}</dd>
+  </dl>
+  <p class="muted">本站对受版权保护的歌曲不刊载完整歌词与完整中文翻译，只作一句话概括、中文深度解读与关键句短引；原歌词请通过上方外链到来源站阅读。本站不托管音频。</p>
+  <nav class="song-nav">${prev?`<a href="#/song/${prev.id}">← ${prev.rank}. ${esc(prev.es)}</a>`:"<span></span>"}${next?`<a href="#/song/${next.id}">${next.rank}. ${esc(next.es)} →</a>`:"<span></span>"}</nav>`;
 }
 const pages={
 about:`<h1>关于她</h1>
@@ -85,8 +100,19 @@ movement:`<h1>新歌运动</h1>
 <p>这场运动的歌，唱土地、工人、流亡与尊严。索萨的声音把它们从小酒馆和广场，带进了歌剧院，也带到了整个西语世界。</p>`
 };
 function playlist(){
-  const tier=(title,list)=>`<h2>${title}</h2><ul class="songlist">${list.map(s=>`<li><a href="#/song/${s.id}"><strong>${esc(s.es)}</strong>（${esc(s.cn)}）</a><br><span class="muted">${esc(s.author)} · ${esc(s.album)}</span><br>${esc(s.desc)}</li>`).join("")}</ul>`;
-  return `<h1>必听歌单 · 核心30首</h1><p class="lede">为中国新听众分三层：先听5首，再听10首，然后深入15首。每首都有中文解读与版权状态；受版权保护的歌曲不刊完整歌词。</p>`
+  const item=s=>{
+    const firstDeep=String(s.deep||"").split(/\n\s*\n/)[0]||"";
+    const excerpt=firstDeep.length>110?firstDeep.slice(0,110)+"……":firstDeep;
+    return `<li>
+      <p class="song-head"><span class="rank">${s.rank}</span> <a href="#/song/${s.id}"><strong>${esc(s.es)}</strong>（${esc(s.cn)}）</a></p>
+      <p class="muted">${esc(s.author)} · ${esc(s.album)}</p>
+      <p>${esc(s.desc)}</p>
+      ${excerpt?`<p class="excerpt">${esc(excerpt)}</p>`:""}
+      ${s.keyLineEs?`<blockquote class="keyline small"><p class="es-line">${esc(s.keyLineEs)}</p><p>${esc(s.keyLineCn||"")}</p></blockquote>`:""}
+      <p class="song-links"><a href="#/song/${s.id}">深度解读 →</a>${s.lyricsUrl?` · <a href="${esc(s.lyricsUrl)}" target="_blank" rel="noopener noreferrer">原歌词（${esc(s.lyricsSource||"外链")}）↗</a>`:` · <span class="muted">原歌词链接暂缺</span>`}</p>
+    </li>`};
+  const tier=(title,list)=>`<h2>${title}</h2><ul class="songlist rich">${list.map(item).join("")}</ul>`;
+  return `<h1>必听歌单 · 核心30首</h1><p class="lede">为中国新听众分三层：先听5首，再听10首，然后深入15首。每首有一句话概括、350–600字深度解读、关键句短引与经核实的原歌词外链；受版权保护的歌曲本站不刊完整歌词。</p>`
    +tier("先听这5首",songs.slice(0,5))+tier("再听这10首",songs.slice(5,15))+tier("深入这15首",songs.slice(15,30));
 }
 function albumsPage(){
@@ -95,9 +121,9 @@ function albumsPage(){
 function searchPage(q){
   const n=norm(q.trim());
   const as=albums.filter(a=>norm([a.title,a.cn,a.year,a.label,a.intro,a.tracks.map(t=>t.es+" "+t.cn).join(" ")].join(" ")).includes(n));
-  const ss=songs.filter(s=>norm([s.es,s.cn,s.author,s.album,s.desc].join(" ")).includes(n));
+  const ss=songs.filter(s=>norm([s.es,s.cn,s.author,s.album,s.desc,s.deep,s.keyLineEs,s.keyLineCn].join(" ")).includes(n));
   return `<h1>搜索：${esc(q)}</h1><p class="muted">找到 ${ss.length} 首必听歌曲、${as.length} 张专辑。中文与西班牙语均可搜。</p>
-  ${ss.length?`<h2>歌曲</h2><ul class="songlist">${ss.map(s=>`<li><a href="#/song/${s.id}"><strong>${esc(s.es)}</strong>（${esc(s.cn)}）</a><br>${esc(s.desc)}</li>`).join("")}</ul>`:""}
+  ${ss.length?`<h2>歌曲</h2><ul class="songlist">${ss.map(s=>`<li><a href="#/song/${s.id}"><strong>${esc(s.es)}</strong>（${esc(s.cn)}）</a><br>${esc(s.desc)}${s.deep?`<br><span class="muted">${esc(String(s.deep).split(/\n\s*\n/)[0].slice(0,90))}……</span>`:""}</li>`).join("")}</ul>`:""}
   ${as.length?`<h2>专辑</h2><div class="grid">${as.map(albumCard).join("")}</div>`:""}
   ${!ss.length&&!as.length?`<p class="note">没有找到。试试“感谢生活”“蝉”“阿方西娜”或“Gracias”。</p>`:""}`;
 }

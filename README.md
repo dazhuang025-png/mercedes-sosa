@@ -6,7 +6,9 @@ Mercedes Sosa 中文档案站：非盈利歌迷站，面向中国读者的专辑
 
 - 专辑条目 56 个：录音室专辑表 35 张（1962–2015，见下方说明）、EP 2 张、现场专辑 12 张、精选辑 7 张。
 - 11 张重点专辑有完整曲目单（共 138 首曲目条目）。
-- 核心必听 30 首：西班牙语原名、中文译名、词曲作者、代表专辑／年份、中文解读、版权状态。
+- 核心必听 30 首（2026-12-11 深度升级）：每首有一句话概括、350–600 字中文深度解读（作者与创作背景、意象结构、历史语境、索萨版本、聆听要点）、关键句西语短引与中文译文、经逐页核实的原歌词外链（注明来源站，新窗口打开）、词曲作者、代表专辑／年份与版权状态。30 首均有核实歌词链接（Letras.com、Cancioneros.com 与阿根廷总统府官方站）。
+- 必听歌单页呈现每首的概括、深度解读节选与关键句；重点专辑曲目中与 30 首重合者链接到歌曲页并标注“必听 N · 深度解读”。
+- 搜索覆盖深度解读与关键句文本，中文与西班牙语均可搜。
 - 页面：首页（主打《Mercedes Sosa en Argentina》1982）、专辑页、歌曲页、关于她、时间线、新歌运动、必听歌单、全部专辑、搜索。
 - 哈希路由可分享：`#/album/mercedes-sosa-en-argentina-1982`、`#/song/gracias-a-la-vida`；刷新不会回到首页。
 - 搜索支持中文与西班牙语（如“感谢生活”“蝉”“阿方西娜”“Gracias”），西班牙语重音不敏感。
@@ -19,9 +21,9 @@ Mercedes Sosa 中文档案站：非盈利歌迷站，面向中国读者的专辑
 ## 版权口径
 
 - 非盈利个人歌迷站，与 Mercedes Sosa 本人、家属、基金会及唱片公司无关，不售商品、不投放广告。
-- 受版权保护的歌曲不刊载完整歌词与完整中文翻译，只作中文介绍、逐段大意与少量概括。
+- 受版权保护的歌曲不刊载完整歌词与完整中文翻译，只作一句话概括、中文深度解读与关键句短引（1–2 行）。原歌词通过外链到来源站阅读，本站不转载、不镜像歌词全文；链接来源口径见 `SOURCES.md`，逐首记录歌词链接、主要事实来源与存疑项。
 - 《Duerme, negrito》为传统民谣（Atahualpa Yupanqui 搜集整理），可给完整双语歌词；本站暂未刊载未经核实的歌词全文。
-- 《La arenosa》版权归属未核实，暂按版权曲处理。
+- 《La arenosa》词曲归属经 2026-12-11 核查已确认：Manuel José Castilla 作词、Gustavo “Cuchi” Leguizamón 作曲（1963），按版权曲处理。
 - 阿根廷国歌词曲为公共领域，索萨的录音仍受录音版权保护。
 - 本站不托管任何音频文件，不嵌 Apple／Spotify 播放器，不加 Shazam 链接。试听方式待核实网易云／QQ 音乐收录情况后再定。
 
@@ -34,13 +36,13 @@ Mercedes Sosa 中文档案站：非盈利歌迷站，面向中国读者的专辑
 5. 《Homenaje a Violeta Parra》第 7 首 “La cara” vs “La carta” 待复核。
 6. 《Canciones con Fundamento》《Vengo a Ofrecer Mi Corazón》为单源曲目单，建议以 Discogs 复核。
 7. 《Corazón Libre》16 首 vs 17 首（附赠曲）待以实体唱片为准。
-8. 《La arenosa》词曲归属未核实。
+8. 《La arenosa》词曲归属已于 2026-12-11 核实（Castilla / Leguizamón，1963），不再列为未核实。30 首深度解读的逐首存疑项见 `SOURCES.md`（如《El aparecido》《Los ejes de mi carreta》的索萨正式录音版本未核实）。
 9. 其余录音室专辑曲目单未收录，页面标注“曲目单待补充”，不凭空生成。
 10. 《Gracias a la vida》中文名“感谢生活”为暂译，非通行译名。
 
 ## 数据来源
 
-全部事实来自建站启动包 `sosa-starter-pack.md`（2026-12-11 核实），其来源包括英文维基百科 Mercedes Sosa 及相关专辑词条、FolkloreCLUB、Discogs、Qobuz、豆瓣《30 Años》页等，详见启动包第 8 节。中文译名为启动包所拟，非既有通用译名。
+专辑与曲目事实来自建站启动包 `sosa-starter-pack.md`（2026-12-11 核实），其来源包括英文维基百科 Mercedes Sosa 及相关专辑词条、FolkloreCLUB、Discogs、Qobuz、豆瓣《30 Años》页等。30 首必听的深度解读与原歌词链接为 2026-12-11 逐首联网核实后撰写，逐首来源与存疑项见 `SOURCES.md`；核实中纠正了启动包的若干说法（如《Cuando tenga la tierra》词曲分工、《Zona de promesas》写作对象与所属专辑、《El cosechero》为棉花而非甘蔗、《Chacarera del 55》之“55”为酒馆名、《La arenosa》词曲归属），歌曲页数据已同步修正。中文译名为本站所拟，非既有通用译名。
 
 ## 本地运行
 
@@ -71,3 +73,4 @@ python3 -m http.server 8000
 - `app.js` — 哈希路由、搜索、页面渲染
 - `vercel.json` — Vercel 静态托管配置
 - `README.md` — 本文件
+- `SOURCES.md` — 30 首歌词链接、主要事实来源与存疑项记录

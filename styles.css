@@ -42,3 +42,16 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:18px;font-si
 @media(max-width:820px){.layout{grid-template-columns:1fr}#navToggle{display:block}
 #sidebar{display:none;border-right:0;border-bottom:1px solid var(--line)}#sidebar.open{display:block}
 .hero{grid-template-columns:1fr}.cover{min-height:200px}#searchForm{margin-left:0;width:100%}#searchInput{flex:1}}
+.one-line{font-size:1.12rem;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:0 12px 12px 0;padding:14px 18px}
+.deep p{margin:1em 0;text-align:justify}
+.keyline{margin:18px 0;padding:16px 20px;background:#f7e6c8;border-left:4px solid var(--terra);border-radius:0 12px 12px 0}
+.keyline p{margin:.3em 0}.keyline .es-line{font-style:italic;font-size:1.08rem}
+.keyline.small{padding:10px 14px;margin:10px 0}
+.lyrics-btn{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;border-radius:999px;padding:9px 20px;font-weight:700}
+.lyrics-btn:hover{background:#8a3d21;text-decoration:none}
+.meta-list{display:grid;grid-template-columns:150px 1fr;gap:6px 16px}.meta-list dt{color:var(--muted)}.meta-list dd{margin:0}
+.song-nav{display:flex;justify-content:space-between;gap:16px;margin-top:36px;border-top:1px solid var(--line);padding-top:16px;flex-wrap:wrap}
+.badge{background:#ecd9ba;color:var(--terra);border-radius:999px;padding:0 8px;font-size:.8rem;white-space:nowrap}
+.songlist.rich li{padding:18px 20px}.song-head{font-size:1.08rem;margin:.2em 0}.rank{display:inline-block;min-width:1.8em;text-align:center;background:var(--terra);color:#fff;border-radius:999px;padding:1px 8px;font-size:.9rem}
+.excerpt{color:#5d4030}.song-links{margin-bottom:.2em}
+@media(max-width:560px){.meta-list{grid-template-columns:1fr}.meta-list dt{margin-top:8px}}
