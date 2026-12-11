@@ -1,0 +1,132 @@
+"use strict";
+const {albums,songs}=window.SOSA_DATA;
+const app=document.getElementById("app"), sidebar=document.getElementById("sidebar");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const typeName={studio:"录音室专辑",live:"现场专辑",ep:"EP",compilation:"精选辑"};
+const featured=albums.find(a=>a.id==="mercedes-sosa-en-argentina-1982");
+function cover(a,cls="cover"){return `<div class="${cls} g${a.hue}" aria-hidden="true"><div class="yr">${a.year} · ${esc(typeName[a.type])}</div><div class="es">${esc(a.title)}</div><div class="cn">${esc(a.cn)}</div></div>`}
+function trackList(a){
+  if(!a.tracks.length)return `<div class="note">曲目单待补充：启动包未收录本张专辑的完整曲目，本站不凭空补齐。${a.note?esc(a.note):""}</div>`;
+  return `<ol class="tracks">${a.tracks.map(t=>{
+    const s=songs.find(x=>norm(x.es)===norm(t.es)||norm(x.es)===norm(t.es.replace(",","")));
+    const name=s?`<a href="#/song/${s.id}">${esc(t.es)}</a>`:esc(t.es);
+    return `<li>${name}${t.cn?` <span class="muted">（${esc(t.cn)}）</span>`:""}${t.note?` <span class="muted">— ${esc(t.note)}</span>`:""}</li>`}).join("")}</ol>`;
+}
+function albumCard(a){return `<a class="card" href="#/album/${a.id}">${cover(a)}<div class="meta"><strong>${esc(a.cn)}</strong><br><span class="muted">${a.year} · ${esc(a.label)}${a.tracks.length?` · ${a.tracks.length} 首`:""}</span></div></a>`}
+function buildNav(){
+  const decades=[1960,1970,1980,1990,2000,2010,2020];
+  let h=`<h3>档案</h3><a href="#/">首页</a><a href="#/about">关于她</a><a href="#/timeline">时间线</a><a href="#/movement">新歌运动</a><a href="#/playlist">必听歌单（30首）</a><a href="#/albums">全部专辑</a>`;
+  for(const d of decades){
+    const list=albums.filter(a=>Math.floor(a.year/10)*10===d).sort((x,y)=>x.year-y.year);
+    if(!list.length)continue;
+    h+=`<h3>${d}s</h3>`+list.map(a=>`<a href="#/album/${a.id}" data-id="${a.id}"><span class="yr">${a.year}</span>${esc(a.title)}</a>`).join("");
+  }
+  sidebar.innerHTML=h;
+}
+function home(){
+  const key=albums.filter(a=>a.tracks.length);
+  return `<p class="tag">Mercedes Sosa · 1935–2009</p>
+  <h1>拉丁美洲的良心</h1>
+  <p class="lede">梅赛德斯·索萨（Haydée Mercedes Sosa），阿根廷民谣歌后，人称“La Negra”。一把深沉的女低音，唱出了整个拉丁美洲底层人民的声音——“无声者的声音”“拉丁美洲的良心”。</p>
+  <p>她在中文世界里几乎没有系统的介绍。这个档案从专辑、曲目和中文解读开始，为中国读者搭一座桥。受版权保护的歌曲不刊完整歌词，只给一句话与中文解读。</p>
+  <p><a href="#/about">关于她</a> · <a href="#/timeline">时间线</a> · <a href="#/movement">什么是新歌运动</a> · <a href="#/playlist">先听这30首</a></p>
+  <h2>首页主打 · 回归之夜</h2>
+  <div class="hero">${cover(featured)}<div>
+    <h3><a href="#/album/${featured.id}">${esc(featured.title)}（${esc(featured.cn)}，1982）</a></h3>
+    <p>${esc(featured.intro)}</p><p class="muted">${esc(featured.label)} · 现场双张 · 20首</p>
+  </div></div>
+  ${trackList(featured)}
+  <h2>重点专辑（有完整曲目）</h2><div class="grid">${key.map(albumCard).join("")}</div>
+  <h2>西班牙语发音小提示</h2>
+  <p><strong>ll</strong> 多读作近似“y”或“j”；<strong>ñ</strong> 读作“尼亚”一类的鼻音；<strong>j</strong> 是喉部摩擦音，近似汉语拼音的“h”但更重；<strong>c</strong> 在 e、i 前在拉美多读作“s”。歌名里的重音符号标示重读位置，如 <em>Corazón</em> 重音在最后一音节。</p>
+  <div class="note">试听：本站不托管音频。网易云／QQ音乐是否收录索萨的歌，站外无法核实（未核实），须在 App 内搜索确认后再决定外链试听方式。</div>`;
+}
+function albumPage(a){
+  return `<p><a href="#/albums">← 全部专辑</a></p><div class="hero">${cover(a)}<div>
+  <p class="tag">${esc(typeName[a.type])}</p>${a.tag?`<p class="tag">${esc(a.tag)}</p>`:""}
+  <h1>${esc(a.title)}</h1><p class="lede">${esc(a.cn)}</p>
+  <p class="muted">${a.year} · 厂牌：${esc(a.label)}</p>
+  ${a.intro?`<p>${esc(a.intro)}</p>`:""}${a.note?`<p class="note">${esc(a.note)}</p>`:""}
+  </div></div><h2>曲目${a.tracks.length?`（${a.tracks.length}首）`:""}</h2>${trackList(a)}`;
+}
+function songPage(s){
+  return `<p><a href="#/playlist">← 必听歌单</a></p>
+  <p class="tag">必听 ${s.rank} / 30</p>
+  <h1>${esc(s.es)}</h1><p class="lede">${esc(s.cn)}</p>
+  <p><strong>词曲：</strong>${esc(s.author)}<br><strong>代表专辑／年份：</strong>${esc(s.album)}</p>
+  <h2>中文解读</h2><p>${esc(s.desc)}</p>
+  <h2>版权状态</h2><p class="note">${esc(s.copyright)}</p>
+  <p class="muted">本站对受版权保护的歌曲不刊载完整歌词与完整中文翻译。试听方式待核实中国平台收录情况后再定，本站不托管音频。</p>`;
+}
+const pages={
+about:`<h1>关于她</h1>
+<p>梅赛德斯·索萨（Haydée Mercedes Sosa，1935年7月9日—2009年10月4日），阿根廷民谣歌后，人称“La Negra”（黑姑娘），以纪念她的迪亚吉塔（Diaguita）原住民血统。1950年，15岁的她在图库曼地方电台歌唱比赛中获胜出道；1965年在科斯金（Cosquín）全国民谣节上一鸣惊人。</p>
+<p>她是阿根廷 nuevo cancionero（新歌本运动）的核心人物，拉美 nueva canción（新歌运动）的旗帜——一把深沉的女低音，唱出了整个拉丁美洲底层人民的声音，被称为“无声者的声音”“拉丁美洲的良心”。</p>
+<p>1976年军政府上台后她屡遭死亡威胁；1979年在拉普拉塔的一场音乐会上被当场逮捕（全场观众一同被捕，国际施压后获释），随后被禁演，流亡巴黎、马德里；1982年2月回国，在布宜诺斯艾利斯歌剧院（Teatro Ópera）连演数场，成为民主回归前夜的象征。</p>
+<p>她一生录制约40张录音室专辑，六获拉丁格莱美奖（含2004年终身成就奖），1995年获阿根廷科内克斯钻石奖，2009年10月4日病逝于布宜诺斯艾利斯，享年74岁，全国哀悼三日。2019年谷歌涂鸦纪念她；2023年《滚石》评选她为史上200位最伟大歌手第160位。</p>
+<h2>与琼·贝兹的交集</h2><p>两人是跨越美洲的民谣姐妹。贝兹曾说，被索萨的歌声感动得跪下来吻她的脚。索萨也多次翻唱、传播贝兹的歌。</p>`,
+timeline:`<h1>时间线</h1><ul class="timeline">
+<li><strong>1935</strong> 生于图库曼</li><li><strong>1950</strong> 15岁在图库曼地方电台歌唱比赛中获胜出道</li>
+<li><strong>1959／1962</strong> 首张专辑《La Voz de la Zafra》录制／发行</li><li><strong>1965</strong> 科斯金全国民谣节一鸣惊人；《Canciones con Fundamento》</li>
+<li><strong>1969</strong> 《Mujeres Argentinas》</li><li><strong>1971</strong> 《Homenaje a Violeta Parra》，《Gracias a la vida》</li>
+<li><strong>1976</strong> 军政府上台</li><li><strong>1979</strong> 拉普拉塔音乐会上被当场逮捕，随后流亡巴黎、马德里</li>
+<li><strong>1982年2月</strong> 回国，布宜诺斯艾利斯歌剧院连演数场</li>
+<li><strong>1994</strong> 梵蒂冈西斯廷教堂（启动包时间线条目）</li>
+<li><strong>2002</strong> 卡内基音乐厅与罗马斗兽场（启动包时间线条目）</li>
+<li><strong>2009</strong> 《Cantora 1》《Cantora 2》</li><li><strong>2009年10月4日</strong> 病逝于布宜诺斯艾利斯，全国哀悼三日</li></ul>`,
+movement:`<h1>新歌运动</h1>
+<p>要读懂索萨一半的歌，先要认识几个名字：阿根廷的 <strong>nuevo cancionero（新歌本运动）</strong> 与拉美的 <strong>nueva canción（新歌运动）</strong>，主张民谣不只是怀旧娱乐，而是为沉默者发声——她1966年专辑的标题就是宣言：《Yo No Canto por Cantar》（我歌唱不是为歌唱）。</p>
+<h2>几位关键人物</h2>
+<p><strong>Violeta Parra（薇欧蕾塔·帕拉）</strong>：智利民谣之母，《Gracias a la vida》《Volver a los 17》的作者；索萨1971年整张专辑向她致敬。</p>
+<p><strong>Atahualpa Yupanqui（阿塔瓦尔帕·尤潘基）</strong>：阿根廷民谣巨匠，《Los hermanos》的作者，也是传统摇篮曲《Duerme, negrito》的搜集整理者。</p>
+<p><strong>Ariel Ramírez（阿里尔·拉米雷斯）与 Félix Luna（费利克斯·卢纳）</strong>：与索萨合作《Mujeres Argentinas》《Cantata Sudamericana》；拉米雷斯也是《Misa Criolla》的作曲者。</p>
+<p><strong>Víctor Jara（维克托·哈拉）</strong>：智利歌手，《Te recuerdo, Amanda》的作者，1973年政变后遇害。</p>
+<p>这场运动的歌，唱土地、工人、流亡与尊严。索萨的声音把它们从小酒馆和广场，带进了歌剧院，也带到了整个西语世界。</p>`
+};
+function playlist(){
+  const tier=(title,list)=>`<h2>${title}</h2><ul class="songlist">${list.map(s=>`<li><a href="#/song/${s.id}"><strong>${esc(s.es)}</strong>（${esc(s.cn)}）</a><br><span class="muted">${esc(s.author)} · ${esc(s.album)}</span><br>${esc(s.desc)}</li>`).join("")}</ul>`;
+  return `<h1>必听歌单 · 核心30首</h1><p class="lede">为中国新听众分三层：先听5首，再听10首，然后深入15首。每首都有中文解读与版权状态；受版权保护的歌曲不刊完整歌词。</p>`
+   +tier("先听这5首",songs.slice(0,5))+tier("再听这10首",songs.slice(5,15))+tier("深入这15首",songs.slice(15,30));
+}
+function albumsPage(){
+  return `<h1>全部专辑</h1><p class="lede">录音室专辑表（启动包表格实列35张，1962–2015；启动包正文称“38张”，与表格不一致，本站以表格为准并在此注明）、EP、现场专辑与精选辑，共${albums.length}个条目。重点专辑有完整曲目，其余曲目单待补充，不凭空补齐。</p><div class="grid">${albums.map(albumCard).join("")}</div>`;
+}
+function searchPage(q){
+  const n=norm(q.trim());
+  const as=albums.filter(a=>norm([a.title,a.cn,a.year,a.label,a.intro,a.tracks.map(t=>t.es+" "+t.cn).join(" ")].join(" ")).includes(n));
+  const ss=songs.filter(s=>norm([s.es,s.cn,s.author,s.album,s.desc].join(" ")).includes(n));
+  return `<h1>搜索：${esc(q)}</h1><p class="muted">找到 ${ss.length} 首必听歌曲、${as.length} 张专辑。中文与西班牙语均可搜。</p>
+  ${ss.length?`<h2>歌曲</h2><ul class="songlist">${ss.map(s=>`<li><a href="#/song/${s.id}"><strong>${esc(s.es)}</strong>（${esc(s.cn)}）</a><br>${esc(s.desc)}</li>`).join("")}</ul>`:""}
+  ${as.length?`<h2>专辑</h2><div class="grid">${as.map(albumCard).join("")}</div>`:""}
+  ${!ss.length&&!as.length?`<p class="note">没有找到。试试“感谢生活”“蝉”“阿方西娜”或“Gracias”。</p>`:""}`;
+}
+function route(){
+  const hash=location.hash||"#/";
+  const parts=hash.replace(/^#\//,"").split("/").map(decodeURIComponent);
+  let html,title="拉丁美洲的良心 · 梅赛德斯·索萨档案";
+  if(parts[0]===""||parts[0]===undefined){html=home()}
+  else if(parts[0]==="album"){const a=albums.find(x=>x.id===parts[1]);html=a?albumPage(a):`<h1>没有找到这张专辑</h1><p><a href="#/albums">看全部专辑</a></p>`;if(a)title=`${a.title}（${a.cn}）| 梅赛德斯·索萨档案`}
+  else if(parts[0]==="song"){const s=songs.find(x=>x.id===parts[1]);html=s?songPage(s):`<h1>没有找到这首歌</h1><p><a href="#/playlist">看必听歌单</a></p>`;if(s)title=`${s.es}（${s.cn}）| 梅赛德斯·索萨档案`}
+  else if(parts[0]==="search"){html=searchPage(parts.slice(1).join("/")||"")}
+  else if(parts[0]==="playlist"){html=playlist()}
+  else if(parts[0]==="albums"){html=albumsPage()}
+  else if(pages[parts[0]]){html=pages[parts[0]]}
+  else{html=`<h1>页面不存在</h1><p><a href="#/">回首页</a></p>`}
+  app.innerHTML=html;document.title=title;
+  document.querySelectorAll("#sidebar a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")===hash));
+  sidebar.classList.remove("open");
+  document.getElementById("navToggle").setAttribute("aria-expanded","false");
+  window.scrollTo(0,0);
+}
+buildNav();
+document.getElementById("searchForm").addEventListener("submit",e=>{
+  e.preventDefault();const q=document.getElementById("searchInput").value.trim();
+  if(q)location.hash="#/search/"+encodeURIComponent(q);
+});
+document.getElementById("navToggle").addEventListener("click",()=>{
+  const open=sidebar.classList.toggle("open");
+  document.getElementById("navToggle").setAttribute("aria-expanded",String(open));
+});
+window.addEventListener("hashchange",route);
+route();
