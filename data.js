@@ -4,39 +4,21 @@ window.SOSA_DATA={
    "id": "la-voz-de-la-zafra-1962",
    "year": 1962,
    "title": "La Voz de la Zafra",
-   "cn": "收获之声",
-   "label": "RCA",
+   "cn": "甘蔗收获之声",
+   "label": "RCA Victor Argentina",
    "type": "studio",
-   "note": "录于1959年、1962年发行，个别资料写作1959年。",
+   "note": "FolkloreCLUB与Cancioneros标1959年，英维基人物页称1959年录制；专辑页与西语资料作1961年录、1962年发，Discogs原版LP亦为1962年，故取1962。第3首有 Jangadero / Canción del jangadero 异写，第7首有 Nocturna / La nocturna 异写。厂牌细化为 RCA Victor Argentina，原版编号 LXA-7009。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 0
-  },
-  {
-   "id": "canciones-con-fundamento-1965",
-   "year": 1965,
-   "title": "Canciones con Fundamento",
-   "cn": "有根之歌",
-   "label": "El Grillo",
-   "type": "studio",
-   "note": "",
-   "tag": "出道宣言",
-   "intro": "新歌本运动的起点：收录阿根廷各地民谣，确立了她“唱人民的歌”的路线。单源核实（FolkloreCLUB），请谨慎使用；个别曲目在不同专辑有重录。",
+   "intro": "索萨的录音室首作，1961年录制、1962年由RCA Victor阿根廷发行，zafra指她故乡图库曼的甘蔗收获。十二首里八首出自丈夫奥斯卡·马图斯与诗人阿曼多·特哈达·戈麦斯之手，《甘蔗女工》《谦卑者的桑巴》《夜歌》已显出后来新歌本运动的雏形。唱片当时几乎没有宣传，销量平平，却是理解她从地方民谣走向拉美新歌的起点，后曾以《梅赛德斯·索萨演唱》之名再版。",
    "tracks": [
     {
-     "es": "Chacarera del 55",
-     "cn": "55年恰卡雷拉",
+     "es": "Los hombres del río",
+     "cn": "河上的人",
      "note": ""
     },
     {
-     "es": "El cachapecero",
-     "cn": "卡查佩塞罗",
-     "note": ""
-    },
-    {
-     "es": "El cosechero",
-     "cn": "收割者",
+     "es": "Recuerdos del Paraguay",
+     "cn": "巴拉圭的回忆",
      "note": ""
     },
     {
@@ -45,19 +27,78 @@ window.SOSA_DATA={
      "note": ""
     },
     {
-     "es": "El viento duende",
-     "cn": "精灵之风",
+     "es": "La zafrera",
+     "cn": "甘蔗女工",
      "note": ""
     },
     {
-     "es": "Ky Chororo",
-     "cn": "基·乔罗罗",
+     "es": "El río y tú",
+     "cn": "河流与你",
+     "note": ""
+    },
+    {
+     "es": "Tropero padre",
+     "cn": "赶牲口的父亲",
+     "note": ""
+    },
+    {
+     "es": "Nocturna",
+     "cn": "夜歌",
+     "note": ""
+    },
+    {
+     "es": "El indio muerto",
+     "cn": "死去的印第安人",
      "note": ""
     },
     {
      "es": "La de los humildes",
-     "cn": "谦卑之人的歌",
+     "cn": "谦卑者的歌",
+     "note": "又名 Zamba de los humildes"
+    },
+    {
+     "es": "Zamba de la distancia",
+     "cn": "远方的桑巴",
      "note": ""
+    },
+    {
+     "es": "Selva sola",
+     "cn": "孤独的丛林",
+     "note": ""
+    },
+    {
+     "es": "Sin saber por qué",
+     "cn": "不知为何",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://perrerac.org/album/mercedes-sosa-la-voz-la-zafra-1962/6301/",
+    "https://www.discogs.com/release/9985421-Mercedes-Sosa-La-Voz-De-La-Zafra",
+    "https://en.wikipedia.org/wiki/La_voz_de_la_zafra"
+   ],
+   "hue": 0
+  },
+  {
+   "id": "canciones-con-fundamento-1965",
+   "year": 1965,
+   "title": "Canciones con Fundamento",
+   "cn": "有根基的歌",
+   "label": "Ediciones El Grillo",
+   "type": "studio",
+   "note": "曲序冲突：西维基与Vinilogy所列原版LP面序以《灌溉的桑巴》开场；CD再版、流媒体与FolkloreCLUB改为近字母序，以《55年恰卡雷拉》开场、灌溉桑巴收尾。本表取原版LP序。另有El Grillo 001四曲EP先行，含其中四首。厂牌应作 Ediciones El Grillo（002）。",
+   "tag": "出道宣言",
+   "intro": "1963年新歌本运动在门多萨发表宣言后，马图斯自办独立厂牌El Grillo推出的第二张专辑，常被视为运动的唱片宣言。曲目把特哈达·戈麦斯与马图斯的《灌溉的桑巴》《谦卑者的歌》和拉蒙·阿亚拉写查科与巴拉那河劳动者的歌并置，歌唱的不是风景明信片，而是灌溉、收割与洪水中的人。发行时反响不大，历史地位却是她全部唱片中最靠前的几张之一。",
+   "tracks": [
+    {
+     "es": "Zamba del riego",
+     "cn": "灌溉的桑巴",
+     "note": ""
+    },
+    {
+     "es": "El cachapecero",
+     "cn": "卡查佩塞罗",
+     "note": "查科地区伐木运木者"
     },
     {
      "es": "La Pancha Alfaro",
@@ -65,9 +106,29 @@ window.SOSA_DATA={
      "note": ""
     },
     {
-     "es": "La zafrera",
-     "cn": "甘蔗女工",
+     "es": "La de los humildes",
+     "cn": "谦卑者的歌",
      "note": ""
+    },
+    {
+     "es": "Chacarera del 55",
+     "cn": "55年恰卡雷拉",
+     "note": ""
+    },
+    {
+     "es": "El cosechero",
+     "cn": "收割者",
+     "note": "写棉花收割者"
+    },
+    {
+     "es": "El viento duende",
+     "cn": "精灵之风",
+     "note": ""
+    },
+    {
+     "es": "Ki Chororo",
+     "cn": "基·乔罗罗",
+     "note": "瓜拉尼语歌名"
     },
     {
      "es": "Los inundados",
@@ -80,25 +141,23 @@ window.SOSA_DATA={
      "note": ""
     },
     {
-     "es": "Zamba del riego",
-     "cn": "灌溉的桑巴",
+     "es": "El jangadero",
+     "cn": "筏夫",
+     "note": ""
+    },
+    {
+     "es": "La zafrera",
+     "cn": "甘蔗女工",
      "note": ""
     }
    ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Canciones_con_fundamento",
+    "https://www.vinilogy.com/fondo/obra/11608804",
+    "https://www.discogs.com/release/7434410-Mercedes-Sosa-Canciones-Con-Fundamento",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
+   ],
    "hue": 1
-  },
-  {
-   "id": "hermano-1966",
-   "year": 1966,
-   "title": "Hermano",
-   "cn": "兄弟",
-   "label": "Philips",
-   "type": "studio",
-   "note": "",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 2
   },
   {
    "id": "yo-no-canto-por-cantar-1966",
@@ -107,9 +166,9 @@ window.SOSA_DATA={
    "cn": "我歌唱不是为歌唱",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "Philips 82089 PL（单声道）。",
    "tag": "宣言之作",
-   "intro": "标题即宣言：“我歌唱不是为了歌唱，而是为了让沉默者发声。”收录《Zamba para no morir》（不死的桑巴）。双源一致，可靠。",
+   "intro": "1965年科斯金民谣节被豪尔赫·卡弗鲁内让台一唱成名后，索萨签约Philips的第一张专辑，1966年3月问世。开场《不死的桑巴》与《印第安人崩塌之歌》《献给我的美洲》把标题的宣言坐实：歌唱是为不能发声的人发声。聂鲁达词、比森特·比安奇曲的《曼努埃尔·罗德里格斯谣》则把视野从阿根廷内陆推向整个拉美，是她真正的大众突破作。",
    "tracks": [
     {
      "es": "Zamba para no morir",
@@ -138,7 +197,7 @@ window.SOSA_DATA={
     },
     {
      "es": "Tonada de Manuel Rodríguez",
-     "cn": "曼努埃尔·罗德里格斯之歌",
+     "cn": "曼努埃尔·罗德里格斯谣",
      "note": ""
     },
     {
@@ -148,7 +207,7 @@ window.SOSA_DATA={
     },
     {
      "es": "Quena",
-     "cn": "排箫",
+     "cn": "克纳笛",
      "note": ""
     },
     {
@@ -158,7 +217,7 @@ window.SOSA_DATA={
     },
     {
      "es": "Chayita del vidalero",
-     "cn": "维达拉歌手的少女",
+     "cn": "维达拉歌手的恰伊塔",
      "note": ""
     },
     {
@@ -172,20 +231,209 @@ window.SOSA_DATA={
      "note": ""
     }
    ],
+   "sources": [
+    "http://discogs.com/es/release/4577636-Mercedes-Sosa-Yo-No-Canto-Por-Cantar",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8",
+    "https://www.mercedessosa.org/biografia/"
+   ],
+   "hue": 2
+  },
+  {
+   "id": "hermano-1966",
+   "year": 1966,
+   "title": "Hermano",
+   "cn": "兄弟",
+   "label": "Philips",
+   "type": "studio",
+   "note": "第7首 chaguanco / chaguanaco 拼写各源不一，本表从Discogs与Perrerac作 chaguanco。应排在《我歌唱不是为歌唱》之后。Philips 82122 PL。",
+   "tag": "",
+   "intro": "《我歌唱不是为歌唱》大受欢迎后仅数月，Philips在1966年秋推出这张同年第二作。标题曲由作曲家卡洛斯·瓜斯塔维诺为哈姆雷特·利马·金塔纳的诗谱曲，一位学院派作曲家向新歌本靠拢，成为全碟的招牌；其余曲目在努涅斯兄弟、查乔·穆勒、爱德华多·法卢之间展开，《山谷小鸽》词作者是作家埃内斯托·萨瓦托。光芒被前作盖住，却是她六十年代最完整的一张作者歌集。",
+   "tracks": [
+    {
+     "es": "Hermano",
+     "cn": "兄弟",
+     "note": ""
+    },
+    {
+     "es": "Chacarera del 55",
+     "cn": "55年恰卡雷拉",
+     "note": ""
+    },
+    {
+     "es": "Para mañana",
+     "cn": "为了明天",
+     "note": ""
+    },
+    {
+     "es": "Pescadores de mi río",
+     "cn": "我河上的渔夫",
+     "note": ""
+    },
+    {
+     "es": "Coplera del viento",
+     "cn": "风的歌女",
+     "note": ""
+    },
+    {
+     "es": "Quiero ser luz",
+     "cn": "我想成为光",
+     "note": ""
+    },
+    {
+     "es": "Zamba del chaguanco",
+     "cn": "查关科的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Tristeza",
+     "cn": "悲伤",
+     "note": ""
+    },
+    {
+     "es": "La bagualera",
+     "cn": "巴瓜拉歌女",
+     "note": ""
+    },
+    {
+     "es": "Palomita del valle",
+     "cn": "山谷小鸽",
+     "note": ""
+    },
+    {
+     "es": "Monte chaqueño",
+     "cn": "查科的山林",
+     "note": ""
+    },
+    {
+     "es": "Esto azul",
+     "cn": "这片蓝",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://perrerac.org/album/mercedes-sosa-hermano-1966/8488/",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8",
+    "https://www.scielo.br/j/pm/a/cFLZPdCNJrtfHsZhDn7YYJK/?format=pdf&lang=es"
+   ],
    "hue": 3
+  },
+  {
+   "id": "juanito-laguna-remonta-un-barrilete-1967",
+   "year": 1967,
+   "title": "Juanito Laguna remonta un barrilete",
+   "cn": "小胡安放风筝",
+   "label": "Philips",
+   "type": "ep",
+   "note": "标题曲版权登记1969-1970，但索萨1967年已录制发行；与同年LP三首重叠，是否为同一录音未逐首比对，存疑。",
+   "tag": "",
+   "intro": "1967年Philips四首EP（阿根廷称doble，33转），以安东尼奥·贝尔尼笔下的贫民窟孩子小胡安·拉古纳命名。标题曲词哈姆莱特·利马·金塔纳、曲伊万·科森蒂诺，是小胡安歌谣集的早期作品；同年LP《Para cantarle a mi gente》也收了标题曲、《Para cantarle a mi gente》与《El carbonero》，唯《Palomita del valle》（萨瓦托词、法卢曲）不见于该LP，是本EP最值得单列的理由。",
+   "tracks": [
+    {
+     "es": "Juanito Laguna remonta un barrilete",
+     "cn": "小胡安放风筝",
+     "note": "A1，aire de huella；Lima Quintana / Cosentino"
+    },
+    {
+     "es": "Palomita del valle",
+     "cn": "山谷小鸽",
+     "note": "A2，vidalita；Ernesto Sábato / Eduardo Falú"
+    },
+    {
+     "es": "Para cantarle a mi gente",
+     "cn": "为我的人民歌唱",
+     "note": "B1，milonga；Héctor Negro / Osvaldo Avena"
+    },
+    {
+     "es": "El carbonero",
+     "cn": "卖炭人",
+     "note": "B2，galopa；Aldo Ariel / José Vicente Cidade"
+    }
+   ],
+   "sources": [
+    "https://folklorenoaargento.blogspot.com/2018/09/mercedes-sosa-juanito-laguna-remonta-un.html",
+    "https://www.vinilogy.com/fondo/obra/4697672",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 4
   },
   {
    "id": "para-cantarle-a-mi-gente-1967",
    "year": 1967,
    "title": "Para Cantarle a Mi Gente",
-   "cn": "献给我的歌人民",
+   "cn": "为我的人民歌唱",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "第3首Cancioneros/FolkloreCLUB作 Canción de cuna para dormir a un niño，Qobuz与2010再版作 Vidala para dormir a un chango，流媒体另作 Canción de cuna para dormir a un changuito pobre，系同一首的异名。Philips 82177 PL。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 4
+   "intro": "1967年索萨赴美欧巡演同年的作品，标题曲是埃克托尔·内格罗与奥斯瓦尔多·阿韦纳的米隆加，一句“为我的人民歌唱”成了她此后半个世纪的自我定义。全碟的孩子意象格外密集：《小胡安·拉古纳放风筝》写贫民窟儿童，《街头孩子的歌》与古巴诗人尼古拉斯·纪廉词的《唤醒小黑孩的歌》把童年与贫困、不平等直接相连，是她儿童题材的源头专辑。",
+   "tracks": [
+    {
+     "es": "Para cantarle a mi gente",
+     "cn": "为我的人民歌唱",
+     "note": ""
+    },
+    {
+     "es": "El carbonero",
+     "cn": "烧炭人",
+     "note": ""
+    },
+    {
+     "es": "Canción de cuna para dormir a un niño",
+     "cn": "哄孩子入睡的摇篮曲",
+     "note": "又名 Vidala para dormir a un chango"
+    },
+    {
+     "es": "La copla perdida",
+     "cn": "丢失的歌谣",
+     "note": ""
+    },
+    {
+     "es": "Canción de las cantinas",
+     "cn": "小酒馆之歌",
+     "note": ""
+    },
+    {
+     "es": "La oncena",
+     "cn": "第十一首",
+     "note": ""
+    },
+    {
+     "es": "Juanito Laguna remonta un barrilete",
+     "cn": "小胡安·拉古纳放风筝",
+     "note": ""
+    },
+    {
+     "es": "El cachapecero",
+     "cn": "卡查佩塞罗",
+     "note": ""
+    },
+    {
+     "es": "Canción para un niño en la calle",
+     "cn": "街头孩子的歌",
+     "note": ""
+    },
+    {
+     "es": "Zamba de los humildes",
+     "cn": "谦卑者的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Los machetes",
+     "cn": "砍刀",
+     "note": ""
+    },
+    {
+     "es": "Canción para despertar a un negrito",
+     "cn": "唤醒小黑孩的歌",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.cancioneros.com/nd/749/20/para-cantarle-a-mi-gente-mercedes-sosa",
+    "https://www.qobuz.com/ar-es/album/para-cantarle-a-mi-gente-mercedes-sosa/0060252742677",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
+   ],
+   "hue": 5
   },
   {
    "id": "con-sabor-a-mercedes-sosa-1968",
@@ -194,11 +442,77 @@ window.SOSA_DATA={
    "cn": "梅赛德斯·索萨的味道",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "Philips 82198 PL。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 5
+   "intro": "在新歌作者歌之间，索萨回头唱了一张传统曲目专辑，由阿里尔·拉米雷斯钢琴、蒂托·弗朗西亚吉他伴奏。尤潘基的《离乡者》《图库曼的月亮》《圣地亚哥小克里奥尔姑娘》与查萨雷塔的舞曲并置，《共和国花园》是献给故乡图库曼的歌，此后与她的名字绑在一起。1968年这张向传统致敬的唱片当时颇受争议，今天看是她与拉米雷斯合作《阿根廷女人》的前奏。",
+   "tracks": [
+    {
+     "es": "La añera",
+     "cn": "离乡者",
+     "note": ""
+    },
+    {
+     "es": "Cuando te fuiste",
+     "cn": "当你离去",
+     "note": ""
+    },
+    {
+     "es": "El 180",
+     "cn": "180号",
+     "note": ""
+    },
+    {
+     "es": "Zamba del regreso",
+     "cn": "归来的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Vallecito",
+     "cn": "小山谷",
+     "note": ""
+    },
+    {
+     "es": "Al Jardín de la República",
+     "cn": "致共和国花园",
+     "note": "图库曼别称"
+    },
+    {
+     "es": "Luna tucumana",
+     "cn": "图库曼的月亮",
+     "note": ""
+    },
+    {
+     "es": "Amargura",
+     "cn": "苦涩",
+     "note": ""
+    },
+    {
+     "es": "Pobre mi negra",
+     "cn": "可怜的我的黑姑娘",
+     "note": ""
+    },
+    {
+     "es": "Criollita santiagueña",
+     "cn": "圣地亚哥小克里奥尔姑娘",
+     "note": ""
+    },
+    {
+     "es": "Quien te amaba ya se va",
+     "cn": "爱你的人就要走了",
+     "note": ""
+    },
+    {
+     "es": "Viva Jujuy",
+     "cn": "胡胡伊万岁",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/release/4577602-Mercedes-Sosa-Con-Sabor-A-Mercedes-Sosa",
+    "https://perrerac.org/album/mercedes-sosa-sabor-mercedes-sosa-1968/10513/",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
+   ],
+   "hue": 6
   },
   {
    "id": "mujeres-argentinas-1969",
@@ -209,7 +523,7 @@ window.SOSA_DATA={
    "type": "studio",
    "note": "",
    "tag": "概念专辑",
-   "intro": "与作曲家阿里尔·拉米雷斯、词作家费利克斯·卢纳合作，八首歌写八位阿根廷女性，其中《Alfonsina y el mar》成为她终身代表作。",
+   "intro": "作曲家阿里尔·拉米雷斯与历史学家费利克斯·卢纳继《克里奥尔弥撒》《考迪略们》之后的概念专辑，八首歌写八位阿根廷女性：独立战争女将胡安娜·阿苏尔杜伊、女教师罗萨里奥·薇拉、被俘后不愿回白人社会的桃乐赛、诗人阿方西娜·斯托尔尼。伴奏有拉米雷斯的羽管键琴与钢琴、哈伊梅·托雷斯的查兰戈、蒂托·弗朗西亚的吉他。《阿方西娜与大海》由此诞生，成为她终身的代表作。",
    "tracks": [
     {
      "es": "Gringa chaqueña",
@@ -252,7 +566,12 @@ window.SOSA_DATA={
      "note": ""
     }
    ],
-   "hue": 6
+   "sources": [
+    "https://perrerac.org/album/mercedes-sosa-mujeres-argentinas-1969/1754/",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 7
   },
   {
    "id": "el-grito-de-la-tierra-1970",
@@ -261,11 +580,77 @@ window.SOSA_DATA={
    "cn": "大地的呼喊",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "第7首FolkloreCLUB/Letras作 El fiero，2010再版作 Zamba del fiero；第8首有 Ay soledad / Hay soledad 异写。Andes再版列表漏列第12首。Philips 6347005。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 7
+   "intro": "1970年两张专辑之一，收了她最具象征意义的一首歌：特哈达·戈麦斯与塞萨尔·伊塞利亚的《与所有人一起唱》，后被称为拉丁美洲的非官方国歌。同碟还有尤潘基采集的摇篮曲《睡吧，小黑孩》与卡斯蒂利亚、莱吉萨蒙的《拉波梅尼亚》。从半人马的南方夜行到守住月亮，整张唱片把土地、劳动与大陆认同压进十二首短歌，是她七十年代的开场锣。",
+   "tracks": [
+    {
+     "es": "Canción del centauro",
+     "cn": "半人马之歌",
+     "note": ""
+    },
+    {
+     "es": "Duerme negrito",
+     "cn": "睡吧，小黑孩",
+     "note": ""
+    },
+    {
+     "es": "Fundamento coplero",
+     "cn": "歌谣的根基",
+     "note": ""
+    },
+    {
+     "es": "Balada de marzo",
+     "cn": "三月谣",
+     "note": ""
+    },
+    {
+     "es": "Picapedrero",
+     "cn": "凿石工",
+     "note": ""
+    },
+    {
+     "es": "La pomeña",
+     "cn": "拉波梅尼亚",
+     "note": ""
+    },
+    {
+     "es": "El fiero",
+     "cn": "凶汉",
+     "note": "又作 Zamba del fiero"
+    },
+    {
+     "es": "Ay, soledad",
+     "cn": "啊，孤独",
+     "note": ""
+    },
+    {
+     "es": "Canción con todos",
+     "cn": "与所有人一起唱",
+     "note": ""
+    },
+    {
+     "es": "Desde el regreso",
+     "cn": "自归来以后",
+     "note": ""
+    },
+    {
+     "es": "Que se vengan los chicos",
+     "cn": "让孩子们都来",
+     "note": ""
+    },
+    {
+     "es": "Guarden la luna",
+     "cn": "守住月亮",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8",
+    "https://www.letras.com/mercedes-sosa/discografia/el-grito-de-la-tierra-1970/",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 8
   },
   {
    "id": "navidad-con-mercedes-sosa-1970",
@@ -274,11 +659,77 @@ window.SOSA_DATA={
    "cn": "与梅赛德斯共度圣诞",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "FolkloreCLUB把第5首简作 Navidades、第6首简作 Ay；原版LP作 1970 Navidades 与 Ay para navidad。Philips 6347015。并非全由拉米雷斯/卢纳包办，仅开场曲出自二人。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 8
+   "intro": "一张全部为新作的圣诞专辑，十二首来自多位西语美洲作者，由奥斯卡·卡多索·奥坎波乐队与凯洛·帕拉西奥斯吉他伴奏。开场拉米雷斯与卢纳的《夏天的圣诞》先把北半球的雪景圣诞翻到南半球的盛夏，乌纳穆诺的诗《半个月亮》、比格列蒂的《小黑姑娘玛蒂娜》、卡斯蒂利亚与莱吉萨蒙的《小胡安·拉古纳的圣诞》则把节日写回穷孩子身上。它不是应景唱片，而是她儿童与社会关怀的延伸。",
+   "tracks": [
+    {
+     "es": "Navidad en verano",
+     "cn": "夏天的圣诞",
+     "note": ""
+    },
+    {
+     "es": "La cruz del niño",
+     "cn": "孩子的十字架",
+     "note": ""
+    },
+    {
+     "es": "Negrita Martina",
+     "cn": "小黑姑娘玛蒂娜",
+     "note": ""
+    },
+    {
+     "es": "La media luna",
+     "cn": "半个月亮",
+     "note": ""
+    },
+    {
+     "es": "1970 Navidades",
+     "cn": "1970年的圣诞",
+     "note": ""
+    },
+    {
+     "es": "Ay para navidad",
+     "cn": "啊，为了圣诞",
+     "note": ""
+    },
+    {
+     "es": "Navidad 2000",
+     "cn": "2000年的圣诞",
+     "note": ""
+    },
+    {
+     "es": "Canción de cuna de la torcaz",
+     "cn": "斑鸠的摇篮曲",
+     "note": "Deezer作 torcaza"
+    },
+    {
+     "es": "La Navidad de Juanito Laguna",
+     "cn": "小胡安·拉古纳的圣诞",
+     "note": ""
+    },
+    {
+     "es": "Navidad y después",
+     "cn": "圣诞之后",
+     "note": ""
+    },
+    {
+     "es": "Canción de cuna navideña",
+     "cn": "圣诞摇篮曲",
+     "note": ""
+    },
+    {
+     "es": "Diciembre, diciembre",
+     "cn": "十二月，十二月",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "http://perrerac.org/argentina/mercedes-sosa-navidad-con-mercedes-sosa-1970/1112/",
+    "https://folklorenoaargento.blogspot.com/2013/12/mercedes-sosa-navidad-con-mercedes-sosa.html",
+    "https://www.deezer.com/es/album/897393"
+   ],
+   "hue": 9
   },
   {
    "id": "homenaje-a-violeta-parra-1971",
@@ -287,14 +738,14 @@ window.SOSA_DATA={
    "cn": "致敬薇欧蕾塔·帕拉",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "第7首确认为 La carta（信），非 La cara：Discogs、Qobuz、智利SURDOC藏品记录与FolkloreCLUB一致，并注与Quilapayún合作。第8首 he/ha 异写并存。第3首墨西哥版误作 Según el favor del tiempo。年份1971正确（FolkloreCLUB误标1972）。Philips 6347035。",
    "tag": "代表作诞生地",
-   "intro": "整张致敬智利民谣之母薇欧蕾塔·帕拉，《Gracias a la vida》由此成为她一生最重要的歌。第7首存疑（未核实）：维基作“La cara”，FolkloreCLUB作“La carta”，须复核。",
+   "intro": "智利阿连德政府时期，索萨整张翻唱1967年自尽的薇欧蕾塔·帕拉。开场是尼卡诺尔·帕拉为妹妹写的诗《为薇欧蕾塔辩护》，以《感谢生活》为背景音乐；随后《感谢生活》《重回十七岁》《我喜欢学生们》经她的嗓子传遍大陆，许多人至今以为《感谢生活》是她的歌。第7首《信》与智利组合基拉帕尤合唱，是全碟唯一的合作曲目。",
    "tracks": [
     {
      "es": "Defensa de Violeta",
      "cn": "为薇欧蕾塔辩护",
-     "note": ""
+     "note": "尼卡诺尔·帕拉诗朗诵"
     },
     {
      "es": "Gracias a la vida",
@@ -309,7 +760,7 @@ window.SOSA_DATA={
     {
      "es": "Arriba quemando el sol",
      "cn": "高高燃烧的太阳",
-     "note": ""
+     "note": "又作 Y arriba quemando el sol"
     },
     {
      "es": "Me gustan los estudiantes",
@@ -322,13 +773,13 @@ window.SOSA_DATA={
      "note": ""
     },
     {
-     "es": "La cara / La carta",
-     "cn": "脸 / 信",
-     "note": "待核（未核实）"
+     "es": "La carta",
+     "cn": "信",
+     "note": "与基拉帕尤 Quilapayún 合唱"
     },
     {
-     "es": "Que ha sacado con quererte",
-     "cn": "爱你得到了什么",
+     "es": "Qué he sacado con quererte",
+     "cn": "爱你，我得到了什么",
      "note": ""
     },
     {
@@ -338,7 +789,7 @@ window.SOSA_DATA={
     },
     {
      "es": "Rin del angelito",
-     "cn": "小天使之铃",
+     "cn": "小天使的铃",
      "note": ""
     },
     {
@@ -347,7 +798,72 @@ window.SOSA_DATA={
      "note": ""
     }
    ],
-   "hue": 9
+   "sources": [
+    "https://www.discogs.com/release/7509513-Mercedes-Sosa-Homenajea-Violeta-Parra-Homenaje-A-Violeta-Parra-Colecci%C3%B3n-Recital-Los-Grandes-Artist",
+    "https://www.qobuz.com/mx-es/album/homenaje-a-violeta-parra-mercedes-sosa/ddgny3cjfsh1b",
+    "https://www.surdoc.cl/index%2ephp/registro/53-34/pdf",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
+   ],
+   "hue": 0
+  },
+  {
+   "id": "cantata-sudamericana-1972",
+   "year": 1972,
+   "title": "Cantata Sudamericana",
+   "cn": "南美清唱剧",
+   "label": "Philips",
+   "type": "studio",
+   "note": "西维基正文一度把本碟系于1971年，Discogs、CMTV与原版LP（Philips 6347080）均为1972年，取1972。",
+   "tag": "概念专辑",
+   "intro": "拉米雷斯与卢纳为索萨写的第三部概念作品，视野从阿根廷女性放大到整个南美洲：开场《南美洲是我的声音》、写查科原住民的《箭的古老主人》、写移民的《在纽约的南美人》，结尾《升起旗帜》有洛斯·弗龙特里索斯的合唱编配。1972年在拉努塞军政府治下发行，把民谣做成大陆尺度的文化宣言，是三部曲中野心最大的一部。",
+   "tracks": [
+    {
+     "es": "Es Sudamérica mi voz",
+     "cn": "南美洲是我的声音",
+     "note": ""
+    },
+    {
+     "es": "Canta tu canción",
+     "cn": "唱你的歌",
+     "note": ""
+    },
+    {
+     "es": "Antiguos dueños de flechas",
+     "cn": "箭的古老主人",
+     "note": "又作 Antiguos dueños de las flechas"
+    },
+    {
+     "es": "Pampa del sur",
+     "cn": "南方草原",
+     "note": "又作 Pampas del sur"
+    },
+    {
+     "es": "Acércate, cholito",
+     "cn": "走近些，小伙子",
+     "note": ""
+    },
+    {
+     "es": "Oración al sol",
+     "cn": "向太阳祈祷",
+     "note": ""
+    },
+    {
+     "es": "Sudamericano en Nueva York",
+     "cn": "在纽约的南美人",
+     "note": ""
+    },
+    {
+     "es": "Alcen la bandera",
+     "cn": "升起旗帜",
+     "note": "洛斯·弗龙特里索斯合唱编配"
+    }
+   ],
+   "sources": [
+    "https://andesnevados.blogspot.com/2011/08/mercedes-sosa-cantata-sudamericana.html",
+    "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3661&disco=CANTATA_SUDAMERICANA",
+    "https://indiehoy.com/indieayer/10-discos-argentinos-clave-de-1972-el-arte-como-respuesta-al-caos-politico/"
+   ],
+   "hue": 1
   },
   {
    "id": "hasta-la-victoria-1972",
@@ -356,9 +872,9 @@ window.SOSA_DATA={
    "cn": "直到胜利",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "2010 Slidepack再版列表按字母序排列，并非原版曲序；原版LP序经Discogs、CMTV、FolkloreCLUB三源一致，即本表顺序。第8、9首有无定冠词的异写。Philips 6347068。",
    "tag": "政治立场最鲜明",
-   "intro": "标题取自切·格瓦拉名言。曲目顺序有争议，本站按 FolkloreCLUB 的 LP 顺序。",
+   "intro": "标题取自切·格瓦拉的“直到永远的胜利”，是索萨政治立场最鲜明的专辑之一。曲目横跨大陆：卡斯蒂利亚与莱吉萨蒙的《巴尔德拉马》《沙地姑娘》、玛丽亚·埃莱娜·沃尔什的《木钟》、比克托·哈拉的《农夫的祈祷》、阿尔弗雷多·西塔罗萨的《贝乔的小提琴》、尤潘基的《兄弟们》与《可怜的小姑娘》。民谣在这里不再是怀旧，而是公开的立场声明。",
    "tracks": [
     {
      "es": "Balderrama",
@@ -396,8 +912,8 @@ window.SOSA_DATA={
      "note": ""
     },
     {
-     "es": "Plegaria para un labrador",
-     "cn": "为农夫祈祷",
+     "es": "Plegaria a un labrador",
+     "cn": "农夫的祈祷",
      "note": ""
     },
     {
@@ -421,61 +937,91 @@ window.SOSA_DATA={
      "note": ""
     }
    ],
-   "hue": 0
+   "sources": [
+    "https://www.discogs.com/es/master/748559-Mercedes-Sosa-Hasta-La-Victoria",
+    "https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2786&disco=HASTA_LA_VICTORIA",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
+   ],
+   "hue": 2
   },
   {
-   "id": "cantata-sudamericana-1972",
-   "year": 1972,
-   "title": "Cantata Sudamericana",
-   "cn": "南美清唱剧",
+   "id": "si-se-calla-el-cantor-1973",
+   "year": 1973,
+   "title": "Si Se Calla el Cantor",
+   "cn": "如果歌者沉默",
    "label": "Philips",
-   "type": "studio",
-   "note": "",
-   "tag": "概念专辑",
-   "intro": "与拉米雷斯／卢纳的第二部合作，大型组曲，歌唱整个南美大陆的历史与苦难。",
+   "type": "live",
+   "note": "合作现场盘，索萨仅唱A面6首。",
+   "tag": "",
+   "intro": "与委内瑞拉歌手格洛丽亚·马丁合出的现场分面唱片：A面六首是索萨，B面六首归马丁，1973年在委内瑞拉由Philips发行。题名曲是奥拉西奥·瓜拉尼的名作，索萨此时正把民谣推向新歌运动的抗议一端。它与她同瓜拉尼合唱的单曲版、以及1985年同名精选都不是同一张唱片。",
    "tracks": [
     {
-     "es": "Es Sudamérica mi voz",
-     "cn": "南美洲是我的声音",
-     "note": ""
+     "es": "Si se calla el cantor",
+     "cn": "如果歌者沉默",
+     "note": "A面，索萨"
     },
     {
-     "es": "Canta tu canción",
-     "cn": "唱你的歌",
-     "note": ""
+     "es": "Cuando tenga la tierra",
+     "cn": "当我拥有土地",
+     "note": "索萨"
     },
     {
-     "es": "Antiguos dueños de las flechas",
-     "cn": "箭的古老主人",
-     "note": ""
+     "es": "Hasta la victoria",
+     "cn": "直至胜利",
+     "note": "索萨"
     },
     {
-     "es": "Pampa del sur",
-     "cn": "南方草原",
-     "note": ""
+     "es": "El cóndor vuelve",
+     "cn": "神鹰归来",
+     "note": "索萨"
     },
     {
-     "es": "Acércate Cholito",
-     "cn": "走近些，小伙子",
-     "note": ""
+     "es": "Triunfo agrario",
+     "cn": "土地的凯旋",
+     "note": "索萨"
     },
     {
-     "es": "Oración al sol",
-     "cn": "向太阳祈祷",
-     "note": ""
+     "es": "Canción por el fusil y la flor",
+     "cn": "为步枪与花而歌",
+     "note": "索萨"
     },
     {
-     "es": "Sudamericano en Nueva York",
-     "cn": "在纽约的南美人",
-     "note": ""
+     "es": "Mujer",
+     "cn": "女人",
+     "note": "B面，格洛丽亚·马丁"
     },
     {
-     "es": "Alcen la bandera",
-     "cn": "升起旗帜",
-     "note": ""
+     "es": "Mundo pequeño",
+     "cn": "小小世界",
+     "note": "马丁"
+    },
+    {
+     "es": "La canción de alguien que no quería marcharse",
+     "cn": "一个不想离去的人之歌",
+     "note": "马丁，题名各版略异"
+    },
+    {
+     "es": "Eso es así",
+     "cn": "就是这样",
+     "note": "马丁"
+    },
+    {
+     "es": "País cultural",
+     "cn": "文化之国",
+     "note": "马丁"
+    },
+    {
+     "es": "El candidato",
+     "cn": "候选人",
+     "note": "马丁"
     }
    ],
-   "hue": 1
+   "sources": [
+    "https://cantopopularuy.blogspot.com/2013/08/mercedes-sosa-y-gloria-martin-1973-si.html",
+    "http://discogs.com/es/artist/333361-Mercedes-Sosa",
+    "https://en.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 3
   },
   {
    "id": "traigo-un-pueblo-en-mi-voz-1973",
@@ -484,11 +1030,67 @@ window.SOSA_DATA={
    "cn": "我的歌声带来一个民族",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "第8首原版LP与流媒体作 Arana，Cancioneros与FolkloreCLUB作 El manco Arana，同一首。FolkloreCLUB误标1972年。年份1973正确。Philips 6347125。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 2
+   "intro": "1973年阿根廷恢复民主选举之年发行的专辑，标题句出自豪尔赫·索萨与达米安·桑切斯的《兄弟，把手给我》。开场丹尼尔·托罗与阿里尔·佩特罗切利的《当我拥有土地》、塞萨尔·巴列霍诗的《致我的兄弟米格尔》与长达十五分钟的《本土三重奏》把土地、兄弟与原住民主题推到极致，尤潘基的《栗色马》则在中间喘一口气。十首歌，密度极高。",
+   "tracks": [
+    {
+     "es": "Cuando tenga la tierra",
+     "cn": "当我拥有土地",
+     "note": ""
+    },
+    {
+     "es": "A mi hermano Miguel",
+     "cn": "致我的兄弟米格尔",
+     "note": ""
+    },
+    {
+     "es": "Hermano, dame tu mano",
+     "cn": "兄弟，把手给我",
+     "note": ""
+    },
+    {
+     "es": "Allá lejos y hace tiempo",
+     "cn": "在遥远的从前",
+     "note": ""
+    },
+    {
+     "es": "Triunfo agrario",
+     "cn": "农业的凯旋",
+     "note": ""
+    },
+    {
+     "es": "El alazán",
+     "cn": "栗色马",
+     "note": ""
+    },
+    {
+     "es": "Terceto autóctono",
+     "cn": "本土三重奏",
+     "note": "长曲，约15分钟"
+    },
+    {
+     "es": "Arana",
+     "cn": "阿拉纳",
+     "note": "又作 El manco Arana，独臂阿拉纳"
+    },
+    {
+     "es": "Vidalita de la paz",
+     "cn": "和平的维达利塔",
+     "note": ""
+    },
+    {
+     "es": "Si un hijo quieren de mí",
+     "cn": "若他们要我交出一个儿子",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/master/906796-Mercedes-Sosa-Traigo-Un-Pueblo-En-Mi-Voz",
+    "https://www.cancioneros.com/nd/758/20./traigo-un-pueblo-en-mi-voz-mercedes-sosa",
+    "https://music.apple.com/us/album/traigo-un-pueblo-en-mi-voz/1496249614"
+   ],
+   "hue": 4
   },
   {
    "id": "a-que-florezca-mi-pueblo-1975",
@@ -497,11 +1099,196 @@ window.SOSA_DATA={
    "cn": "愿我的人民开花",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "Discogs标题曲拼作 A Que Floresca（原版LP印刷拼写），通行作 Florezca。2010再版第11轨只标 Bello jilguero。Philips 6347197。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 3
+   "intro": "1975年的专辑，标题曲由拉斐尔·派塔与达米安·桑切斯所作，唱的是让人民在自己的土地上开花。委内瑞拉歌手格洛丽亚·马丁的《多少劳动》写独自带四个孩子的女人，卡斯蒂利亚与莱吉萨蒙的《洛萨诺的桑巴》、阿尔贝蒂诗、瓜斯塔维诺曲的《鸽子弄错了》一南一北。第11首是《我登高／美丽的金翅雀》两曲连唱，计数时须注意。",
+   "tracks": [
+    {
+     "es": "A que florezca mi pueblo",
+     "cn": "愿我的人民开花",
+     "note": ""
+    },
+    {
+     "es": "Cuánto trabajo",
+     "cn": "多少劳动",
+     "note": ""
+    },
+    {
+     "es": "Ay, este azul",
+     "cn": "啊，这片蓝",
+     "note": ""
+    },
+    {
+     "es": "Zamba de Lozano",
+     "cn": "洛萨诺的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Regreso a la tonada",
+     "cn": "回到谣曲",
+     "note": ""
+    },
+    {
+     "es": "Chacarera de un triste",
+     "cn": "悲伤者的恰卡雷拉",
+     "note": ""
+    },
+    {
+     "es": "Cuando estoy triste",
+     "cn": "当我悲伤时",
+     "note": "又名 Cajita de música，音乐盒"
+    },
+    {
+     "es": "Algarrobo, algarrobal",
+     "cn": "角豆树，角豆林",
+     "note": ""
+    },
+    {
+     "es": "Marrón",
+     "cn": "棕色",
+     "note": ""
+    },
+    {
+     "es": "Juanito Laguna se salva de la inundación",
+     "cn": "小胡安·拉古纳在洪水中得救",
+     "note": ""
+    },
+    {
+     "es": "Subo, subo / Bello jilguero",
+     "cn": "我登高，我登高／美丽的金翅雀",
+     "note": "两曲连唱为一轨"
+    },
+    {
+     "es": "Se equivocó la paloma",
+     "cn": "鸽子弄错了",
+     "note": "又名 La paloma"
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/master/559950-Mercedes-Sosa-A-Que-Florezca-Mi-Pueblo",
+    "https://www.cancioneros.com/nd/759/0/a-que-florezca-mi-pueblo-mercedes-sosa",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
+   ],
+   "hue": 5
+  },
+  {
+   "id": "disco-de-oro-1975",
+   "year": 1975,
+   "title": "Disco de Oro",
+   "cn": "金唱片",
+   "label": "Philips",
+   "type": "compilation",
+   "note": "1995年《感谢生活》CD为同盘换题再版。 厂牌补Philips。",
+   "tag": "",
+   "intro": "1975年西班牙Philips发行的精选，十二首全是她六七十年代的代表作：《如果歌者沉默》《感谢生活》《阿尔丰西娜与海》《与所有人同歌》一盘打尽，是欧洲听众认识她的入口。1995年西班牙CD换题《感谢生活》再版，曲目一首未改，旧目录里多个同题条目多源于此，不应重复计数。",
+   "tracks": [
+    {
+     "es": "Si se calla el cantor",
+     "cn": "如果歌者沉默",
+     "note": ""
+    },
+    {
+     "es": "Canción para mi América",
+     "cn": "为我的美洲而歌",
+     "note": ""
+    },
+    {
+     "es": "Duerme negrito",
+     "cn": "睡吧，小黑孩",
+     "note": ""
+    },
+    {
+     "es": "Hermano",
+     "cn": "兄弟",
+     "note": ""
+    },
+    {
+     "es": "Te recuerdo Amanda",
+     "cn": "我记得你，阿曼达",
+     "note": ""
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": ""
+    },
+    {
+     "es": "La chacarera del 55",
+     "cn": "五五年的恰卡雷拉",
+     "note": ""
+    },
+    {
+     "es": "Al jardín de la República",
+     "cn": "去共和国的花园",
+     "note": ""
+    },
+    {
+     "es": "Canción del derrumbe indio",
+     "cn": "印第安人崩塌之歌",
+     "note": ""
+    },
+    {
+     "es": "Zamba para no morir",
+     "cn": "不死的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Canción con todos",
+     "cn": "与所有人同歌",
+     "note": ""
+    },
+    {
+     "es": "Alfonsina y el mar",
+     "cn": "阿尔丰西娜与海",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "http://vocesdelapatriagrande.blogspot.com/2025/12/mercedes-sosa-disco-de-oro-1975-ed.html",
+    "https://andesnevados.blogspot.com/2011/09/mercedes-sosa-gracias-la-vida-espana.html",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 6
+  },
+  {
+   "id": "nino-de-manana-1975",
+   "year": 1975,
+   "title": "Niño de mañana",
+   "cn": "明日之子",
+   "label": "Philips",
+   "type": "ep",
+   "note": "第四首题名Drume negrito、Duerme negrito、Drume negrita三见；《Censurada》内页称EP四首只救回三首、流传开的是Duerme, negrita。EP确切曲序与面别、目录号（存疑），存疑。",
+   "tag": "",
+   "intro": "1975年Philips四首EP，主题集中于儿童：标题曲费利克斯·卢纳词、格拉谢拉·尤斯特曲，委内瑞拉作者奥蒂利奥·加林德斯的摇篮曲《Duerme, mi tripón》，查乔·穆勒的《La niñez》，以及尤潘基采集的《Drume negrito》。此EP在阿根廷从未再版，2011年《Censurada》只救回前三首，第四首因后来广为流传未收入。",
+   "tracks": [
+    {
+     "es": "Niño de mañana",
+     "cn": "明日之子",
+     "note": "Félix Luna / Graciela Yuste"
+    },
+    {
+     "es": "Duerme, mi tripón",
+     "cn": "睡吧，我的大肚宝宝",
+     "note": "Otilio Galíndez"
+    },
+    {
+     "es": "La niñez",
+     "cn": "童年",
+     "note": "Chacho Muller"
+    },
+    {
+     "es": "Drume negrito",
+     "cn": "睡吧，小黑孩",
+     "note": "Atahualpa Yupanqui采集；亦作Duerme negrito / Drume negrita"
+    }
+   ],
+   "sources": [
+    "https://elrefugiodelosmusicos.blogspot.com/2011/02/el-sello-universal-reedito-doce-discos.html",
+    "https://www.cancioneros.com/cc/20/0/discografia-de-mercedes-sosa",
+    "http://sonidosdemiargentina.blogspot.com/2011/08/mercedes-sosa-censurada.html",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 7
   },
   {
    "id": "en-direccion-del-viento-1976",
@@ -510,11 +1297,156 @@ window.SOSA_DATA={
    "cn": "顺风而行",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "标题多名：阿根廷原版（Philips 6347266）题为 Mercedes Sosa，西班牙版 En dirección del viento，法/哥版 La Mamancy，2010再版 Mercedes Sosa '76。FolkloreCLUB与CMTV漏列第12首 Indio，Deezer与再版为12首，取12首。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 4
+   "intro": "1976年军政府上台之年发行的专辑，在阿根廷原版只以她的名字作标题，西班牙版才叫《顺风而行》，法国与哥伦比亚版叫《拉妈妈西》。曲目把聂鲁达与比克托·哈拉的《诗第十五首》、哈拉的《当我去工作》、玛丽亚·埃莱娜·沃尔什的《雕像》与古巴摇篮曲《睡吧，小黑姑娘》放在一起，在审查收紧的年份里，选曲本身就是表态。",
+   "tracks": [
+    {
+     "es": "La Mamancy",
+     "cn": "拉妈妈西",
+     "note": ""
+    },
+    {
+     "es": "Poema 15",
+     "cn": "诗第十五首",
+     "note": ""
+    },
+    {
+     "es": "La trunca norte",
+     "cn": "北方的特伦卡",
+     "note": ""
+    },
+    {
+     "es": "Las estatuas",
+     "cn": "雕像",
+     "note": ""
+    },
+    {
+     "es": "Drume negrita",
+     "cn": "睡吧，小黑姑娘",
+     "note": ""
+    },
+    {
+     "es": "Cantor de oficio",
+     "cn": "以歌唱为业的人",
+     "note": ""
+    },
+    {
+     "es": "Los pueblos de gesto antiguo",
+     "cn": "古老神情的村庄",
+     "note": "流媒体简作 Pueblos de gesto antiguo"
+    },
+    {
+     "es": "La cuna de tu hijo",
+     "cn": "你儿子的摇篮",
+     "note": ""
+    },
+    {
+     "es": "Peoncito de estancia",
+     "cn": "庄园小雇工",
+     "note": ""
+    },
+    {
+     "es": "Muchacho pelador",
+     "cn": "剥甘蔗的小伙子",
+     "note": ""
+    },
+    {
+     "es": "Cuando voy al trabajo",
+     "cn": "当我去工作",
+     "note": ""
+    },
+    {
+     "es": "Indio",
+     "cn": "印第安人",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.deezer.com/es/album/116279182",
+    "https://www.discogs.com/es/master/634906-Mercedes-Sosa-Mercedes-Sosa",
+    "https://www.cancioneros.com/nd/760/20/en-direccion-del-viento-mercedes-sosa"
+   ],
+   "hue": 8
+  },
+  {
+   "id": "marron-mercedes-sosa-live-1976",
+   "year": 1976,
+   "title": "Marrón / Mercedes Sosa Live",
+   "cn": "褐色／梅赛德斯·索萨现场",
+   "label": "Philips",
+   "type": "live",
+   "note": "演唱会确切日期地点（存疑）。",
+   "tag": "",
+   "intro": "日本Philips 1976年发行的现场专辑，录自她1975年秋的日本巡演，封套附日文歌词翻译。十二首是她七十年代的核心曲目：《图库曼的月亮》《巴尔德拉马》《我记得你，阿曼达》《农夫的祈祷》《感谢生活》，其中三首与洛斯·安达列戈斯合作。",
+   "tracks": [
+    {
+     "es": "Luna tucumana",
+     "cn": "图库曼的月亮",
+     "note": ""
+    },
+    {
+     "es": "Marrón",
+     "cn": "褐色",
+     "note": ""
+    },
+    {
+     "es": "Balderrama",
+     "cn": "巴尔德拉马",
+     "note": "贝尔蒂斯伴唱"
+    },
+    {
+     "es": "Te recuerdo Amanda",
+     "cn": "我记得你，阿曼达",
+     "note": ""
+    },
+    {
+     "es": "Plegaria a un labrador",
+     "cn": "为劳动者祈祷",
+     "note": "日语演唱"
+    },
+    {
+     "es": "Canción con todos",
+     "cn": "与所有人同歌",
+     "note": ""
+    },
+    {
+     "es": "Los hermanos",
+     "cn": "兄弟们",
+     "note": ""
+    },
+    {
+     "es": "Ay, este azul",
+     "cn": "啊，这片蓝",
+     "note": "个别目录作Azul provinciano"
+    },
+    {
+     "es": "Cuando estoy triste",
+     "cn": "当我忧伤时",
+     "note": ""
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": ""
+    },
+    {
+     "es": "Hermano dame tu mano",
+     "cn": "兄弟，把手给我",
+     "note": ""
+    },
+    {
+     "es": "Cuando tenga la tierra",
+     "cn": "当我拥有土地",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://folklorenoaargento.blogspot.com/2018/01/mercedes-sosa-marron-mercedes-sosa-live.html",
+    "http://discogs.com/es/artist/333361-Mercedes-Sosa",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 9
   },
   {
    "id": "mercedes-sosa-interpreta-a-atahualpa-yupanqui-1977",
@@ -523,106 +1455,847 @@ window.SOSA_DATA={
    "cn": "梅赛德斯演绎阿塔瓦尔帕·尤潘基",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "Discogs标题作 Interpreta Atahualpa Yupanqui（无 a），阿根廷版与通行作 Interpreta a Atahualpa Yupanqui。第12首西班牙版误印 El alazain。Philips 6347318。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 5
+   "intro": "流亡前夜、审查之下，索萨整张唱阿塔瓦尔帕·尤潘基——阿根廷民谣的源头人物。《石头与道路》《吉他，告诉我吧》《你能回去就回去吧》《兄弟们》《穷人的小桑巴》首尾相连，《睡吧，小黑孩》是尤潘基采集的民间摇篮曲。1977年她在拉普拉塔的演出中与观众一同被捕，随后流亡巴黎；这张唱片因此既是致敬，也是告别故土前的一次回望。",
+   "tracks": [
+    {
+     "es": "Piedra y camino",
+     "cn": "石头与道路",
+     "note": ""
+    },
+    {
+     "es": "Guitarra, dímelo tú",
+     "cn": "吉他，告诉我吧",
+     "note": ""
+    },
+    {
+     "es": "Chacarera de las piedras",
+     "cn": "石头的恰卡雷拉",
+     "note": ""
+    },
+    {
+     "es": "Tú que puedes, vuélvete",
+     "cn": "你能回去就回去吧",
+     "note": ""
+    },
+    {
+     "es": "La viajerita",
+     "cn": "小旅行者",
+     "note": ""
+    },
+    {
+     "es": "Los hermanos",
+     "cn": "兄弟们",
+     "note": ""
+    },
+    {
+     "es": "Criollita santiagueña",
+     "cn": "圣地亚哥小克里奥尔姑娘",
+     "note": ""
+    },
+    {
+     "es": "La alabanza",
+     "cn": "赞美",
+     "note": ""
+    },
+    {
+     "es": "La arribeña",
+     "cn": "高原姑娘",
+     "note": ""
+    },
+    {
+     "es": "Duerme negrito",
+     "cn": "睡吧，小黑孩",
+     "note": ""
+    },
+    {
+     "es": "Zambita de los pobres",
+     "cn": "穷人的小桑巴",
+     "note": ""
+    },
+    {
+     "es": "El alazán",
+     "cn": "栗色马",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/master/353104-Mercedes-Sosa-Mercedes-Sosa-Interpreta-Atahualpa-Yupanqui",
+    "https://www.folkloreclub.com.ar/artista.asp?idartista=8",
+    "http://discogs.com/es/artist/333361-Mercedes-Sosa"
+   ],
+   "hue": 0
   },
   {
    "id": "serenata-para-la-tierra-de-uno-1979",
    "year": 1979,
    "title": "Serenata para la Tierra de Uno",
-   "cn": "献给故土的小夜曲",
+   "cn": "为一个人的土地唱小夜曲",
    "label": "Philips",
    "type": "studio",
    "note": "",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 6
+   "intro": "流亡前夕的代表作，题名曲出自玛丽亚·埃莱娜·沃尔什，唱对故土又痛又爱的依恋。阿根廷原版十首以织女、棉花采摘者、亡故的‘小天使’等普通人生活为中心，民谣、查马梅与沿海节奏并置，既是乡土肖像，也是在独裁阴影下对家园的低声告白，索萨的嗓音克制而深沉。",
+   "tracks": [
+    {
+     "es": "La paciencia pobrecita",
+     "cn": "可怜的耐心",
+     "note": ""
+    },
+    {
+     "es": "El cosechero",
+     "cn": "采棉人",
+     "note": "拉蒙·阿亚拉作，写查科棉花收获"
+    },
+    {
+     "es": "Cuando muere el angelito",
+     "cn": "当小天使死去",
+     "note": ""
+    },
+    {
+     "es": "Viejo Caa Catí",
+     "cn": "老卡阿卡蒂",
+     "note": "地名，查马梅"
+    },
+    {
+     "es": "Serenata para la Tierra de Uno",
+     "cn": "为一个人的土地唱小夜曲",
+     "note": "沃尔什作"
+    },
+    {
+     "es": "Volveré siempre a San Juan",
+     "cn": "我总会回到圣胡安",
+     "note": ""
+    },
+    {
+     "es": "En la siesta",
+     "cn": "午睡时分",
+     "note": "部分版本作 Juancito en la siesta"
+    },
+    {
+     "es": "Pueblos tristes",
+     "cn": "悲伤的村镇",
+     "note": ""
+    },
+    {
+     "es": "Ky Chororo",
+     "cn": "基·乔罗罗",
+     "note": "瓜拉尼语题名"
+    },
+    {
+     "es": "El mundo prometido a Juanito Laguna",
+     "cn": "许诺给胡安尼托·拉古纳的世界",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/release/5418082-Mercedes-Sosa-Serenata-Para-La-Tierra-De-Uno",
+    "https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2782&disco=SERENATA_PARA_LA_TIERRA_DE_UNO",
+    "https://www.letras.com/mercedes-sosa/discografia/serenata-para-la-tierra-de-uno-1979/"
+   ],
+   "hue": 1
   },
   {
-   "id": "a-quien-doy-cuando-me-acuerdo-de-mi-pais-1981",
+   "id": "gravado-ao-vivo-no-brasil-1980",
+   "year": 1980,
+   "title": "Gravado ao Vivo no Brasil",
+   "cn": "巴西现场录音",
+   "label": "Philips",
+   "type": "live",
+   "note": "14首版将《为比奥莱塔辩护》与《感谢生活》分轨，部分目录合为13首。",
+   "tag": "",
+   "intro": "流亡岁月在巴西录下的现场专辑，1980年由巴西Philips发行，是她被阿根廷独裁政权驱逐后在拉美巡演的见证。曲目以尤潘基、比奥莱塔·帕拉、维克多·哈拉的作品为骨架，《感谢生活》《回到十七岁》与《与所有人同歌》都在其中。2011年阿根廷重制CD改题《我有那么多兄弟》，是同一张唱片，不应另计一张。",
+   "tracks": [
+    {
+     "es": "Cantor de oficio",
+     "cn": "以歌唱为业",
+     "note": ""
+    },
+    {
+     "es": "Chacarera de las piedras",
+     "cn": "石头的恰卡雷拉",
+     "note": ""
+    },
+    {
+     "es": "Duerme negrito",
+     "cn": "睡吧，小黑孩",
+     "note": ""
+    },
+    {
+     "es": "Antiguos dueños de las flechas",
+     "cn": "箭的旧主人",
+     "note": ""
+    },
+    {
+     "es": "A Víctor",
+     "cn": "致维克多",
+     "note": "悼维克多·哈拉"
+    },
+    {
+     "es": "Plegaria a un labrador",
+     "cn": "为劳动者祈祷",
+     "note": ""
+    },
+    {
+     "es": "San Vicente",
+     "cn": "圣维森特",
+     "note": "个别版误拼San Vincente"
+    },
+    {
+     "es": "Los hermanos",
+     "cn": "兄弟们",
+     "note": ""
+    },
+    {
+     "es": "La carta",
+     "cn": "信",
+     "note": ""
+    },
+    {
+     "es": "Ky Chororo",
+     "cn": "基·乔罗罗",
+     "note": "瓜拉尼语题名"
+    },
+    {
+     "es": "Defensa de Violeta",
+     "cn": "为比奥莱塔辩护",
+     "note": "部分版与下首合为一轨"
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": ""
+    },
+    {
+     "es": "Canción con todos",
+     "cn": "与所有人同歌",
+     "note": ""
+    },
+    {
+     "es": "Volver a los 17",
+     "cn": "回到十七岁",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/release/6115902-Mercedes-Sosa-Gravado-Ao-Vivo-No-Brasil",
+    "https://www.letras.com/mercedes-sosa/discografia/mercedes-sosa-gravado-ao-vivo-no-brasil-1980/"
+   ],
+   "hue": 2
+  },
+  {
+   "id": "a-quien-doy-1981",
    "year": 1981,
-   "title": "A Quien Doy / Cuando Me Acuerdo de Mi País",
-   "cn": "我献给谁 / 当我想起我的祖国",
+   "title": "A quién doy",
+   "cn": "我把琴弦交给谁",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "年份冲突：西维基正文、Discogs艺人页、TodoMusica作1981且称1981年6月巴黎录音；Cancioneros、西维基模板、Qobuz的℗作1980。曲数：阿根廷版11首，含被删三首的完整版14首（Cancioneros合并列示）。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 7
+   "intro": "1981年在巴黎录制、由何塞·路易斯·卡斯蒂涅拉·德·迪奥斯担任音乐指导的流亡之作，声音与拉美视野为之一新。题名曲问离别时把吉他琴弦交给谁，《当我想起我的祖国》《蓝花》与她首录的探戈《醉汉们》同在碟中。阿根廷版因审查删去三首，法国原版才完整呈现其政治锋芒。",
+   "tracks": [
+    {
+     "es": "A quién doy",
+     "cn": "我把琴弦交给谁",
+     "note": "胡利奥·拉卡拉作"
+    },
+    {
+     "es": "Zamba del laurel",
+     "cn": "月桂桑巴",
+     "note": ""
+    },
+    {
+     "es": "La flor azul",
+     "cn": "蓝花",
+     "note": ""
+    },
+    {
+     "es": "Cuando me acuerdo de mi país",
+     "cn": "当我想起我的祖国",
+     "note": "帕特里西奥·曼斯作；只是曲名，不是专辑别名"
+    },
+    {
+     "es": "Los mareados",
+     "cn": "醉汉们",
+     "note": "她首录的探戈"
+    },
+    {
+     "es": "Maturana",
+     "cn": "马图拉纳",
+     "note": "人名"
+    },
+    {
+     "es": "Canción de las simples cosas",
+     "cn": "简单事物之歌",
+     "note": ""
+    },
+    {
+     "es": "El día que me quieras",
+     "cn": "你爱我的那一天",
+     "note": "加德尔探戈"
+    },
+    {
+     "es": "Santafesino de veras",
+     "cn": "真正的圣菲人",
+     "note": "亦作 Santafecino de veras"
+    },
+    {
+     "es": "Mis ganas",
+     "cn": "我的渴望",
+     "note": ""
+    },
+    {
+     "es": "Polleritas",
+     "cn": "小裙子",
+     "note": "含 Pollerita colorada / Carnavalito del duende"
+    },
+    {
+     "es": "Gente humilde",
+     "cn": "卑微的人们",
+     "note": "仅法国/海外原版，阿根廷审查版删去"
+    },
+    {
+     "es": "Sueño con serpientes",
+     "cn": "梦见蛇",
+     "note": "西尔维奥·罗德里格斯作；仅法国/海外原版"
+    },
+    {
+     "es": "Fuego en Anymaná",
+     "cn": "阿尼马纳的火",
+     "note": "仅法国/海外原版"
+    }
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa",
+    "https://www.cancioneros.com/nd/763/0/aqui-ndoymercedessosa",
+    "https://www.qobuz.com/ar-es/album/a-quien-doy-mercedes-sosa/ib1lsbdrwtpdb"
+   ],
+   "hue": 3
   },
   {
-   "id": "como-un-pajaro-libre-1982",
+   "id": "mercedes-sosa-en-argentina-1982",
    "year": 1982,
-   "title": "Como un Pájaro Libre",
-   "cn": "像一只自由的鸟",
+   "title": "Mercedes Sosa en Argentina",
+   "cn": "梅赛德斯·索萨在阿根廷",
+   "label": "Philips",
+   "type": "live",
+   "note": "CD再版18首与原版20首之差已注明。",
+   "tag": "回归之作",
+   "intro": "1982年2月结束流亡回到布宜诺斯艾利斯，在歌剧院连演的现场双张唱片，是阿根廷民主化前夜的文化事件。二十首从《我是面包、我是和平、我是更多》唱到《与所有人同歌》，《如蝉》《我只向神祈求》成为一代人的集体记忆。",
+   "tracks": [
+    {
+     "es": "Soy pan, soy paz, soy más",
+     "cn": "我是面包、我是和平、我是更多",
+     "note": "1991年CD版删去"
+    },
+    {
+     "es": "Duerme negrita",
+     "cn": "睡吧，小黑姑娘",
+     "note": ""
+    },
+    {
+     "es": "Sueño con serpientes",
+     "cn": "梦见蛇",
+     "note": ""
+    },
+    {
+     "es": "María va",
+     "cn": "玛丽亚走着",
+     "note": ""
+    },
+    {
+     "es": "Al jardín de la República",
+     "cn": "去共和国的花园",
+     "note": ""
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": ""
+    },
+    {
+     "es": "Alfonsina y el mar",
+     "cn": "阿尔丰西娜与海",
+     "note": ""
+    },
+    {
+     "es": "El cosechero",
+     "cn": "采棉人",
+     "note": "1991年CD版删去"
+    },
+    {
+     "es": "Como la cigarra",
+     "cn": "如蝉",
+     "note": ""
+    },
+    {
+     "es": "Sólo le pido a Dios",
+     "cn": "我只向神祈求",
+     "note": ""
+    },
+    {
+     "es": "La flor azul",
+     "cn": "蓝色的花",
+     "note": ""
+    },
+    {
+     "es": "Los hermanos",
+     "cn": "兄弟们",
+     "note": ""
+    },
+    {
+     "es": "La arenosa",
+     "cn": "沙地",
+     "note": ""
+    },
+    {
+     "es": "Años",
+     "cn": "岁月",
+     "note": ""
+    },
+    {
+     "es": "Los mareados",
+     "cn": "微醺的人们",
+     "note": ""
+    },
+    {
+     "es": "Cuando ya me empiece a quedar solo",
+     "cn": "当我开始变得孤单",
+     "note": ""
+    },
+    {
+     "es": "Volver a los 17",
+     "cn": "回到十七岁",
+     "note": ""
+    },
+    {
+     "es": "Fuego en Anymana",
+     "cn": "阿尼马纳之火",
+     "note": ""
+    },
+    {
+     "es": "Polleritas",
+     "cn": "小裙子",
+     "note": ""
+    },
+    {
+     "es": "Canción con todos",
+     "cn": "与所有人同歌",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mercedes_Sosa",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa",
+    "https://andesnevados.blogspot.com/search?updated-max=2011-09-08T08:31:00-07:00&max-results=60&reverse-paginate=true"
+   ],
+   "hue": 4
+  },
+  {
+   "id": "como-un-pajaro-libre-1983",
+   "year": 1983,
+   "title": "Como un pájaro libre",
+   "cn": "如一只自由的鸟",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "年份：唱片标℗1982、TodoMusica/Musica.com作1982；Discogs、CMTV、Letras、西维基作1983，取1983。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 8
+   "intro": "归国前后录制的抒情专辑，题名曲以‘如自由的鸟儿飞翔’写母爱与自由。碟中既有维克托·埃雷迪亚、劳尔·卡尔诺塔、玛丽亚·埃莱娜·沃尔什的作品，也有《早起的女人》《独行者的桑巴》等北方民谣，编曲清朗，是她从流亡哀歌转向重返家园的重要过渡。",
+   "tracks": [
+    {
+     "es": "Como un pájaro libre",
+     "cn": "如一只自由的鸟",
+     "note": ""
+    },
+    {
+     "es": "Dulce madera cantora",
+     "cn": "会唱歌的甜木头",
+     "note": "指吉他"
+    },
+    {
+     "es": "Salamanqueando pa' mí",
+     "cn": "为我跳萨拉曼卡舞",
+     "note": ""
+    },
+    {
+     "es": "Grito santiagueño",
+     "cn": "圣地亚哥的呼喊",
+     "note": ""
+    },
+    {
+     "es": "Barco quieto",
+     "cn": "静止的船",
+     "note": "沃尔什作"
+    },
+    {
+     "es": "Fuerza",
+     "cn": "力量",
+     "note": ""
+    },
+    {
+     "es": "Guitarra enlunarada",
+     "cn": "沐着月光的吉他",
+     "note": ""
+    },
+    {
+     "es": "La tempranera",
+     "cn": "早起的女人",
+     "note": ""
+    },
+    {
+     "es": "Doña Ubensa",
+     "cn": "乌本萨夫人",
+     "note": "亦拼 Ubenza"
+    },
+    {
+     "es": "La resentida",
+     "cn": "心怀怨恨的女人",
+     "note": ""
+    },
+    {
+     "es": "Zamba del que anda solo",
+     "cn": "独行者的桑巴",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/release/4502663-Mercedes-Sosa-Como-Un-Pajaro-Libre",
+    "https://www.letras.com/mercedes-sosa/discografia/como-un-pajaro-libre-1983/",
+    "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3663&disco=COMO_UN_PAJARO_LIBRE"
+   ],
+   "hue": 5
   },
   {
    "id": "mercedes-sosa-1983",
    "year": 1983,
-   "title": "Mercedes Sosa",
-   "cn": "梅赛德斯·索萨（同名专辑）",
+   "title": "Mercedes Sosa '83",
+   "cn": "梅赛德斯·索萨 '83",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "封面只印 MERCEDES SOSA，故又作同名专辑 Mercedes Sosa (1983)；与同年 Como un pájaro libre 是两张不同专辑，勿合并。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 9
+   "intro": "常以年份称呼的同名专辑，1983年在布宜诺斯艾利斯、圣保罗、马德里录制，汇聚西尔维奥·罗德里格斯《石磨》《独角兽》、比奥莱塔·帕拉《可诅咒的心》、查理·加西亚《集体无意识》与米尔顿·纳西门托《玛丽亚，玛丽亚》，标志她把新歌、摇滚与巴西音乐全面纳入自己的歌唱版图。",
+   "tracks": [
+    {
+     "es": "La maza",
+     "cn": "石磨",
+     "note": "西尔维奥·罗德里格斯作"
+    },
+    {
+     "es": "Corazón maldito",
+     "cn": "可诅咒的心",
+     "note": "比奥莱塔·帕拉作"
+    },
+    {
+     "es": "María, María",
+     "cn": "玛丽亚，玛丽亚",
+     "note": ""
+    },
+    {
+     "es": "Tríptico mocoví",
+     "cn": "莫科维三联画",
+     "note": "阿里埃尔·拉米雷斯，组曲"
+    },
+    {
+     "es": "Inconsciente colectivo",
+     "cn": "集体无意识",
+     "note": "查理·加西亚作；流媒体标注Live"
+    },
+    {
+     "es": "Un son para Portinari",
+     "cn": "献给波蒂纳里的索恩",
+     "note": ""
+    },
+    {
+     "es": "Tonada del otoño",
+     "cn": "秋日托纳达",
+     "note": "亦作 Tonada de otoño"
+    },
+    {
+     "es": "Simplemente luz",
+     "cn": "只是光",
+     "note": ""
+    },
+    {
+     "es": "Me voy pa'l Mollar",
+     "cn": "我要去莫利亚尔",
+     "note": "组曲"
+    },
+    {
+     "es": "Unicornio",
+     "cn": "独角兽",
+     "note": "西尔维奥·罗德里格斯作"
+    },
+    {
+     "es": "El cóndor vuelve",
+     "cn": "神鹰归来",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.deezer.com/es/album/1250626",
+    "https://andesnevados.blogspot.com/2011/09/mercedes-sosa-83.html",
+    "https://www.cancioneros.com/nd/757/20./mercedessosa83mercedessosa"
+   ],
+   "hue": 6
+  },
+  {
+   "id": "recital-1983",
+   "year": 1983,
+   "title": "Recital",
+   "cn": "独唱会",
+   "label": "Philips",
+   "type": "compilation",
+   "note": "西维基1975年、AllMusic1993年均非首发年。",
+   "tag": "",
+   "intro": "它的价值不在选曲而在两首此前未上大碟的单曲版：《我记得你，阿曼达》出自1969年单曲，《如果歌者沉默》是1973年与瓜拉尼合唱的单曲版。其余十首是六七十年代民谣代表作。AllMusic标1993年是后来的CD版年份，不可作首发年。",
+   "tracks": [
+    {
+     "es": "Triunfo agrario",
+     "cn": "土地的凯旋",
+     "note": ""
+    },
+    {
+     "es": "Me gustan los estudiantes",
+     "cn": "我喜欢学生们",
+     "note": ""
+    },
+    {
+     "es": "Los inundados",
+     "cn": "被水淹的人们",
+     "note": ""
+    },
+    {
+     "es": "A que florezca mi pueblo",
+     "cn": "愿我的人民开花",
+     "note": ""
+    },
+    {
+     "es": "Zamba al zafrero",
+     "cn": "给甘蔗工的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Si se calla el cantor",
+     "cn": "如果歌者沉默",
+     "note": "与瓜拉尼合唱，1973年单曲版"
+    },
+    {
+     "es": "Te recuerdo Amanda",
+     "cn": "我记得你，阿曼达",
+     "note": "1969年单曲版"
+    },
+    {
+     "es": "Zambita de los pobres",
+     "cn": "穷人的小桑巴",
+     "note": ""
+    },
+    {
+     "es": "Canción para mi América",
+     "cn": "为我的美洲而歌",
+     "note": ""
+    },
+    {
+     "es": "Serenata para la tierra de uno",
+     "cn": "为一个人的土地唱小夜曲",
+     "note": ""
+    },
+    {
+     "es": "Hasta la victoria",
+     "cn": "直至胜利",
+     "note": ""
+    },
+    {
+     "es": "Cuando tenga la tierra",
+     "cn": "当我拥有土地",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/release/7889058-Mercedes-Sosa-Recital",
+    "https://perrerac.org/album/mercedes-sosa-recital-1983/13574/",
+    "https://www.cancioneros.com/nd/801/20/recitalmercedessosa"
+   ],
+   "hue": 7
   },
   {
    "id": "sera-posible-el-sur-1984",
    "year": 1984,
-   "title": "¿Será Posible el Sur?",
-   "cn": "南方还有可能吗？",
+   "title": "¿Será posible el Sur?",
+   "cn": "南方可能吗？",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "年份、厂牌无误；补10曲。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 0
+   "intro": "民主回归后最具政治与文化冲击力的专辑之一。埃雷迪亚《我们仍在歌唱》、胡利奥·努姆豪泽《一切都在变》、佩特科·卡拉巴哈尔《如空中的鸟》成为她此后数十年的标志曲；巴西作者米尔顿·纳西门托、维托尔与克莱顿·拉米尔的加入，又把‘南方’写成整个拉丁美洲的共同问题。",
+   "tracks": [
+    {
+     "es": "Todavía cantamos",
+     "cn": "我们仍在歌唱",
+     "note": "维克托·埃雷迪亚作"
+    },
+    {
+     "es": "Corazón de estudiante",
+     "cn": "学生的心",
+     "note": ""
+    },
+    {
+     "es": "Agosto en Tucumán",
+     "cn": "图库曼的八月",
+     "note": ""
+    },
+    {
+     "es": "Pequeña",
+     "cn": "小小的她",
+     "note": "探戈"
+    },
+    {
+     "es": "Todo cambia",
+     "cn": "一切都在变",
+     "note": "胡利奥·努姆豪泽作"
+    },
+    {
+     "es": "¿Será posible el Sur?",
+     "cn": "南方可能吗？",
+     "note": ""
+    },
+    {
+     "es": "Como pájaros en el aire",
+     "cn": "如空中的鸟",
+     "note": ""
+    },
+    {
+     "es": "Siembra",
+     "cn": "播种",
+     "note": ""
+    },
+    {
+     "es": "Mi abuela bailó la zamba",
+     "cn": "我的祖母跳过桑巴",
+     "note": ""
+    },
+    {
+     "es": "Vira viró",
+     "cn": "转啊转",
+     "note": "葡萄牙语"
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/release/14611224-Mercedes-Sosa-Sera-Posible-El-Sur?srsltid=AfmBOoru_rp2x4gGiPH_DDVzdR7Oit5fshVTyASKmQ2loOJt4QRv9e0i",
+    "https://www.letras.com/mercedes-sosa/discografia/sera-posible-el-sur-1984/",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 8
+  },
+  {
+   "id": "corazon-americano-1985",
+   "year": 1985,
+   "title": "Corazón Americano",
+   "cn": "美洲之心",
+   "label": "Philips",
+   "type": "live",
+   "note": "录于1984年、发行于1985年，个别版标1986年；11首目录是合并了两版《大地之歌》。 三人联名现场盘，按录音性质归live，合作关系见曲目注。",
+   "tag": "",
+   "intro": "1984年12月21日在布宜诺斯艾利斯贝莱斯球场，与巴西的米尔顿·纳西门托、阿根廷的莱昂·希埃科同台的现场录音，1985年发行，三国新歌传统在此交汇。《回到十七岁》《梦见蛇》《我只向神祈求》由三人交错领唱，《大地之歌》还保留一段索萨的朗诵版。部分目录把朗诵版与歌唱版合并而作十一首，按原盘应为十二首。",
+   "tracks": [
+    {
+     "es": "Río de las penas",
+     "cn": "忧伤之河",
+     "note": "三人合唱"
+    },
+    {
+     "es": "Canción para Carito",
+     "cn": "给卡丽托的歌",
+     "note": "希埃科领唱"
+    },
+    {
+     "es": "Volver a los 17",
+     "cn": "回到十七岁",
+     "note": "三人合唱"
+    },
+    {
+     "es": "Circo Marimbondo",
+     "cn": "黄蜂马戏团",
+     "note": "纳西门托领唱，拼写亦作Maribondo"
+    },
+    {
+     "es": "Casamiento de negros",
+     "cn": "黑人的婚礼",
+     "note": "希埃科与纳西门托"
+    },
+    {
+     "es": "Cio da terra",
+     "cn": "大地之歌",
+     "note": "索萨与纳西门托"
+    },
+    {
+     "es": "Cio da terra",
+     "cn": "大地之歌",
+     "note": "朗诵版，索萨"
+    },
+    {
+     "es": "Sueño con serpientes",
+     "cn": "梦见蛇",
+     "note": "索萨与纳西门托"
+    },
+    {
+     "es": "San Vicente",
+     "cn": "圣维森特",
+     "note": "索萨与纳西门托"
+    },
+    {
+     "es": "Cuando tenga la tierra",
+     "cn": "当我拥有土地",
+     "note": "索萨"
+    },
+    {
+     "es": "Sólo le pido a Dios",
+     "cn": "我只向神祈求",
+     "note": "索萨与希埃科"
+    },
+    {
+     "es": "Corazón de estudiante",
+     "cn": "学生之心",
+     "note": "三人合唱"
+    }
+   ],
+   "sources": [
+    "https://datos.bne.es/edicion/biso0000598292.html",
+    "https://perrerac.org/album/mercedes-sosa-leon-gieco-milton-nascimento-corazon-americano-1985/3791/",
+    "http://es.wikipedia.org/wiki/Coraz%C3%B3n_americano_/_El_gran_concierto"
+   ],
+   "hue": 9
   },
   {
    "id": "vengo-a-ofrecer-mi-corazon-1985",
    "year": 1985,
-   "title": "Vengo a Ofrecer Mi Corazón",
+   "title": "Vengo a ofrecer mi corazón",
    "cn": "我来献上我的心",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "Discogs个别条目为1987年再版；阿根廷/西班牙/美国原版均为1985。专辑名省去 Yo，首曲全名含 Yo。",
    "tag": "复出后的温柔之作",
-   "intro": "回归后中期代表作，同名曲为菲托·帕埃斯所作，收录《Razón de vivir》。单源核实（VinylScout／Spotify数据），请谨慎使用。",
+   "intro": "以菲托·派斯摇滚名曲《我来献上我的心》开篇——‘谁说一切都已失去’成为民主年代的慰藉。埃雷迪亚《活下去的理由》《母亲中的母亲》、米尔顿《生命的舞会》与莱昂·希埃科《献给卡里托的歌》并列，民谣、摇滚与巴西音乐在此自然交融，是她八十年代最受欢迎的录音室专辑之一。",
    "tracks": [
     {
      "es": "Yo vengo a ofrecer mi corazón",
      "cn": "我来献上我的心",
-     "note": ""
+     "note": "菲托·派斯作"
     },
     {
      "es": "Razón de vivir",
-     "cn": "活着的理由",
+     "cn": "活下去的理由",
      "note": ""
     },
     {
-     "es": "Quiero amar a mi país",
+     "es": "Quiero amar mi país",
      "cn": "我想爱我的祖国",
-     "note": ""
+     "note": "亦作 Quiero amar a mi país"
     },
     {
      "es": "Los bailes de la vida",
-     "cn": "生命之舞",
+     "cn": "生命的舞会",
      "note": ""
     },
     {
@@ -637,26 +2310,31 @@ window.SOSA_DATA={
     },
     {
      "es": "Zamba del duraznillo",
-     "cn": "小桃树的桑巴",
+     "cn": "小桃树桑巴",
      "note": ""
     },
     {
      "es": "Entre a mi pago sin golpear",
-     "cn": "悄悄走进我的故乡",
+     "cn": "请不敲门就进我的家乡",
      "note": ""
     },
     {
      "es": "Canción para Carito",
      "cn": "献给卡里托的歌",
-     "note": "与 León Gieco 合唱"
+     "note": "亦简称 Carito"
     },
     {
      "es": "Venas abiertas",
      "cn": "敞开的血管",
-     "note": ""
+     "note": "与库阿尔特托·苏派合唱"
     }
    ],
-   "hue": 1
+   "sources": [
+    "https://www.discogs.com/release/4314388-Mercedes-Sosa-Vengo-A-Ofrecer-Mi-Coraz%C3%B3n",
+    "https://perrerac.org/album/mercedes-sosa-vengo-ofrecer-corazon-1985/5765/",
+    "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2778&disco=VENGO_A_OFRECER_MI_CORAZ%26Oacute;N"
+   ],
+   "hue": 0
   },
   {
    "id": "mercedes-sosa-86-1986",
@@ -665,11 +2343,67 @@ window.SOSA_DATA={
    "cn": "梅赛德斯·索萨 '86",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "首曲 Murieta/Murrieta、末曲 La mazamorra/Digo la mazamorra 拼写与题名在LP与流媒体间不一，已注明。 年份、厂牌无误；补10曲。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 2
+   "intro": "以聂鲁达诗谱曲的《奔跑吧，穆列塔》开篇，马尔卡马乐团伴奏；探戈《向南的心》有班多钮大师莱奥波尔多·费德里科助阵。蓝白两色、阳光下的劳作、基督徒之死与玉米粥等意象，把祖国、信仰与日常食物写进同一张唱片，是她八十年代中期沉稳而富象征意味的一作。",
+   "tracks": [
+    {
+     "es": "Galopa, Murieta",
+     "cn": "奔跑吧，穆列塔",
+     "note": "亦拼 Murrieta；马尔卡马伴奏"
+    },
+    {
+     "es": "Azul y blanco en mi corazón",
+     "cn": "我心中的蓝与白",
+     "note": ""
+    },
+    {
+     "es": "El corazón al sur",
+     "cn": "向南的心",
+     "note": "探戈"
+    },
+    {
+     "es": "Agüita demorada",
+     "cn": "迟到的细水",
+     "note": ""
+    },
+    {
+     "es": "Cuando se muere un Cristiano",
+     "cn": "当一个基督徒死去",
+     "note": ""
+    },
+    {
+     "es": "Canción y huayno",
+     "cn": "歌与瓦伊诺",
+     "note": "马尔卡马伴奏"
+    },
+    {
+     "es": "Solito y sin flor",
+     "cn": "孤单一人，没有花",
+     "note": ""
+    },
+    {
+     "es": "Bajo el azote del sol",
+     "cn": "在烈日的鞭打下",
+     "note": ""
+    },
+    {
+     "es": "Somos hoy",
+     "cn": "我们是今天",
+     "note": ""
+    },
+    {
+     "es": "La mazamorra",
+     "cn": "玉米粥",
+     "note": "流媒体作 Digo la mazamorra"
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/release/4928059-Mercedes-Sosa-Mercedes-Sosa-86?srsltid=AfmBOorUtLtMelWONv5z-T55msoqd9LE_fELigNZl4a_aNn6mWOwBx2o",
+    "https://www.deezer.com/es/album/908974",
+    "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3664&disco=MERCEDES_SOSA_'86"
+   ],
+   "hue": 1
   },
   {
    "id": "mercedes-sosa-87-1987",
@@ -678,50 +2412,820 @@ window.SOSA_DATA={
    "cn": "梅赛德斯·索萨 '87",
    "label": "Philips",
    "type": "studio",
-   "note": "",
+   "note": "Musica.com的'87曲目表混入'86的 Somos hoy、Azul y blanco 等，系错误，勿用。哥伦比亚版以 Todo a pulmón 为题名。 年份、厂牌无误；补10曲。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
+   "intro": "合作者阵容耀眼的一年：与巴勃罗·米拉内斯唱《时间，无情的时间》、与特蕾莎·帕罗迪唱《船夫佩德罗》、与菲托·派斯唱《空气的一部分》、与维克托·埃雷迪亚唱《阿亚·马尔凯·基利亚》。开篇亚历杭德罗·莱尔纳《全靠肺活量》更成为她晚年舞台的励志标志。",
+   "tracks": [
+    {
+     "es": "Todo a pulmón",
+     "cn": "全靠肺活量",
+     "note": "亚历杭德罗·莱尔纳作"
+    },
+    {
+     "es": "El tiempo, el implacable, el que pasó",
+     "cn": "时间，无情的时间，逝去的时间",
+     "note": "与巴勃罗·米拉内斯合唱"
+    },
+    {
+     "es": "Zamba de los mineros",
+     "cn": "矿工桑巴",
+     "note": ""
+    },
+    {
+     "es": "Pedro canoero",
+     "cn": "船夫佩德罗",
+     "note": "与特蕾莎·帕罗迪合唱"
+    },
+    {
+     "es": "Barrio de la Cruz",
+     "cn": "十字架街区",
+     "note": "奇科·布阿尔克 Brejo da Cruz 的西语版"
+    },
+    {
+     "es": "Parte del aire",
+     "cn": "空气的一部分",
+     "note": "与菲托·派斯合唱"
+    },
+    {
+     "es": "A un semejante",
+     "cn": "致一个同类",
+     "note": ""
+    },
+    {
+     "es": "Aya Marcay Quilla",
+     "cn": "阿亚·马尔凯·基利亚",
+     "note": "与维克托·埃雷迪亚合唱"
+    },
+    {
+     "es": "El sueño de la vendimia",
+     "cn": "葡萄收获之梦",
+     "note": ""
+    },
+    {
+     "es": "Tiempo de libertad",
+     "cn": "自由的时光",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/master/557039-Mercedes-Sosa-Mercedes-Sosa",
+    "https://www.cancioneros.com/nd/770/14/mercedes-sosa-87-mercedes-sosa",
+    "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3669&disco=MERCEDES_SOSA_'87"
+   ],
+   "hue": 2
+  },
+  {
+   "id": "amigos-mios-1988",
+   "year": 1988,
+   "title": "Amigos Míos",
+   "cn": "我的朋友们",
+   "label": "Philips",
+   "type": "compilation",
+   "note": "原版LP12首，《15 Éxitos》扩充版15首；西维基误作录音室。 核实结论：精选，非录音室。",
+   "tag": "",
+   "intro": "1988年的合唱精选，西维基误列录音室专辑，Discogs各版都标精选，内容也全是此前录音的重新编排。原版黑胶十二首，以与纳西门托、贝思·卡瓦略、帕布罗·米拉内斯、特雷莎·帕罗迪等人的对唱为主；同年美版扩充为《十五首金曲》，添入《一切都在变》等三首。",
+   "tracks": [
+    {
+     "es": "Sueño con serpientes",
+     "cn": "梦见蛇",
+     "note": "与纳西门托合唱"
+    },
+    {
+     "es": "Aya Marcay Quilla",
+     "cn": "阿亚·马尔凯·基亚",
+     "note": "克丘亚语题，与埃雷迪亚合唱"
+    },
+    {
+     "es": "Sólo le pido a Dios",
+     "cn": "我只向神祈求",
+     "note": "与贝思·卡瓦略合唱"
+    },
+    {
+     "es": "Inconsciente colectivo",
+     "cn": "集体无意识",
+     "note": "与纳西门托合唱，个别版拼Inconciente"
+    },
+    {
+     "es": "El manco Arana",
+     "cn": "独臂阿拉纳",
+     "note": "与Los Andariegos"
+    },
+    {
+     "es": "El tiempo, el implacable, el que pasó",
+     "cn": "时间，那无情的、已逝去的",
+     "note": "与米拉内斯合唱"
+    },
+    {
+     "es": "Todo cambia",
+     "cn": "一切都在变",
+     "note": "扩充版加曲"
+    },
+    {
+     "es": "María, María",
+     "cn": "玛丽亚，玛丽亚",
+     "note": "扩充版加曲"
+    },
+    {
+     "es": "Años",
+     "cn": "岁月",
+     "note": "与法格纳合唱"
+    },
+    {
+     "es": "Venas abiertas",
+     "cn": "打开的血管",
+     "note": "与Cuarteto Zupay"
+    },
+    {
+     "es": "Alfonsina y el mar",
+     "cn": "阿尔丰西娜与海",
+     "note": ""
+    },
+    {
+     "es": "Parte del aire",
+     "cn": "空气的一部分",
+     "note": "与菲托·派斯合唱"
+    },
+    {
+     "es": "Siembra",
+     "cn": "播种",
+     "note": "与克莱通与克莱迪尔合唱"
+    },
+    {
+     "es": "Pedro canoero",
+     "cn": "船夫佩德罗",
+     "note": "与帕罗迪合唱"
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": "扩充版加曲，现场版"
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/master/857637-Mercedes-Sosa-Amigos-Mios",
+    "https://www.cancioneros.com/nd/771/0/amigos-mios-mercedes-sosa",
+    "https://music.apple.com/ni/album/amigos-m%C3%ADos/1443295485"
+   ],
    "hue": 3
+  },
+  {
+   "id": "live-in-europe-1989",
+   "year": 1989,
+   "title": "Live in Europe",
+   "cn": "欧洲现场",
+   "label": "Tropical Music",
+   "type": "live",
+   "note": "录音1987年、首发1989年、阿根廷版1990年；1994年条目为再版。",
+   "tag": "",
+   "intro": "1987年5月25日在荷兰莱顿剧场录下的欧洲巡演现场，1989年先由德国Tropical Music以英文题名发行，1990年阿根廷Philips卡带改称《欧洲现场》西班牙文题。十二首以《一切都在变》《矿工的桑巴》《打开的血管》为代表，是她流亡后重返欧洲舞台的成熟之作。旧目录另列的1994年同名盘只是再版，不应重复计数。",
+   "tracks": [
+    {
+     "es": "Zamba de los mineros",
+     "cn": "矿工的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Entre a mi pago sin golpear",
+     "cn": "不必敲门，进我的故乡来",
+     "note": ""
+    },
+    {
+     "es": "Ky Chororo",
+     "cn": "基·乔罗罗",
+     "note": ""
+    },
+    {
+     "es": "Tren a Cartagena",
+     "cn": "去卡塔赫纳的火车",
+     "note": ""
+    },
+    {
+     "es": "Como pájaros en el aire",
+     "cn": "如空中的鸟",
+     "note": ""
+    },
+    {
+     "es": "Doña Ubensa",
+     "cn": "乌本萨夫人",
+     "note": "拼写亦作Doña Ubenza"
+    },
+    {
+     "es": "Solito y sin flor",
+     "cn": "孤身无花",
+     "note": ""
+    },
+    {
+     "es": "Todo cambia",
+     "cn": "一切都在变",
+     "note": ""
+    },
+    {
+     "es": "Venas abiertas",
+     "cn": "打开的血管",
+     "note": ""
+    },
+    {
+     "es": "Galopa Murrieta",
+     "cn": "穆列塔疾驰",
+     "note": ""
+    },
+    {
+     "es": "Antiguos dueños de las flechas",
+     "cn": "箭的旧主人",
+     "note": ""
+    },
+    {
+     "es": "Dulce madera cantora",
+     "cn": "甜美的歌唱之木",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/release/9053331-Mercedes-Sosa-Live-In-Europe",
+    "https://critiquebrainz.org/release-group/3834433a-f42e-3e4e-94a5-90ff211afc54",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 4
+  },
+  {
+   "id": "de-mi-1991",
+   "year": 1991,
+   "title": "De Mí",
+   "cn": "关于我",
+   "label": "Philips",
+   "type": "live",
+   "note": "黑胶作12首（末首合并），Cancioneros分作13首；与1991年12月20日Ferro球场同名大演出歌单不是一回事，专辑确切场次（存疑）。 核实结论：现场专辑，非录音室。",
+   "tag": "",
+   "intro": "常被聚合站误标为录音室专辑，实为1991年在布宜诺斯艾利斯录下的现场盘，英西维基与歌词站都归入现场类，《金盘》精选引用本盘多首时也标注现场版。曲目偏向当时新作，与胡莉娅·森科合唱《哦，会是什么》，Oveja Negra乐队多首伴奏，末尾《关于我》连着《玛丽亚，玛丽亚》片段收束。",
+   "tracks": [
+    {
+     "es": "La estrella azul",
+     "cn": "蓝色的星",
+     "note": ""
+    },
+    {
+     "es": "Retrato",
+     "cn": "肖像",
+     "note": ""
+    },
+    {
+     "es": "Despertar",
+     "cn": "醒来",
+     "note": ""
+    },
+    {
+     "es": "Madurando sueños",
+     "cn": "让梦想成熟",
+     "note": ""
+    },
+    {
+     "es": "Canciones y momentos",
+     "cn": "歌与时刻",
+     "note": ""
+    },
+    {
+     "es": "Oh, qué será",
+     "cn": "哦，会是什么",
+     "note": "与胡莉娅·森科合唱"
+    },
+    {
+     "es": "El tiempo es veloz",
+     "cn": "时间飞快",
+     "note": "Oveja Negra伴奏"
+    },
+    {
+     "es": "Oh, melancolía",
+     "cn": "哦，忧郁",
+     "note": ""
+    },
+    {
+     "es": "Una canción posible",
+     "cn": "一首可能的歌",
+     "note": ""
+    },
+    {
+     "es": "Cristal",
+     "cn": "水晶",
+     "note": ""
+    },
+    {
+     "es": "Taki Ongoy II",
+     "cn": "塔基·翁戈伊之二",
+     "note": "Oveja Negra伴奏"
+    },
+    {
+     "es": "De mí",
+     "cn": "关于我",
+     "note": "Oveja Negra伴奏"
+    },
+    {
+     "es": "María, María",
+     "cn": "玛丽亚，玛丽亚",
+     "note": "片段，与上首连成现场组曲"
+    }
+   ],
+   "sources": [
+    "https://www.cancioneros.com/nd/773/20/de-mi-mercedes-sosa",
+    "https://www.letras.com/mercedes-sosa/discografia/de-mi-1991/",
+    "https://acordes.lacuerda.net/mercedes_sosa/canciones_y_momentos.shtml"
+   ],
+   "hue": 5
+  },
+  {
+   "id": "30-anos-1993",
+   "year": 1993,
+   "title": "30 Años",
+   "cn": "三十年",
+   "label": "PolyGram",
+   "type": "compilation",
+   "note": "流媒体客座标注有误，见曲目注。",
+   "tag": "",
+   "intro": "1993年纪念出道三十年的二十首精选，是她流亡归来后第二阶段的代表作合集：《木桩》《一切都在变》《独角兽》《给卡丽托的歌》与现场版《如蝉》都在其中。曲目顺序各来源一致，可放心收录。豆瓣上这张精选评分为9.4分、仅1条评论，也侧面说明她在中国何等冷门。",
+   "tracks": [
+    {
+     "es": "La maza",
+     "cn": "木桩",
+     "note": "流媒体误挂夏奇拉，非本版"
+    },
+    {
+     "es": "María, María",
+     "cn": "玛丽亚，玛丽亚",
+     "note": ""
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": ""
+    },
+    {
+     "es": "Todo cambia",
+     "cn": "一切都在变",
+     "note": ""
+    },
+    {
+     "es": "Sólo le pido a Dios",
+     "cn": "我只向神祈求",
+     "note": "现场版，与希埃科"
+    },
+    {
+     "es": "Canción con todos",
+     "cn": "与所有人同歌",
+     "note": ""
+    },
+    {
+     "es": "Años",
+     "cn": "岁月",
+     "note": ""
+    },
+    {
+     "es": "Alfonsina y el mar",
+     "cn": "阿尔丰西娜与海",
+     "note": ""
+    },
+    {
+     "es": "María va",
+     "cn": "玛丽亚走着",
+     "note": "现场版，与塔拉戈·罗斯"
+    },
+    {
+     "es": "Unicornio",
+     "cn": "独角兽",
+     "note": ""
+    },
+    {
+     "es": "Canción para Carito",
+     "cn": "给卡丽托的歌",
+     "note": ""
+    },
+    {
+     "es": "Luna tucumana",
+     "cn": "图库曼的月亮",
+     "note": ""
+    },
+    {
+     "es": "Hermano dame tu mano",
+     "cn": "兄弟，把手给我",
+     "note": ""
+    },
+    {
+     "es": "Como la cigarra",
+     "cn": "如蝉",
+     "note": "现场版"
+    },
+    {
+     "es": "Si se calla el cantor",
+     "cn": "如果歌者沉默",
+     "note": "现场版，与瓜拉尼"
+    },
+    {
+     "es": "Inconsciente colectivo",
+     "cn": "集体无意识",
+     "note": "现场版，与纳西门托、查利·加西亚"
+    },
+    {
+     "es": "La arenosa",
+     "cn": "沙地",
+     "note": ""
+    },
+    {
+     "es": "Duerme negrito",
+     "cn": "睡吧，小黑孩",
+     "note": ""
+    },
+    {
+     "es": "Al jardín de la República",
+     "cn": "去共和国的花园",
+     "note": ""
+    },
+    {
+     "es": "Y dale alegría a mi corazón",
+     "cn": "让我的心快乐吧",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/release/3605526-Mercedes-Sosa-30-A%C3%B1os",
+    "https://www.cancioneros.com/nd/774/0/30-anos-mercedes-sosa",
+    "https://www.deezer.com/mx/album/150710522"
+   ],
+   "hue": 6
   },
   {
    "id": "sino-1993",
    "year": 1993,
    "title": "Sino",
    "cn": "命运",
-   "label": "Philips / Polygram",
+   "label": "Philips",
    "type": "studio",
-   "note": "完整曲目单未找到（未核实）；仅确认一首《Cinco Siglos Igual》（与 Jaime Torres 合作）。",
+   "note": "旧站称找不到曲目不成立：12曲完整可查，《Cinco siglos igual》为末曲。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 4
+   "intro": "九十年代初的成熟之作：菲托·派斯《让欢乐来到我心》开篇，埃拉迪娅·布拉斯克斯《尊崇生命》、卢乔·达拉《卡鲁索》、探戈《最后的醉意》与莱昂·希埃科《五百年依然如此》收尾。殖民五百年之际唱‘五百年依然如此’，把个人命运与大陆历史叠在一起，沉痛而不失希望。",
+   "tracks": [
+    {
+     "es": "Y dale alegría a mi corazón",
+     "cn": "让欢乐来到我的心",
+     "note": "菲托·派斯作"
+    },
+    {
+     "es": "Honrar la vida",
+     "cn": "尊崇生命",
+     "note": "CMTV标注现场版"
+    },
+    {
+     "es": "La solitaria",
+     "cn": "孤独的女人",
+     "note": ""
+    },
+    {
+     "es": "Caruso",
+     "cn": "卡鲁索",
+     "note": "卢乔·达拉作"
+    },
+    {
+     "es": "Río de camalotes",
+     "cn": "浮萍之河",
+     "note": ""
+    },
+    {
+     "es": "Luna",
+     "cn": "月亮",
+     "note": ""
+    },
+    {
+     "es": "Sino",
+     "cn": "命运",
+     "note": "部分来源误作 Sina"
+    },
+    {
+     "es": "La última curda",
+     "cn": "最后的醉意",
+     "note": "探戈"
+    },
+    {
+     "es": "Encuentros y despedidas",
+     "cn": "相遇与告别",
+     "note": "米尔顿·纳西门托作"
+    },
+    {
+     "es": "Palito de tola",
+     "cn": "托拉木棍",
+     "note": ""
+    },
+    {
+     "es": "La media pena",
+     "cn": "半分悲伤",
+     "note": ""
+    },
+    {
+     "es": "Cinco siglos igual",
+     "cn": "五百年依然如此",
+     "note": "莱昂·希埃科词"
+    }
+   ],
+   "sources": [
+    "https://www.deezer.com/us/album/150706142",
+    "https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3665&disco=SINO",
+    "https://andesnevados.blogspot.com/2011/09/mercedes-sosa-sino.html",
+    "https://www.letras.com/mercedes-sosa/discografia/sino-1992/"
+   ],
+   "hue": 7
   },
   {
    "id": "gestos-de-amor-1994",
    "year": 1994,
-   "title": "Gestos de Amor",
+   "title": "Gestos de amor",
    "cn": "爱的姿态",
    "label": "Polydor",
    "type": "studio",
-   "note": "",
+   "note": "厂牌：TodoMusica作Polydor、专辑内页作PolyGram 526354-2、2010再版作Philips；取Polydor（PolyGram旗下）。 补16曲；厂牌以Polydor为准。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 5
+   "intro": "十六首的丰盛专辑，探戈、民谣与作者歌曲交织：与尼尔达·费尔南德斯合唱《我的爱》、与罗伯托·戈耶内切合唱《醉汉们》，另有菲托·派斯《一条裙子和一份爱》、斯汀《脆弱》西语版、皮亚佐拉《我回到南方》与戈伊蒂索洛诗《给胡莉娅的话》，尽显她跨越体裁的包容力。",
+   "tracks": [
+    {
+     "es": "Mon amour",
+     "cn": "我的爱",
+     "note": "法语题名；与尼尔达·费尔南德斯合唱"
+    },
+    {
+     "es": "El puente de los suspiros",
+     "cn": "叹息桥",
+     "note": "查布卡·格兰达作"
+    },
+    {
+     "es": "Como dos extraños",
+     "cn": "如两个陌生人",
+     "note": "探戈"
+    },
+    {
+     "es": "De fiesta en fiesta",
+     "cn": "从一个节日到另一个节日",
+     "note": ""
+    },
+    {
+     "es": "Un vestido y un amor",
+     "cn": "一条裙子和一份爱",
+     "note": "菲托·派斯作"
+    },
+    {
+     "es": "Los mareados",
+     "cn": "醉汉们",
+     "note": "与罗伯托·戈耶内切合唱"
+    },
+    {
+     "es": "Fragilidad",
+     "cn": "脆弱",
+     "note": "斯汀 Fragile 西语版"
+    },
+    {
+     "es": "Por un solo gesto de amor",
+     "cn": "只为一个爱的姿态",
+     "note": ""
+    },
+    {
+     "es": "Caserón de tejas",
+     "cn": "瓦顶大宅",
+     "note": "探戈"
+    },
+    {
+     "es": "De alguna manera",
+     "cn": "以某种方式",
+     "note": "路易斯·爱德华多·奥特作"
+    },
+    {
+     "es": "Vuelvo al sur",
+     "cn": "我回到南方",
+     "note": "皮亚佐拉/索拉纳斯作"
+    },
+    {
+     "es": "Pescadores de mi río",
+     "cn": "我河上的渔夫",
+     "note": ""
+    },
+    {
+     "es": "Serenatero de bombos",
+     "cn": "敲大鼓唱小夜曲的人",
+     "note": ""
+    },
+    {
+     "es": "Estas alas nuevas",
+     "cn": "这双新翅膀",
+     "note": ""
+    },
+    {
+     "es": "Palabras para Julia",
+     "cn": "给胡莉娅的话",
+     "note": ""
+    },
+    {
+     "es": "Vidala de la soledad",
+     "cn": "孤独的维达拉",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.todomusica.org/mercedes_sosa/disco_gestos_de_amor_.shtml",
+    "https://www.cancioneros.com/nd/776/0/gestos-de-amor-mercedes-sosa",
+    "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2772&disco=GESTOS_DE_AMOR"
+   ],
+   "hue": 8
+  },
+  {
+   "id": "oro-1995",
+   "year": 1995,
+   "title": "Oro",
+   "cn": "金",
+   "label": "PolyGram",
+   "type": "compilation",
+   "note": "个别目录作1996年。 厂牌补PolyGram。",
+   "tag": "",
+   "intro": "1995年12月PolyGram发行的十七首精选，取材1969至1994年，偏重八九十年代：《我来献上我的心》《活着的理由》《一袭长裙与一份爱》与《关于我》现场盘的数首都在其中。不要与1975年的《金唱片》混淆，两张毫无关系。部分流媒体标1996年，是平台上架年份。",
+   "tracks": [
+    {
+     "es": "De mí",
+     "cn": "关于我",
+     "note": "现场版"
+    },
+    {
+     "es": "Yo vengo a ofrecer mi corazón",
+     "cn": "我来献上我的心",
+     "note": ""
+    },
+    {
+     "es": "El tiempo es veloz",
+     "cn": "时间飞快",
+     "note": "现场版"
+    },
+    {
+     "es": "Parte del aire",
+     "cn": "空气的一部分",
+     "note": ""
+    },
+    {
+     "es": "Cuando ya me empiece a quedar solo",
+     "cn": "当我开始变得孤单",
+     "note": "个别目录标现场版"
+    },
+    {
+     "es": "Razón de vivir",
+     "cn": "活着的理由",
+     "note": ""
+    },
+    {
+     "es": "Corazón de estudiante",
+     "cn": "学生之心",
+     "note": ""
+    },
+    {
+     "es": "Retrato",
+     "cn": "肖像",
+     "note": "现场版"
+    },
+    {
+     "es": "Volver a los 17",
+     "cn": "回到十七岁",
+     "note": ""
+    },
+    {
+     "es": "Un vestido y un amor",
+     "cn": "一袭长裙与一份爱",
+     "note": ""
+    },
+    {
+     "es": "Años",
+     "cn": "岁月",
+     "note": ""
+    },
+    {
+     "es": "Cristal",
+     "cn": "水晶",
+     "note": "现场版"
+    },
+    {
+     "es": "Es Sudamérica mi voz",
+     "cn": "我的声音是南美洲",
+     "note": ""
+    },
+    {
+     "es": "La estrella azul",
+     "cn": "蓝色的星",
+     "note": "现场版"
+    },
+    {
+     "es": "Juana Azurduy",
+     "cn": "胡安娜·阿苏尔杜伊",
+     "note": ""
+    },
+    {
+     "es": "Pedro canoero",
+     "cn": "船夫佩德罗",
+     "note": ""
+    },
+    {
+     "es": "Todo cambia",
+     "cn": "一切都在变",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.cancioneros.com/nd/777/20/oro-mercedes-sosa",
+    "https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2771&disco=ORO",
+    "https://www.todomusica.org/mercedes_sosa/disco_oro.shtml"
+   ],
+   "hue": 9
   },
   {
    "id": "escondido-en-mi-pais-1996",
    "year": 1996,
-   "title": "Escondido en Mi País",
-   "cn": "藏身我的祖国",
+   "title": "Escondido en mi país",
+   "cn": "藏在我的祖国",
    "label": "Polydor",
    "type": "studio",
-   "note": "",
+   "note": "Discogs个别条目年份1995，多数来源及美国版为1996，取1996。首曲 Viejas promesas 被CMTV误拼 Vejas。 补15曲（含附赠曲）；厂牌Polydor。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 6
+   "intro": "回归北方民谣根源的一作：佩特科·卡拉巴哈尔多首作品、《狭窄的街道》《蓝眼睛》《通往蒙特罗斯的桑巴》与玻利维亚瓦伊诺并置；与埃雷迪亚合唱《我血肉的一部分》、与希埃科合唱的附赠曲《路易斯的圣诞》收尾。题名中的‘藏’，是把故乡藏进歌里随身携带。",
+   "tracks": [
+    {
+     "es": "Viejas promesas",
+     "cn": "旧日的承诺",
+     "note": "CMTV误拼 Vejas"
+    },
+    {
+     "es": "Si llega a ser tucumana",
+     "cn": "如果她成了图库曼人",
+     "note": ""
+    },
+    {
+     "es": "Para cantar he nacido",
+     "cn": "我为歌唱而生",
+     "note": "与佩特科·卡拉巴哈尔"
+    },
+    {
+     "es": "Escondido en mi país",
+     "cn": "藏在我的祖国",
+     "note": "亦作 Escondido de mi país (o mi país escondido)"
+    },
+    {
+     "es": "Calle angosta",
+     "cn": "狭窄的街道",
+     "note": ""
+    },
+    {
+     "es": "Ojos azules",
+     "cn": "蓝眼睛",
+     "note": "玻利维亚瓦伊诺"
+    },
+    {
+     "es": "Zamba a Monteros",
+     "cn": "献给蒙特罗斯的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Sube, sube, sube",
+     "cn": "上升，上升，上升",
+     "note": ""
+    },
+    {
+     "es": "El otro país",
+     "cn": "另一个国家",
+     "note": ""
+    },
+    {
+     "es": "Canción de amor para mi patria",
+     "cn": "献给祖国的情歌",
+     "note": ""
+    },
+    {
+     "es": "Un pedazo de mi sangre",
+     "cn": "我血肉的一部分",
+     "note": "与维克托·埃雷迪亚合唱"
+    },
+    {
+     "es": "Ñare Bainolec",
+     "cn": "尼亚雷·拜诺莱克",
+     "note": "瓜拉尼语题名"
+    },
+    {
+     "es": "Regreso a la tonada",
+     "cn": "回到托纳达",
+     "note": ""
+    },
+    {
+     "es": "Milonga por él",
+     "cn": "为他唱的米隆加",
+     "note": ""
+    },
+    {
+     "es": "La Navidad de Luis",
+     "cn": "路易斯的圣诞",
+     "note": "附赠曲；与莱昂·希埃科合唱"
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/release/7767350",
+    "https://www.todomusica.org/mercedes_sosa/disco_escondido_en_mi_pais_.shtml",
+    "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2770&disco=ESCONDIDO_EN_MI_PA%26Iacute;S"
+   ],
+   "hue": 0
   },
   {
    "id": "alta-fidelidad-1997",
@@ -730,35 +3234,281 @@ window.SOSA_DATA={
    "cn": "高保真",
    "label": "Mercury",
    "type": "studio",
-   "note": "与 Charly García 合作。",
+   "note": "西维基录音室专辑模板漏列此碟（正文与专条均有），勿据模板判为非录音室专辑。首曲单复数 Cuchillo/Cuchillos 来源不一，Discogs/西维基作复数。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 7
+   "intro": "副题‘梅赛德斯·索萨唱查理·加西亚’，由加西亚本人制作、演奏并在两首中献声。十二首纵贯他从苏伊·赫内里斯、做鸟的机器、塞鲁·希兰到独唱的各个阶段，《当我开始独自留下》《靠近革命》《为你祈祷》经她的嗓音获得新的重量，是阿根廷摇滚与民谣最著名的相遇之一。",
+   "tracks": [
+    {
+     "es": "Cuchillos",
+     "cn": "刀",
+     "note": "基金会/部分来源作单数 Cuchillo"
+    },
+    {
+     "es": "Promesas sobre el bidet",
+     "cn": "在坐浴盆上的承诺",
+     "note": ""
+    },
+    {
+     "es": "Rezo por vos",
+     "cn": "为你祈祷",
+     "note": "与斯皮内塔合写"
+    },
+    {
+     "es": "Como mata el viento norte",
+     "cn": "北风如何杀人",
+     "note": ""
+    },
+    {
+     "es": "Cuando ya me empiece a quedar solo",
+     "cn": "当我开始独自留下",
+     "note": ""
+    },
+    {
+     "es": "Hablando a tu corazón",
+     "cn": "对你的心说话",
+     "note": ""
+    },
+    {
+     "es": "Los sobrevivientes",
+     "cn": "幸存者",
+     "note": "阿尔弗雷多·阿尔孔客串"
+    },
+    {
+     "es": "El tuerto y los ciegos",
+     "cn": "独眼人与盲人们",
+     "note": "查理·加西亚献声"
+    },
+    {
+     "es": "De mí",
+     "cn": "关于我",
+     "note": ""
+    },
+    {
+     "es": "Cerca de la revolución",
+     "cn": "靠近革命",
+     "note": "查理·加西亚献声"
+    },
+    {
+     "es": "Siempre puedes olvidar",
+     "cn": "你总可以忘记",
+     "note": "与法比亚娜·坎蒂洛合写"
+    },
+    {
+     "es": "Plateado sobre plateado (Huellas en el mar)",
+     "cn": "银上加银（海上的足迹）",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/release/5290345-Mercedes-Sosa-Alta-Fidelidad-Mercedes-Sosa-Canta-Charly-García",
+    "https://es.wikipedia.org/wiki/Alta_fidelidad_(%C3%A1lbum)",
+    "https://www.cancioneros.com/nd/779/20/alta-fidelidad-mercedes-sosa"
+   ],
+   "hue": 1
+  },
+  {
+   "id": "the-best-of-mercedes-sosa-1997",
+   "year": 1997,
+   "title": "The Best of Mercedes Sosa",
+   "cn": "梅赛德斯·索萨最佳精选",
+   "label": "Mercury",
+   "type": "compilation",
+   "note": "个别零售目录曲目表与三方来源不符，未采。 厂牌补Mercury。",
+   "tag": "",
+   "intro": "1997年Mercury面向英国、欧洲与墨西哥市场的十四首国际版精选，阿根廷与加拿大版晚一年。选曲集中在八九十年代的抒情代表作，《一切都在变》《木桩》《月亮》与数首现场版并置，是英语世界最常见的入门盘。个别零售站挂着完全不同的曲目表，与Discogs、Deezer及图书馆目录三方一致的本表不符，应以本表为准。",
+   "tracks": [
+    {
+     "es": "Todo cambia",
+     "cn": "一切都在变",
+     "note": ""
+    },
+    {
+     "es": "Un vestido y un amor",
+     "cn": "一袭长裙与一份爱",
+     "note": ""
+    },
+    {
+     "es": "Yo vengo a ofrecer mi corazón",
+     "cn": "我来献上我的心",
+     "note": ""
+    },
+    {
+     "es": "La maza",
+     "cn": "木桩",
+     "note": ""
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": "重制现场版"
+    },
+    {
+     "es": "Y dale alegría a mi corazón",
+     "cn": "让我的心快乐吧",
+     "note": ""
+    },
+    {
+     "es": "Los mareados",
+     "cn": "微醺的人们",
+     "note": ""
+    },
+    {
+     "es": "Sólo le pido a Dios",
+     "cn": "我只向神祈求",
+     "note": "现场版"
+    },
+    {
+     "es": "Razón de vivir",
+     "cn": "活着的理由",
+     "note": ""
+    },
+    {
+     "es": "El tiempo es veloz",
+     "cn": "时间飞快",
+     "note": "现场版"
+    },
+    {
+     "es": "Mon amour",
+     "cn": "我的爱",
+     "note": "法语题名"
+    },
+    {
+     "es": "La estrella azul",
+     "cn": "蓝色的星",
+     "note": "现场版"
+    },
+    {
+     "es": "Inconsciente colectivo",
+     "cn": "集体无意识",
+     "note": "现场版，原盘拼Inconciente"
+    },
+    {
+     "es": "Luna",
+     "cn": "月亮",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/master/1070701-Mercedes-Sosa-The-Best-Of-Mercedes-Sosa",
+    "https://www.deezer.com/en/album/847432022",
+    "https://www.allmusic.com/album/release/the-best-of-mercedes-sosa-mr0003703363"
+   ],
+   "hue": 2
   },
   {
    "id": "al-despertar-1998",
    "year": 1998,
-   "title": "Al Despertar",
+   "title": "Al despertar",
    "cn": "醒来时",
    "label": "Mercury",
    "type": "studio",
-   "note": "",
+   "note": "补17曲；厂牌Mercury。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 8
+   "intro": "《高保真》后她陷入严重抑郁、近一年才康复，这张由‘昌戈’法里亚斯·戈麦斯制作的回归之作因此得名，并获加德尔奖年度专辑。佩特科·卡拉巴哈尔题名曲与钢琴手波皮·斯帕托科《风中的灵魂》都是写给她的歌；莱尔纳《赦免》则直指赦免危害人类罪的法律。",
+   "tracks": [
+    {
+     "es": "Vientos del alma",
+     "cn": "灵魂之风",
+     "note": ""
+    },
+    {
+     "es": "Pueblero de allá ité",
+     "cn": "那边小镇的人",
+     "note": "瓜拉尼语 ité"
+    },
+    {
+     "es": "Como urpillita perdida",
+     "cn": "如迷失的小鸽子",
+     "note": "亦拼 urpilita"
+    },
+    {
+     "es": "Desandando",
+     "cn": "走回头路",
+     "note": ""
+    },
+    {
+     "es": "Déjame que me vaya",
+     "cn": "让我走吧",
+     "note": ""
+    },
+    {
+     "es": "La villerita",
+     "cn": "棚户区小姑娘",
+     "note": ""
+    },
+    {
+     "es": "Agitando pañuelos",
+     "cn": "挥舞手帕",
+     "note": ""
+    },
+    {
+     "es": "Viejo corazón",
+     "cn": "老去的心",
+     "note": ""
+    },
+    {
+     "es": "Del tiempo de mi niñez",
+     "cn": "我童年的时光",
+     "note": ""
+    },
+    {
+     "es": "Bajo el sauce solo",
+     "cn": "在孤独的柳树下",
+     "note": ""
+    },
+    {
+     "es": "Sueñero",
+     "cn": "造梦者",
+     "note": ""
+    },
+    {
+     "es": "Zamba por vos",
+     "cn": "为你唱的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Al despertar",
+     "cn": "醒来时",
+     "note": "佩特科·卡拉巴哈尔作"
+    },
+    {
+     "es": "Luna de cabotaje",
+     "cn": "沿岸航行的月亮",
+     "note": ""
+    },
+    {
+     "es": "Almas en el viento",
+     "cn": "风中的灵魂",
+     "note": "波皮·斯帕托科作"
+    },
+    {
+     "es": "Indulto",
+     "cn": "赦免",
+     "note": "亚历杭德罗·莱尔纳作"
+    },
+    {
+     "es": "La belleza",
+     "cn": "美",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.todomusica.org/mercedes_sosa/disco_al_despertar.shtml",
+    "https://www.cifraclub.com/mercedes-sosa/discografia/al-despertar-1998/",
+    "https://www.oldiebutgoldie.com.ar/r/mercedes-sosa-al-despertar-8093673"
+   ],
+   "hue": 3
   },
   {
    "id": "misa-criolla-1999",
    "year": 1999,
    "title": "Misa Criolla",
    "cn": "克里奥尔弥撒",
-   "label": "Mercury",
+   "label": "Mercury（阿根廷版）／Decca（欧洲版，2000）",
    "type": "studio",
-   "note": "",
+   "note": "Credo节奏应为chacarera trunca。 复核通过，11首无误。",
    "tag": "拉丁格莱美最佳民谣专辑（2000）",
-   "intro": "阿里尔·拉米雷斯1964年的名作：用阿根廷民间舞曲节奏写成的弥撒曲。索萨1999年的版本附全套《Navidad Nuestra》，全碟11首、41分钟。",
+   "intro": "阿里尔·拉米雷斯1964年以阿根廷民间舞曲节奏写成的弥撒曲，索萨晚年以合唱团与民乐手重新录制：前五首为弥撒本体，后六首是同作者的圣诞组曲《Navidad Nuestra》（我们的圣诞，词费利克斯·卢纳）。阿根廷版1999年由Mercury发行，欧洲Decca版标2000年，故许多目录记作2000年；2000年获首届拉丁格莱美最佳民谣专辑。",
    "tracks": [
     {
      "es": "Kyrie",
@@ -768,12 +3518,12 @@ window.SOSA_DATA={
     {
      "es": "Gloria",
      "cn": "光荣颂",
-     "note": "carnavalito yaraví"
+     "note": "carnavalito-yaraví"
     },
     {
      "es": "Credo",
      "cn": "信经",
-     "note": "chacarera"
+     "note": "chacarera trunca，站内漏trunca"
     },
     {
      "es": "Sanctus",
@@ -788,91 +3538,319 @@ window.SOSA_DATA={
     {
      "es": "La Anunciación",
      "cn": "报喜",
-     "note": "chamamé"
+     "note": "《Navidad Nuestra》1，chamamé"
     },
     {
      "es": "La Peregrinación",
      "cn": "朝圣",
-     "note": "huella pampeana"
+     "note": "《Navidad Nuestra》2，huella pampeana"
     },
     {
      "es": "El Nacimiento",
      "cn": "诞生",
-     "note": "vidala catamarqueña"
+     "note": "《Navidad Nuestra》3，vidala catamarqueña"
     },
     {
      "es": "Los Pastores",
      "cn": "牧羊人",
-     "note": "chaya riojana"
+     "note": "《Navidad Nuestra》4，chaya riojana"
     },
     {
      "es": "Los Reyes Magos",
      "cn": "三王来朝",
-     "note": "takirari"
+     "note": "《Navidad Nuestra》5，takirari"
     },
     {
      "es": "La Huida",
      "cn": "逃亡",
-     "note": "vidala tucumana"
+     "note": "《Navidad Nuestra》6，vidala tucumana"
     }
    ],
-   "hue": 9
+   "sources": [
+    "https://www.discogs.com/release/6848899-Mercedes-Sosa-Misa-Criolla",
+    "https://www.deezer.com/en/album/123758",
+    "https://www.discogs.com/release/3323697-Mercedes-Sosa-Misa-Criolla"
+   ],
+   "hue": 4
+  },
+  {
+   "id": "acustico-en-vivo-2002",
+   "year": 2002,
+   "title": "Acústico en Vivo",
+   "cn": "原声现场",
+   "label": "Sony Music",
+   "type": "live",
+   "note": "演出在2001年、发行2002年，个别阿根廷CD标2003年。",
+   "tag": "",
+   "intro": "2001年在布宜诺斯艾利斯大雷克斯剧院连演的原声系列，2002年发行双CD共二十四首，次年获拉丁格莱美最佳民谣专辑。晚年索萨卸下大乐队，只用小编制重唱《采棉人》《小船》《格里塞尔》等一生曲目，嗓音的沧桑与亲密感并存。",
+   "tracks": [
+    {
+     "es": "Bajo el azote del sol",
+     "cn": "在烈日的鞭打下",
+     "note": "碟一"
+    },
+    {
+     "es": "La niñez",
+     "cn": "童年",
+     "note": "碟一"
+    },
+    {
+     "es": "Para cantarle a mi gente",
+     "cn": "为我的人民歌唱",
+     "note": "碟一"
+    },
+    {
+     "es": "Arana",
+     "cn": "阿拉纳",
+     "note": "碟一"
+    },
+    {
+     "es": "Zamba del Chaguanco",
+     "cn": "查瓜恩科的桑巴",
+     "note": "碟一"
+    },
+    {
+     "es": "Juancito caminador",
+     "cn": "行走的小胡安",
+     "note": "碟一"
+    },
+    {
+     "es": "Serenata para la tierra de uno",
+     "cn": "为一个人的土地唱小夜曲",
+     "note": "碟一"
+    },
+    {
+     "es": "Allá lejos y hace tiempo",
+     "cn": "在遥远的从前",
+     "note": "碟一"
+    },
+    {
+     "es": "Poema 15",
+     "cn": "第十五首诗",
+     "note": "碟一"
+    },
+    {
+     "es": "Botecitos de papel",
+     "cn": "纸小船",
+     "note": "碟一"
+    },
+    {
+     "es": "Pescadores de mi río",
+     "cn": "我河上的渔夫",
+     "note": "碟一"
+    },
+    {
+     "es": "El cosechero",
+     "cn": "采棉人",
+     "note": "碟一"
+    },
+    {
+     "es": "Ñangapiri",
+     "cn": "娘加皮里",
+     "note": "碟二，植物名"
+    },
+    {
+     "es": "Ay Soledad",
+     "cn": "啊，孤独",
+     "note": "碟二"
+    },
+    {
+     "es": "Marrón",
+     "cn": "褐色",
+     "note": "碟二"
+    },
+    {
+     "es": "Canción de las cantinas",
+     "cn": "小酒馆之歌",
+     "note": "碟二"
+    },
+    {
+     "es": "Galopa Murrieta",
+     "cn": "穆列塔疾驰",
+     "note": "碟二"
+    },
+    {
+     "es": "Hermano dame tu mano",
+     "cn": "兄弟，把手给我",
+     "note": "碟二"
+    },
+    {
+     "es": "Gricel",
+     "cn": "格里塞尔",
+     "note": "碟二"
+    },
+    {
+     "es": "Romance de barrio",
+     "cn": "街区的罗曼史",
+     "note": "碟二"
+    },
+    {
+     "es": "Sólo se trata de vivir",
+     "cn": "不过是活着",
+     "note": "碟二"
+    },
+    {
+     "es": "Un son para Portinari",
+     "cn": "给波蒂纳里的颂歌",
+     "note": "碟二，个别目录作Para Candido Portinari"
+    },
+    {
+     "es": "Una canción posible",
+     "cn": "一首可能的歌",
+     "note": "碟二"
+    },
+    {
+     "es": "Polleritas",
+     "cn": "小裙子",
+     "note": "碟二，组曲"
+    }
+   ],
+   "sources": [
+    "https://www.todomusica.org/mercedes_sosa/disco_acustico.shtml",
+    "https://marcelosapunar.com/mercedes-sosa-6/",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
+   "hue": 5
+  },
+  {
+   "id": "argentina-quiere-cantar-2003",
+   "year": 2003,
+   "title": "Argentina Quiere Cantar",
+   "cn": "阿根廷要歌唱",
+   "label": "EMI Odeon",
+   "type": "live",
+   "note": "CMTV曲序与Cancioneros、Deezer、MusicBrainz互换两组顺序，此处从后三者。 三人联名现场盘。",
+   "tag": "",
+   "intro": "与莱昂·希埃科、维克多·埃雷迪亚三人联名的现场专辑，2003年EMI Odeon发行，部分曲目标明录于月亮公园。索萨只唱其中一部分：开场《我来献上我的心》、结尾《活着的理由》由三人合唱，中段多是希埃科与埃雷迪亚的段落。",
+   "tracks": [
+    {
+     "es": "Yo vengo a ofrecer mi corazón",
+     "cn": "我来献上我的心",
+     "note": "三人合唱"
+    },
+    {
+     "es": "Azul y blanco en mi corazón",
+     "cn": "我心中的蓝与白",
+     "note": "索萨"
+    },
+    {
+     "es": "Cinco siglos igual",
+     "cn": "五个世纪如一日",
+     "note": "三人合唱，月亮公园现场"
+    },
+    {
+     "es": "El adiós",
+     "cn": "告别",
+     "note": "希埃科与埃雷迪亚"
+    },
+    {
+     "es": "Novicia",
+     "cn": "见习修女",
+     "note": "埃雷迪亚"
+    },
+    {
+     "es": "Ojos de cielo",
+     "cn": "天空之眼",
+     "note": "埃雷迪亚"
+    },
+    {
+     "es": "Niños de plástico",
+     "cn": "塑料孩子",
+     "note": "埃雷迪亚，个别目录作Niñas"
+    },
+    {
+     "es": "La memoria",
+     "cn": "记忆",
+     "note": "希埃科与埃雷迪亚"
+    },
+    {
+     "es": "La guitarra",
+     "cn": "吉他",
+     "note": "希埃科"
+    },
+    {
+     "es": "Buenos Aires (de tus amores)",
+     "cn": "布宜诺斯艾利斯（你的爱）",
+     "note": "希埃科"
+    },
+    {
+     "es": "Las madres del amor",
+     "cn": "爱的母亲们",
+     "note": "希埃科"
+    },
+    {
+     "es": "Ídolo de los quemados",
+     "cn": "被烧伤者的偶像",
+     "note": "希埃科"
+    },
+    {
+     "es": "Razón de vivir",
+     "cn": "活着的理由",
+     "note": "三人合唱，月亮公园现场"
+    }
+   ],
+   "sources": [
+    "https://www.cancioneros.com/nd/797/0/argentina-quiere-cantar-victor-heredia-mercedes-sosa-leon-gieco",
+    "https://www.deezer.com/mx/album/307533",
+    "https://beta.critiquebrainz.org/release-group/f8a6af51-71b9-4271-8bb8-9658b3bacf26?l=fr"
+   ],
+   "hue": 6
   },
   {
    "id": "corazon-libre-2005",
    "year": 2005,
    "title": "Corazón Libre",
    "cn": "自由的心",
-   "label": "Edge / Deutsche Grammophon",
+   "label": "Edge Music／Universal；Deutsche Grammophon（国际版）",
    "type": "studio",
-   "note": "",
+   "note": "16vs17之争实为15/16/17三版：Discogs阿根廷版15首（无Todo cambia、无A mis hermanos heridos）；Cancioneros列16首（含Todo cambia）；Qobuz/Deezer国际版17首（再加A mis hermanos heridos，流媒体误拼Hermanons）。另有Marcelo Perea的《Sacame chacarera》仅见数字下载、后收入2013《Siempre en ti》，不在上述任何一版CD内，不宜拼成18首混合版。",
    "tag": "晚年代表作",
-   "intro": "晚年回归民谣本源，拉丁格莱美最佳民谣专辑（2006）。曲目数争议（未核实）：Qobuz国际版17首，当年乐评称16首，第17首疑为国际版附赠曲。",
+   "intro": "索萨为古典厂牌德意志留声机录的唯一专辑，2004至2005年在布宜诺斯艾利斯ION录音室完成，编配极简，以吉他与轻打击乐衬托晚年嗓音，曲目多来自阿根廷东北与西北民谣新作。2006年获拉丁格莱美最佳民谣专辑。",
    "tracks": [
     {
      "es": "Los niños de nuestro olvido",
      "cn": "被我们遗忘的孩子",
-     "note": ""
+     "note": "René Vargas Vera / Víctor Heredia"
     },
     {
      "es": "El olvidau",
      "cn": "被遗忘的人",
-     "note": ""
+     "note": "又名Chacarera del olvidao，Duende Garnica"
     },
     {
      "es": "Cantor del obraje",
      "cn": "工棚歌手",
-     "note": ""
+     "note": "又名Canción del obraje，Castilla / Leguizamón"
     },
     {
      "es": "Solo pa' bailarla",
      "cn": "只为跳这支舞",
-     "note": ""
+     "note": "又名La simple，Demi Carabajal"
     },
     {
      "es": "País",
-     "cn": "祖国",
-     "note": ""
+     "cn": "故土",
+     "note": "Pablo Dumit / Coqui Sosa"
     },
     {
      "es": "Chacarera del fuego",
      "cn": "火之恰卡雷拉",
-     "note": ""
+     "note": "Alberto Rojo"
     },
     {
      "es": "Tonada del viejo amor",
      "cn": "旧爱之歌",
-     "note": ""
+     "note": "Dávalos / Falú"
     },
     {
      "es": "Como flor del campo",
      "cn": "像田野的花",
-     "note": ""
+     "note": "Raúl Carnota"
     },
     {
      "es": "Zamba de Argamonte",
      "cn": "阿尔加蒙特的桑巴",
-     "note": ""
+     "note": "Castilla / Leguizamón"
     },
     {
      "es": "Sufrida tierra",
@@ -882,164 +3860,658 @@ window.SOSA_DATA={
     {
      "es": "Tonada del otoño",
      "cn": "秋天之歌",
-     "note": ""
+     "note": "Jorge Sosa / Damián Sánchez"
     },
     {
      "es": "La canción es urgente",
      "cn": "歌声刻不容缓",
-     "note": ""
+     "note": "Teresa Parodi"
     },
     {
      "es": "Todo cambia",
      "cn": "一切都会变",
-     "note": ""
+     "note": "Julio Numhauser；欧洲/国际版加入，阿根廷原版无"
     },
     {
      "es": "Lapachos en primavera",
      "cn": "春天里的拉帕乔树",
-     "note": ""
+     "note": "Marcelo Perea"
     },
     {
      "es": "Corazón libre",
      "cn": "自由的心",
-     "note": ""
+     "note": "Rafael Amor"
     },
     {
      "es": "Y la milonga lo sabe",
      "cn": "米隆加知道",
-     "note": ""
+     "note": "又名A veces canta en milongas，Carlos Porcel Nahuel"
     },
     {
      "es": "A mis hermanos heridos",
      "cn": "献给我受伤的兄弟们",
-     "note": "国际版附赠（存疑）"
+     "note": "Marcelo Perea；国际版/数字版附赠，阿根廷原版无"
     }
    ],
-   "hue": 0
+   "sources": [
+    "https://www.discogs.com/release/15862909-Mercedes-Sosa-Coraz%C3%B3n-Libre",
+    "https://www.qobuz.com/co-es/album/corazon-libre-mercedes-sosa/0002894775950",
+    "https://www.cancioneros.com/nd/940/20/corazon-libre-mercedes-sosa",
+    "https://www.deezer.com/es/album/6521013"
+   ],
+   "hue": 7
   },
   {
    "id": "cantora-1-2009",
    "year": 2009,
    "title": "Cantora 1",
    "cn": "女歌者 1",
-   "label": "RCA / Sony",
+   "label": "RCA／Sony Music",
    "type": "studio",
-   "note": "与多位歌手合唱。",
+   "note": "第7首词序Agua, fuego, tierra y viento与Agua, tierra, fuego y viento两见；Apple流媒体把本卷单称Cantora。 复核通过，17首。类型保留studio，性质为对唱专辑。",
    "tag": "天鹅绒告别",
-   "intro": "去世前发行的对唱专辑，拉丁格莱美最佳民谣专辑（2009）。《Cantora 1》《Cantora 2》共34首对唱；本页为《Cantora 1》17首，《Cantora 2》曲目单尚未逐一核实。",
+   "intro": "索萨生前最后的录音计划《Cantora》第一卷，2008年6月至2009年3月在ION录音室录制，2009年3月27日发行，17首全部与嘉宾对唱，嘉宾横跨塞拉特、斯皮内塔、夏奇拉、卡埃塔诺·韦洛索与年轻一代。2009年获拉丁格莱美最佳民谣专辑。",
    "tracks": [
     {
      "es": "Aquellas pequeñas cosas",
      "cn": "那些小事",
-     "note": "Joan Manuel Serrat"
+     "note": "与Joan Manuel Serrat"
     },
     {
      "es": "Barro tal vez",
      "cn": "也许是泥土",
-     "note": "Luis Alberto Spinetta"
+     "note": "与Luis Alberto Spinetta"
     },
     {
      "es": "Sea",
      "cn": "大海",
-     "note": "Jorge Drexler"
+     "note": "与Jorge Drexler"
     },
     {
      "es": "Coração vagabundo",
      "cn": "流浪的心",
-     "note": "Caetano Veloso"
+     "note": "葡萄牙语，与Caetano Veloso"
     },
     {
      "es": "La maza",
      "cn": "大锤",
-     "note": "Shakira"
+     "note": "与Shakira"
     },
     {
      "es": "Zamba para olvidarte",
      "cn": "忘却之桑巴",
-     "note": "Diego Torres"
+     "note": "与Diego Torres，Facundo Ramírez钢琴"
     },
     {
      "es": "Agua, fuego, tierra y viento",
      "cn": "水、火、土、风",
-     "note": "Soledad Pastorutti"
+     "note": "与Soledad Pastorutti；词序亦作Agua, tierra, fuego y viento"
     },
     {
      "es": "Celador de sueños",
      "cn": "守梦人",
-     "note": "Gustavo Santaolalla、Orozco-Barrientos"
+     "note": "与Dúo Orozco-Barrientos、Gustavo Santaolalla"
     },
     {
      "es": "Sabiéndose de los descalzos",
      "cn": "赤脚者的自知",
-     "note": "Julieta Venegas"
+     "note": "与Julieta Venegas"
     },
     {
      "es": "Himno de mi corazón",
      "cn": "我心中的赞歌",
-     "note": "León Gieco"
+     "note": "与León Gieco"
     },
     {
      "es": "Novicia",
      "cn": "新手修女",
-     "note": "Víctor Heredia"
+     "note": "与Víctor Heredia"
     },
     {
      "es": "Zamba de los adioses",
      "cn": "告别之桑巴",
-     "note": "Dúo Nuevo Cuyo"
+     "note": "与Dúo Nuevo Cuyo"
     },
     {
      "es": "Nada",
      "cn": "虚无",
-     "note": "María Graña"
+     "note": "与María Graña、Leopoldo Federico"
     },
     {
      "es": "Esa musiquita",
      "cn": "那段小音乐",
-     "note": "Teresa Parodi"
+     "note": "与Teresa Parodi"
     },
     {
      "es": "Romance de la luna tucumana",
      "cn": "图库曼之月谣曲",
-     "note": "Juan Quintero、Luna Monti"
+     "note": "与Juan Quintero、Luna Monti"
     },
     {
      "es": "Deja la vida volar",
      "cn": "让生命飞翔",
-     "note": "Pedro Aznar"
+     "note": "与Pedro Aznar"
     },
     {
      "es": "Pájaro de rodillas",
      "cn": "跪着的鸟",
-     "note": "Nacha Roldán"
+     "note": "与Nacha Roldán"
     }
    ],
-   "hue": 1
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cantora,_un_viaje_%C3%ADntimo",
+    "https://www.cancioneros.com/nd/1987/20/cantora-1-mercedes-sosa",
+    "https://music.apple.com/co/album/cantora/325187455"
+   ],
+   "hue": 8
   },
   {
    "id": "cantora-2-2009",
    "year": 2009,
    "title": "Cantora 2",
    "cn": "女歌者 2",
-   "label": "RCA / Sony",
+   "label": "RCA／Sony Music",
    "type": "studio",
-   "note": "与多位歌手合唱；曲目单尚未逐一核实（未核实）。",
+   "note": "实体版18首（Discogs/Cancioneros/维基）vs流媒体19首（Apple/Deezer，多La soledad，个别站误作Vidala de la soledad）。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 2
+   "intro": "《Cantora》第二卷，2009年6月发行，索萨同年10月去世。阿根廷实体版18首：17首对唱加结尾多位民谣歌手合唱的阿根廷国歌；塞拉蒂、查利·加西亚、卡列13的雷内·佩雷斯、华金·萨维纳、莉拉·唐斯等嘉宾使它成为拉美音乐的代际交接。国际版与现行流媒体另加与佩德罗·格拉对唱的《La soledad》为附赠曲，共19首，本表按流媒体顺序列19首并标明附赠，引用实体版时应作18首。",
+   "tracks": [
+    {
+     "es": "Zona de promesas",
+     "cn": "应许之地",
+     "note": "与Gustavo Cerati"
+    },
+    {
+     "es": "Desarma y sangra",
+     "cn": "卸下武装，流血吧",
+     "note": "与Charly García"
+    },
+    {
+     "es": "Canción para un niño en la calle",
+     "cn": "给街头孩子的歌",
+     "note": "与René Pérez (Calle 13)；亦作de la calle"
+    },
+    {
+     "es": "Parao",
+     "cn": "站着",
+     "note": "与Vicentico"
+    },
+    {
+     "es": "Zamba del cielo",
+     "cn": "天空的桑巴",
+     "note": "与Fito Páez、Liliana Herrero"
+    },
+    {
+     "es": "Razón de vivir",
+     "cn": "活着的理由",
+     "note": "与Lila Downs"
+    },
+    {
+     "es": "El ángel de la bicicleta",
+     "cn": "自行车天使",
+     "note": "与Gustavo Cordera；作者Luis Gurevich，Cancioneros误记León Gieco"
+    },
+    {
+     "es": "Violetas para Violeta",
+     "cn": "给维奥莱塔的紫罗兰",
+     "note": "与Joaquín Sabina"
+    },
+    {
+     "es": "Jamás te olvidaré",
+     "cn": "我永不会忘记你",
+     "note": "与Marcela Morelo"
+    },
+    {
+     "es": "O que será? (À flor da terra)",
+     "cn": "会是什么？",
+     "note": "葡萄牙语，与Daniela Mercury"
+    },
+    {
+     "es": "Cántame",
+     "cn": "为我唱吧",
+     "note": "与Franco de Vita"
+    },
+    {
+     "es": "La luna llena",
+     "cn": "满月",
+     "note": "亦作Luna llena，与Rubén Rada、La Chilinga"
+    },
+    {
+     "es": "Canción de las cantinas",
+     "cn": "小酒馆之歌",
+     "note": "与Alberto Rojo"
+    },
+    {
+     "es": "Donde termina el asfalto",
+     "cn": "柏油路的尽头",
+     "note": "与Coqui Sosa"
+    },
+    {
+     "es": "Insensatez",
+     "cn": "愚痴",
+     "note": "与Luis Salinas吉他"
+    },
+    {
+     "es": "Misionera",
+     "cn": "米西奥内斯女子",
+     "note": "与Luiz Carlos Borges"
+    },
+    {
+     "es": "Y así y así",
+     "cn": "就这样，就这样",
+     "note": "亦作Y así, así，与Luciano Pereyra"
+    },
+    {
+     "es": "La soledad",
+     "cn": "孤独",
+     "note": "与Pedro Guerra；国际版/流媒体附赠曲，阿根廷实体版无"
+    },
+    {
+     "es": "Himno Nacional Argentino",
+     "cn": "阿根廷国歌",
+     "note": "与多位民谣歌手合唱，非对唱"
+    }
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Cantora,_un_viaje_%C3%ADntimo",
+    "https://www.discogs.com/es/release/10269366-Mercedes-Sosa-Cantora",
+    "https://music.apple.com/hn/album/cantora-2/1566970564",
+    "https://www.cancioneros.com/nd/2038/20/cantora-2-mercedes-sosa"
+   ],
+   "hue": 9
+  },
+  {
+   "id": "deja-la-vida-volar-en-gira-2010",
+   "year": 2010,
+   "title": "Deja la Vida Volar (En Gira)",
+   "cn": "让生命飞翔（巡演中）",
+   "label": "RCA / Sony Music",
+   "type": "live",
+   "note": "原版CD17首，部分流媒体14首。 身后发行。",
+   "tag": "",
+   "intro": "逝世一周年后于2010年9月21日发行的遗作现场盘，收最后一次美洲与欧洲巡演的录音，次年追授拉丁格莱美最佳民谣专辑。十七首里《你对我有益》与《塞莱多尼亚·巴蒂斯塔》是当时未发表的新歌，其余是《如蝉》《阿尔丰西娜与海》等一生曲目的告别版。",
+   "tracks": [
+    {
+     "es": "Zamba para no morir",
+     "cn": "不死的桑巴",
+     "note": "流媒体版删去"
+    },
+    {
+     "es": "Como la cigarra",
+     "cn": "如蝉",
+     "note": ""
+    },
+    {
+     "es": "Yo vengo a ofrecer mi corazón",
+     "cn": "我来献上我的心",
+     "note": ""
+    },
+    {
+     "es": "Me haces bien",
+     "cn": "你对我有益",
+     "note": "未发表新歌"
+    },
+    {
+     "es": "Piedra y camino",
+     "cn": "石头与路",
+     "note": ""
+    },
+    {
+     "es": "Deja la vida volar",
+     "cn": "让生命飞翔",
+     "note": ""
+    },
+    {
+     "es": "Guitarra dímelo tú",
+     "cn": "吉他，你来告诉我",
+     "note": ""
+    },
+    {
+     "es": "Gente humilde",
+     "cn": "谦卑的人们",
+     "note": ""
+    },
+    {
+     "es": "Alfonsina y el mar",
+     "cn": "阿尔丰西娜与海",
+     "note": ""
+    },
+    {
+     "es": "Agua, fuego, tierra y viento",
+     "cn": "水、火、土与风",
+     "note": ""
+    },
+    {
+     "es": "Zamba para olvidarte",
+     "cn": "为忘掉你的桑巴",
+     "note": "流媒体版删去"
+    },
+    {
+     "es": "Vuelvo al sur",
+     "cn": "我回到南方",
+     "note": ""
+    },
+    {
+     "es": "Los mareados",
+     "cn": "微醺的人们",
+     "note": ""
+    },
+    {
+     "es": "Aquellas pequeñas cosas",
+     "cn": "那些小事",
+     "note": ""
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": "流媒体版删去"
+    },
+    {
+     "es": "La Celedonia Batista",
+     "cn": "塞莱多尼亚·巴蒂斯塔",
+     "note": "未发表新歌"
+    },
+    {
+     "es": "María María",
+     "cn": "玛丽亚，玛丽亚",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/release/27438864-Mercedes-Sosa-Deja-La-Vida-Volar-En-Gira",
+    "https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=7216&disco=DEJA_LA_VIDA_VOLAR_-_EN_GIRA"
+   ],
+   "hue": 0
   },
   {
    "id": "censurada-2011",
    "year": 2011,
    "title": "Censurada",
-   "cn": "被禁之声",
-   "label": "Philips",
-   "type": "studio",
-   "note": "遗作：被禁歌曲与未发表录音。",
+   "cn": "被审查的歌",
+   "label": "Philips／Universal Music Argentina",
+   "type": "compilation",
+   "note": "标题多版：封面作Censurada，流媒体作Censurada. Edición Definitiva: Y Seguí Cantando或Y Seguí Cantando: Canciones Censuradas e Inéditas；年份2011无争议，录音1969-1980。所谓被禁时段各源作1976-1982，实际选曲跨度更宽。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
+   "intro": "这不是新录的遗作录音室专辑，而是2011年Universal《Edición Definitiva》系列首卷的档案选集，副题《Y seguí cantando: Canciones censuradas e inéditas》（而我继续歌唱：被禁与未发表歌曲）。15首录音来自1969至1980年：单曲、EP、电影原声，以及1976至1982年军政府时期从阿根廷版专辑中被删去的曲目。",
+   "tracks": [
+    {
+     "es": "Te recuerdo Amanda",
+     "cn": "我记得你，阿曼达",
+     "note": "Víctor Jara；1969单曲版"
+    },
+    {
+     "es": "Adiós a Belgrano",
+     "cn": "告别贝尔格拉诺",
+     "note": "1970电影《El Santo de la Espada》"
+    },
+    {
+     "es": "Canción de lejos",
+     "cn": "远方的歌",
+     "note": "1974单曲"
+    },
+    {
+     "es": "Corazón",
+     "cn": "心",
+     "note": "1974单曲"
+    },
+    {
+     "es": "Niño de mañana",
+     "cn": "明日之子",
+     "note": "1975 EP《Niño de mañana》"
+    },
+    {
+     "es": "Duerme, mi tripón",
+     "cn": "睡吧，我的大肚宝宝",
+     "note": "1975 EP；Cancioneros作Mi tripón"
+    },
+    {
+     "es": "La niñez",
+     "cn": "童年",
+     "note": "1975 EP"
+    },
+    {
+     "es": "O cio da terra",
+     "cn": "大地的发情期",
+     "note": "葡萄牙语；1977巴西单曲，阿根廷版被删"
+    },
+    {
+     "es": "San Vicente",
+     "cn": "圣维森特",
+     "note": "葡萄牙语；1977巴西单曲，阿根廷版被删"
+    },
+    {
+     "es": "Como la cigarra",
+     "cn": "像蝉一样",
+     "note": "1979《Serenata para la tierra de uno》完整版"
+    },
+    {
+     "es": "Como un pájaro libre",
+     "cn": "像自由的鸟",
+     "note": "1979完整版"
+    },
+    {
+     "es": "Canción de las simples cosas",
+     "cn": "简单事物之歌",
+     "note": "1979完整版"
+    },
+    {
+     "es": "Sueño con serpientes",
+     "cn": "梦见蛇",
+     "note": "1980《A quién doy》完整版"
+    },
+    {
+     "es": "Fuego en Anymaná",
+     "cn": "阿尼马纳的火",
+     "note": "1980完整版"
+    },
+    {
+     "es": "Gente humilde",
+     "cn": "卑微的人们",
+     "note": "葡萄牙语；1980完整版"
+    }
+   ],
+   "sources": [
+    "https://www.cancioneros.com/nd/2714/0/censurada-mercedes-sosa",
+    "https://www.qobuz.com/co-es/album/censurada-edicion-definitiva-y-segui-cantando-mercedes-sosa/0060252777235",
+    "https://www.deezer.com/mx/album/1296562"
+   ],
+   "hue": 1
+  },
+  {
+   "id": "siempre-en-ti-2013",
+   "year": 2013,
+   "title": "Siempre en Ti",
+   "cn": "永远在你心中",
+   "label": "Universal Music Argentina",
+   "type": "compilation",
+   "note": "西维基对内容性质的描述不准确。 档案精选，厂牌补Universal。",
+   "tag": "",
+   "intro": "2013年《决定版》第三卷，副题未发表与合作曲目，不是普通金曲精选：十七首多是散落在单曲、集体唱片与电影里的稀有录音，从1969年《星期天的米隆加》、与瓜拉尼的数首七十年代合作，到与希腊歌手法兰图里的两首，再到《自由之心》时期的数字加曲。西维基称其为未发表与审查歌曲并不准确，应按档案精选介绍。",
+   "tracks": [
+    {
+     "es": "Milonga para el domingo",
+     "cn": "星期天的米隆加",
+     "note": "1969年"
+    },
+    {
+     "es": "La diablera",
+     "cn": "女魔",
+     "note": "1970年"
+    },
+    {
+     "es": "Vidala del último día",
+     "cn": "最后一天的维达拉",
+     "note": "1970年"
+    },
+    {
+     "es": "Si se calla el cantor",
+     "cn": "如果歌者沉默",
+     "note": "1972年版"
+    },
+    {
+     "es": "Si se calla el cantor",
+     "cn": "如果歌者沉默",
+     "note": "1972年，与瓜拉尼合唱"
+    },
+    {
+     "es": "Guitarra de medianoche",
+     "cn": "午夜的吉他",
+     "note": "与瓜拉尼合唱，年份各源作1972或1973"
+    },
+    {
+     "es": "Canción de la ternura",
+     "cn": "温柔之歌",
+     "note": "1973年，与塞萨尔·伊塞亚"
+    },
+    {
+     "es": "Navidad 2000",
+     "cn": "二千年圣诞",
+     "note": "1973年，与Los Arroyeños"
+    },
+    {
+     "es": "Recital al cantor",
+     "cn": "献给歌者的独唱会",
+     "note": "1974年，与瓜拉尼"
+    },
+    {
+     "es": "Canoítas tristes",
+     "cn": "忧伤的小独木舟",
+     "note": "1974年，与瓜拉尼"
+    },
+    {
+     "es": "Viene clareando",
+     "cn": "天将破晓",
+     "note": "1974年"
+    },
+    {
+     "es": "Nanourisma",
+     "cn": "摇篮曲",
+     "note": "1990年，希腊歌曲"
+    },
+    {
+     "es": "Sol negro",
+     "cn": "黑太阳",
+     "note": "1990年，与法兰图里"
+    },
+    {
+     "es": "Siempre en ti",
+     "cn": "永远在你心中",
+     "note": "1991年，电影《小马驹之夏》插曲"
+    },
+    {
+     "es": "Todo cambia",
+     "cn": "一切都在变",
+     "note": "2005年欧洲版《自由之心》版本"
+    },
+    {
+     "es": "Sacame chacarera",
+     "cn": "让我跳恰卡雷拉",
+     "note": "2005年数字加曲"
+    },
+    {
+     "es": "A mis hermanos heridos",
+     "cn": "致我受伤的兄弟们",
+     "note": "2005年数字加曲"
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/release/8347948-Mercedes-Sosa-Siempre-En-Ti",
+    "http://vocesdelapatriagrande.blogspot.com/2020/06/mercedes-sosa-edicion-definitiva.html"
+   ],
+   "hue": 2
+  },
+  {
+   "id": "angel-2014",
+   "year": 2014,
+   "title": "Ángel",
+   "cn": "天使",
+   "label": "Universal Music",
+   "type": "live",
+   "note": "西维基误作录音室专辑；第7首两题同曲，首句为Como dicho al pasar。 1992-1996年现场档案，身后发行。",
+   "tag": "",
+   "intro": "身后档案盘，2014年发行。西维基称其为未发表录音室录音，但发行方与EFE报道说得很清楚：十五首是1992至1996年在欧洲与拉美巡演时直接从调音台录下的现场带，逝后由儿子法比安·马图斯从遗物中找出，无法混音只能原样呈现。豪华版末两首为数字版加曲，普通版十三首。",
+   "tracks": [
+    {
+     "es": "Pobre patria",
+     "cn": "可怜的祖国",
+     "note": ""
+    },
+    {
+     "es": "Yo canto porque tengo vida",
+     "cn": "我歌唱，因为我活着",
+     "note": ""
+    },
+    {
+     "es": "Ángel",
+     "cn": "天使",
+     "note": ""
+    },
+    {
+     "es": "Con tantos palos que te dio la vida",
+     "cn": "生活给了你那么多打击",
+     "note": ""
+    },
+    {
+     "es": "Cólera",
+     "cn": "愤怒",
+     "note": ""
+    },
+    {
+     "es": "Zamba del carnaval",
+     "cn": "狂欢节的桑巴",
+     "note": ""
+    },
+    {
+     "es": "El otro país",
+     "cn": "另一个国家",
+     "note": "特雷莎·帕罗迪作，个别目录以首句作Como dicho al pasar"
+    },
+    {
+     "es": "Diosito, no es culpa nuestra",
+     "cn": "小上帝，这不是我们的错",
+     "note": ""
+    },
+    {
+     "es": "Pensando en ti",
+     "cn": "想着你",
+     "note": ""
+    },
+    {
+     "es": "Viento sur",
+     "cn": "南风",
+     "note": ""
+    },
+    {
+     "es": "Crónica de un semejante",
+     "cn": "一个同类者的纪事",
+     "note": ""
+    },
+    {
+     "es": "Ni na no",
+     "cn": "尼纳诺",
+     "note": "拟声题名"
+    },
+    {
+     "es": "El amor después del amor",
+     "cn": "爱之后的爱",
+     "note": ""
+    },
+    {
+     "es": "El pregón de las flores",
+     "cn": "花的叫卖声",
+     "note": "豪华版加曲"
+    },
+    {
+     "es": "Amarse como antes",
+     "cn": "如从前那样相爱",
+     "note": "豪华版加曲"
+    }
+   ],
+   "sources": [
+    "https://www.cancioneros.com/nd/3567/0/angel-mercedes-sosa",
+    "https://www.cancioneros.com/in.php?NM=2&XX=3567&DATA=1795993200",
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa"
+   ],
    "hue": 3
   },
   {
@@ -1047,270 +4519,89 @@ window.SOSA_DATA={
    "year": 2015,
    "title": "Lucerito",
    "cn": "小晨星",
-   "label": "RCA",
+   "label": "Sony Music Argentina",
    "type": "studio",
-   "note": "遗作。",
+   "note": "录音年份2000、发行2015；个别宣传称14首皆首次录制，与CMTV的6首未再重录、8首为原始版说法需并读。El olvidau作者宣传稿误拼Duende Guernica，应为Garnica。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 4
-  },
-  {
-   "id": "juanito-laguna-remonta-un-barrilete-1967",
-   "year": 1967,
-   "title": "Juanito Laguna remonta un barrilete",
-   "cn": "小胡安放风筝",
-   "label": "Philips",
-   "type": "ep",
-   "note": "EP。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 5
-  },
-  {
-   "id": "nino-de-manana-1975",
-   "year": 1975,
-   "title": "Niño de Mañana",
-   "cn": "明日之子",
-   "label": "Philips",
-   "type": "ep",
-   "note": "EP。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 6
-  },
-  {
-   "id": "si-se-calla-el-cantor-1973",
-   "year": 1973,
-   "title": "Si Se Calla el Cantor",
-   "cn": "如果歌手沉默",
-   "label": "Philips",
-   "type": "live",
-   "note": "与 Gloria Martín，委内瑞拉现场。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 7
-  },
-  {
-   "id": "gravado-ao-vivo-no-brasil-1980",
-   "year": 1980,
-   "title": "Gravado ao Vivo no Brasil",
-   "cn": "巴西现场",
-   "label": "Philips",
-   "type": "live",
-   "note": "",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 8
-  },
-  {
-   "id": "mercedes-sosa-en-argentina-1982",
-   "year": 1982,
-   "title": "Mercedes Sosa en Argentina",
-   "cn": "梅赛德斯在阿根廷",
-   "label": "Phonogram / Philips",
-   "type": "live",
-   "note": "歌剧院回归音乐会，双张。",
-   "tag": "回归之作",
-   "intro": "1982年2月流亡归来后在布宜诺斯艾利斯歌剧院的系列音乐会实录，双张20首。它不只是一张现场专辑，更是阿根廷民主回归前夜的集体记忆。1991年CD再版仅18首，少了《Soy Pan, Soy Paz, Soy Más》和《El Cosechero》；本站以20首LP版为准。",
+   "intro": "真正意义上的遗作录音室专辑：2000年在布宜诺斯艾利斯ION录音室与常年乐队录成整张专辑，当年未发行，母带由儿子法维安·马图斯寻回，2015年7月24日索萨80岁冥诞之月由Sony Music发行。14首中6首是她此后未再进棚重录的歌，其余8首后来在《Corazón Libre》《Cantora》等碟出现第二版，故本碟可听见那些名曲的原始版本。",
    "tracks": [
     {
-     "es": "Soy Pan, Soy Paz, Soy Más",
-     "cn": "我是面包，我是和平，我是更多",
+     "es": "Ojos de cielo",
+     "cn": "天空的眼睛",
+     "note": "Víctor Heredia"
+    },
+    {
+     "es": "Como flor del campo",
+     "cn": "像田野的花",
+     "note": "Raúl Carnota"
+    },
+    {
+     "es": "Alma de rezabaile",
+     "cn": "祈祷舞者的灵魂",
+     "note": "Carlos / Agustín Carabajal"
+    },
+    {
+     "es": "Caja de música",
+     "cn": "音乐盒",
+     "note": "博尔赫斯诗，Pedro Aznar曲"
+    },
+    {
+     "es": "Lapachos en primavera",
+     "cn": "春天里的拉帕乔树",
+     "note": "Marcelo Perea"
+    },
+    {
+     "es": "Esa musiquita",
+     "cn": "那段小音乐",
+     "note": "Teresa Parodi"
+    },
+    {
+     "es": "Romance de barrio",
+     "cn": "街区的谣曲",
+     "note": "探戈，Homero Manzi / Aníbal Troilo"
+    },
+    {
+     "es": "Gira y gira",
+     "cn": "转啊转",
+     "note": "León Gieco / Luis Gurevich"
+    },
+    {
+     "es": "Los niños de nuestro olvido",
+     "cn": "被我们遗忘的孩子",
      "note": ""
     },
     {
-     "es": "Duerme Negrita",
-     "cn": "睡吧，小黑宝贝",
-     "note": ""
+     "es": "El olvidau",
+     "cn": "被遗忘的人",
+     "note": "又名Chacarera del olvidao"
     },
     {
-     "es": "Sueño con serpientes",
-     "cn": "梦见蛇",
-     "note": ""
+     "es": "Romance de la luna tucumana",
+     "cn": "图库曼之月谣曲",
+     "note": "尤潘基诗，Pedro Aznar曲"
     },
     {
-     "es": "María Va",
-     "cn": "玛丽亚走了",
-     "note": ""
+     "es": "Lucerito",
+     "cn": "小晨星",
+     "note": "carnavalito，Pablo Almirón"
     },
     {
-     "es": "Al Jardín de la República",
-     "cn": "去共和国花园",
-     "note": ""
+     "es": "Como Adán",
+     "cn": "像亚当一样",
+     "note": "Nathan Zach / Shlomo Idov"
     },
     {
-     "es": "Gracias a la vida",
-     "cn": "感谢生活",
-     "note": ""
-    },
-    {
-     "es": "Alfonsina y el mar",
-     "cn": "阿方西娜与大海",
-     "note": ""
-    },
-    {
-     "es": "El Cosechero",
-     "cn": "收割者",
-     "note": ""
-    },
-    {
-     "es": "Como la cigarra",
-     "cn": "像蝉一样",
-     "note": ""
-    },
-    {
-     "es": "Sólo le pido a Dios",
-     "cn": "我只求上帝",
-     "note": ""
-    },
-    {
-     "es": "La Flor Azul",
-     "cn": "蓝花",
-     "note": ""
-    },
-    {
-     "es": "Los Hermanos",
-     "cn": "兄弟们",
-     "note": ""
-    },
-    {
-     "es": "La Arenosa",
-     "cn": "沙地姑娘",
-     "note": ""
-    },
-    {
-     "es": "Años",
-     "cn": "岁月",
-     "note": ""
-    },
-    {
-     "es": "Los Mareados",
-     "cn": "晕眩的人们",
-     "note": ""
-    },
-    {
-     "es": "Cuando ya me empiece a quedar solo",
-     "cn": "当我开始孤独",
-     "note": ""
-    },
-    {
-     "es": "Volver a los 17",
-     "cn": "重回十七岁",
-     "note": ""
-    },
-    {
-     "es": "Fuego en Anymana",
-     "cn": "阿尼马纳之火",
-     "note": ""
-    },
-    {
-     "es": "Polleritas",
-     "cn": "小裙子组曲",
-     "note": ""
-    },
-    {
-     "es": "Canción con todos",
-     "cn": "与所有人同唱",
-     "note": ""
+     "es": "Himno de mi corazón",
+     "cn": "我心中的赞歌",
+     "note": "Miguel Abuelo / Cachorro López"
     }
    ],
-   "hue": 9
-  },
-  {
-   "id": "corazon-americano-1985",
-   "year": 1985,
-   "title": "Corazón Americano",
-   "cn": "美洲之心",
-   "label": "Philips",
-   "type": "live",
-   "note": "与 Milton Nascimento、León Gieco。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 0
-  },
-  {
-   "id": "live-in-europe-1989",
-   "year": 1989,
-   "title": "Live in Europe",
-   "cn": "欧洲现场",
-   "label": "Tropical Music / Polygram",
-   "type": "live",
-   "note": "",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 1
-  },
-  {
-   "id": "de-mi-1991",
-   "year": 1991,
-   "title": "De Mí",
-   "cn": "我的",
-   "label": "Philips",
-   "type": "live",
-   "note": "维基列为现场；个别资料列为录音室，本站以现场为准并加注。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 2
-  },
-  {
-   "id": "acustico-en-vivo-2002",
-   "year": 2002,
-   "title": "Acústico en Vivo",
-   "cn": "不插电现场",
-   "label": "Sony",
-   "type": "live",
-   "note": "拉丁格莱美最佳民谣专辑（2003）。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 3
-  },
-  {
-   "id": "argentina-quiere-cantar-2003",
-   "year": 2003,
-   "title": "Argentina Quiere Cantar",
-   "cn": "阿根廷想要歌唱",
-   "label": "Odeon / EMI",
-   "type": "live",
-   "note": "与 Víctor Heredia、León Gieco。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Lucerito_(%C3%A1lbum)",
+    "https://www.deezer.com/es/album/10764270",
+    "https://www.cmtv.com.ar/noticias/noticia_completa.php?bnid=280&nid=17353&artista=Mercedes_Sosa&titulo=Lucerito"
+   ],
    "hue": 4
-  },
-  {
-   "id": "deja-la-vida-volar-en-gira-2010",
-   "year": 2010,
-   "title": "Deja la Vida Volar (En Gira)",
-   "cn": "让生命飞翔·巡演",
-   "label": "RCA",
-   "type": "live",
-   "note": "拉丁格莱美最佳民谣专辑（2011，追授）。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 5
-  },
-  {
-   "id": "angel-2014",
-   "year": 2014,
-   "title": "Ángel",
-   "cn": "天使",
-   "label": "Universal",
-   "type": "live",
-   "note": "",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 6
   },
   {
    "id": "en-vivo-en-el-gran-rex-2006-2024",
@@ -1319,115 +4610,613 @@ window.SOSA_DATA={
    "cn": "2006年大雷克斯剧院现场",
    "label": "INAMU",
    "type": "live",
-   "note": "遗作发行。",
+   "note": "录音2006年、发行2024年；后出的13首黑胶精选是子集，不另计。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
+   "intro": "2024年10月由阿根廷国家音乐机构INAMU发行的档案现场盘，录于2006年5月23日布宜诺斯艾利斯大雷克斯剧院。那是她因病休养两年后重返舞台、推广《自由之心》的演出，二十六首里有与查戈·斯帕修克、爱德华多·法卢、拉斐尔·阿莫尔等人的合作。",
+   "tracks": [
+    {
+     "es": "Como flor del campo",
+     "cn": "如田野的花",
+     "note": ""
+    },
+    {
+     "es": "A veces canta en milongas",
+     "cn": "有时她唱米隆加",
+     "note": "亦题Y la milonga lo sabe"
+    },
+    {
+     "es": "Zamba para olvidarte",
+     "cn": "为忘掉你的桑巴",
+     "note": ""
+    },
+    {
+     "es": "Sacame chacarera",
+     "cn": "让我跳恰卡雷拉",
+     "note": ""
+    },
+    {
+     "es": "La canción es urgente",
+     "cn": "歌是紧迫的",
+     "note": ""
+    },
+    {
+     "es": "Sufrida tierra",
+     "cn": "受苦的土地",
+     "note": ""
+    },
+    {
+     "es": "Los niños de nuestro olvido",
+     "cn": "我们遗忘的孩子们",
+     "note": ""
+    },
+    {
+     "es": "La simple",
+     "cn": "简单的一首",
+     "note": "亦题Sólo pa' bailarla"
+    },
+    {
+     "es": "País",
+     "cn": "国家",
+     "note": "与科基·索萨合唱"
+    },
+    {
+     "es": "Solo para mí",
+     "cn": "只为我",
+     "note": "与查戈·斯帕修克"
+    },
+    {
+     "es": "Esa musiquita",
+     "cn": "那首小曲子",
+     "note": "与斯帕修克"
+    },
+    {
+     "es": "Tonada del viejo amor",
+     "cn": "旧爱的托纳达",
+     "note": "与爱德华多·法卢"
+    },
+    {
+     "es": "Cantor del obraje",
+     "cn": "林场的歌者",
+     "note": "与查戈·法里亚斯·戈麦斯"
+    },
+    {
+     "es": "Chacarera del fuego",
+     "cn": "火的恰卡雷拉",
+     "note": "与阿尔韦托·罗霍"
+    },
+    {
+     "es": "Zamba de Argamonte",
+     "cn": "阿尔加蒙特的桑巴",
+     "note": "与罗霍"
+    },
+    {
+     "es": "Lapachos en primavera",
+     "cn": "春天的风铃木",
+     "note": ""
+    },
+    {
+     "es": "A mis hermanos heridos",
+     "cn": "致我受伤的兄弟们",
+     "note": ""
+    },
+    {
+     "es": "Tonada del otoño",
+     "cn": "秋天的托纳达",
+     "note": "与波乔·索萨"
+    },
+    {
+     "es": "Los mareados",
+     "cn": "微醺的人们",
+     "note": "与瓦尔特·里奥斯"
+    },
+    {
+     "es": "Una canción posible",
+     "cn": "一首可能的歌",
+     "note": "与里奥斯"
+    },
+    {
+     "es": "Sólo se trata de vivir",
+     "cn": "不过是活着",
+     "note": "与里奥斯"
+    },
+    {
+     "es": "Fundamento coplero",
+     "cn": "歌谣的根基",
+     "note": ""
+    },
+    {
+     "es": "Chacarera del olvidao",
+     "cn": "被遗忘者的恰卡雷拉",
+     "note": "题名亦作El olvidau"
+    },
+    {
+     "es": "Déjame que me vaya",
+     "cn": "让我走吧",
+     "note": ""
+    },
+    {
+     "es": "Polleritas",
+     "cn": "小裙子",
+     "note": "亦题Pollerita colorada"
+    },
+    {
+     "es": "Corazón libre",
+     "cn": "自由之心",
+     "note": "与拉斐尔·阿莫尔合唱"
+    }
+   ],
+   "sources": [
+    "https://www.cancioneros.com/nd/5451/20./en-vivo-en-el-gran-rex-2006-mercedes-sosa",
+    "https://beta.critiquebrainz.org/release-group/9968d7a4-6eaa-4f37-8c32-e37059197064?l=ru",
+    "https://inamu.musica.ar/mercedes-sosa-gran-rex-vinilo"
+   ],
+   "hue": 5
+  },
+  {
+   "id": "mercedes-sosa-en-nueva-york-1974-2024",
+   "year": 2024,
+   "title": "Mercedes Sosa en Nueva York, 1974",
+   "cn": "1974年纽约的梅赛德斯·索萨",
+   "label": "Sony Music Argentina",
+   "type": "live",
+   "note": "",
+   "tag": "",
+   "intro": "1974年2月在纽约市政厅的演出录音，只有她的声音与手鼓、圣地亚哥·贝尔蒂斯的吉他，是她曼哈顿首演的完整见证。磁带沉睡五十年，2024年Sony为纪念首演五十周年才以CD与双黑胶正式发行，共二十二首。",
+   "tracks": [
+    {
+     "es": "La pobrecita",
+     "cn": "可怜的小姑娘",
+     "note": ""
+    },
+    {
+     "es": "Si un hijo quieren de mí",
+     "cn": "若他们想要我的一个孩子",
+     "note": ""
+    },
+    {
+     "es": "Duerme negrito",
+     "cn": "睡吧，小黑孩",
+     "note": ""
+    },
+    {
+     "es": "El manco Arana",
+     "cn": "独臂阿拉纳",
+     "note": ""
+    },
+    {
+     "es": "Triunfo agrario",
+     "cn": "土地的凯旋",
+     "note": ""
+    },
+    {
+     "es": "Si se calla el cantor",
+     "cn": "如果歌者沉默",
+     "note": ""
+    },
+    {
+     "es": "Te recuerdo Amanda",
+     "cn": "我记得你，阿曼达",
+     "note": ""
+    },
+    {
+     "es": "Corazón",
+     "cn": "心",
+     "note": ""
+    },
+    {
+     "es": "Al jardín de la República",
+     "cn": "去共和国的花园",
+     "note": ""
+    },
+    {
+     "es": "El alazán",
+     "cn": "栗色马",
+     "note": ""
+    },
+    {
+     "es": "Allá lejos y hace tiempo",
+     "cn": "在遥远的从前",
+     "note": ""
+    },
+    {
+     "es": "Plegaria a un labrador",
+     "cn": "为劳动者祈祷",
+     "note": ""
+    },
+    {
+     "es": "Los hermanos",
+     "cn": "兄弟们",
+     "note": ""
+    },
+    {
+     "es": "A mi hermano Miguel",
+     "cn": "致我的兄弟米格尔",
+     "note": ""
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": ""
+    },
+    {
+     "es": "Acércate cholito",
+     "cn": "靠近些，小印第安人",
+     "note": ""
+    },
+    {
+     "es": "Hasta la victoria",
+     "cn": "直至胜利",
+     "note": ""
+    },
+    {
+     "es": "Juana Azurduy",
+     "cn": "胡安娜·阿苏尔杜伊",
+     "note": ""
+    },
+    {
+     "es": "Hermano dame tu mano",
+     "cn": "兄弟，把手给我",
+     "note": ""
+    },
+    {
+     "es": "Canción con todos",
+     "cn": "与所有人同歌",
+     "note": ""
+    },
+    {
+     "es": "Cuando tenga la tierra",
+     "cn": "当我拥有土地",
+     "note": ""
+    },
+    {
+     "es": "La última curda",
+     "cn": "最后的醉意",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://lacoplera.com.ar/single-post/disco-in%C3%A9dito-concierto-de-mercedes-sosa-en-nueva-york-en-1974",
+    "https://lefcasademusica.com/productos/mercedes-sosa-en-new-york-1974-cd-nuevo",
+    "https://www.allmusic.com/album/mercedes-sosa-en-new-york-1974-mw0004382564"
+   ],
+   "hue": 6
+  },
+  {
+   "id": "suiza-1980-remastering-2025-2025",
+   "year": 2025,
+   "title": "Suiza 1980 (Remastering 2025)",
+   "cn": "瑞士1980（2025重制）",
+   "label": "Producciones Matus",
+   "type": "live",
+   "note": "录音1980年、正式发行2025年；个别说法称2022年曾流出。",
+   "tag": "",
+   "intro": "1980年流亡期间在瑞士电视台演播室与吉他手尼古拉斯·布里苏埃拉录下的原声演出，当时未商业发行，2025年12月15日经修复重制才正式上架流媒体，含一段访谈加十二首歌。西维基旧题《瑞士原声》并按录音年1980排列，本站按首发年记作2025年。",
+   "tracks": [
+    {
+     "es": "Entrevista",
+     "cn": "访谈",
+     "note": "亦题Palabras de Mercedes Sosa"
+    },
+    {
+     "es": "Piedra y camino",
+     "cn": "石头与路",
+     "note": ""
+    },
+    {
+     "es": "Chacarera de las piedras",
+     "cn": "石头的恰卡雷拉",
+     "note": ""
+    },
+    {
+     "es": "Guitarra, dímelo tú",
+     "cn": "吉他，你来告诉我",
+     "note": ""
+    },
+    {
+     "es": "Duerme negrito",
+     "cn": "睡吧，小黑孩",
+     "note": ""
+    },
+    {
+     "es": "Ay este azul",
+     "cn": "啊，这片蓝",
+     "note": ""
+    },
+    {
+     "es": "Gracias a la vida",
+     "cn": "感谢生活",
+     "note": ""
+    },
+    {
+     "es": "Canción de las simples cosas",
+     "cn": "简单事物之歌",
+     "note": "题名词序各源略异"
+    },
+    {
+     "es": "Antiguo dueño de las flechas",
+     "cn": "箭的旧主人",
+     "note": ""
+    },
+    {
+     "es": "Como la cigarra",
+     "cn": "如蝉",
+     "note": ""
+    },
+    {
+     "es": "Serenata para la tierra de uno",
+     "cn": "为一个人的土地唱小夜曲",
+     "note": ""
+    },
+    {
+     "es": "A Víctor",
+     "cn": "致维克多",
+     "note": ""
+    },
+    {
+     "es": "Canción con todos",
+     "cn": "与所有人同歌",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Ac%C3%BAstico_en_Suiza",
+    "https://www.diariodecultura.com.ar/musica/publicaron-un-disco-inedito-de-mercedes-sosa-durante-su-exilio-en-suiza-todos-los-detalles-del-material/",
+    "https://lavereda.com.ar/mercedes-sosa-y-el-concierto-oculto-de-suiza-1980/"
+   ],
    "hue": 7
   },
   {
-   "id": "mercedes-sosa-en-nueva-york-1974-1974",
-   "year": 1974,
-   "title": "Mercedes Sosa en Nueva York, 1974",
-   "cn": "1974年纽约市政厅现场",
-   "label": "Sony",
-   "type": "live",
-   "note": "年份未注明（1974年纽约市政厅现场）；Discogs 有2024年双LP再版。",
+   "id": "romance-de-la-muerte-de-juan-lavalle-1965",
+   "year": 1965,
+   "title": "Romance de la Muerte de Juan Lavalle",
+   "cn": "胡安·拉瓦列之死的谣曲",
+   "label": "Philips",
+   "type": "collaboration",
+   "note": "西班牙国家图书馆著录的曲目含两面重复出现的主题曲，顺序与Discogs条目略有出入；索萨演唱《山谷小鸽》在B面一事两源一致。 Philips 82055-PL。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 8
+   "intro": "作家埃内斯托·萨瓦托朗诵、爱德华多·法卢吉他与演唱的历史概念专辑，写十九世纪考迪略胡安·拉瓦列的败亡。索萨只唱其中一首维达利塔《山谷小鸽》，次年她又把这首歌收进自己的《兄弟》。它不是索萨的个人专辑，而是她与萨瓦托、法卢的合作记录，列入附录。",
+   "tracks": [
+    {
+     "es": "Elegía por la muerte de un guerrero",
+     "cn": "勇士之死挽歌",
+     "note": "法卢演唱，萨瓦托朗诵"
+    },
+    {
+     "es": "Cielo enlutado",
+     "cn": "哀悼的天空",
+     "note": ""
+    },
+    {
+     "es": "Quebracho Herrado",
+     "cn": "钉马掌的破斧木",
+     "note": ""
+    },
+    {
+     "es": "Marcha de los derrotados",
+     "cn": "败军进行曲",
+     "note": ""
+    },
+    {
+     "es": "Poncho celeste",
+     "cn": "天蓝色的斗篷",
+     "note": ""
+    },
+    {
+     "es": "La cuartelera",
+     "cn": "兵营姑娘",
+     "note": ""
+    },
+    {
+     "es": "María de los Dolores",
+     "cn": "痛苦的玛丽亚",
+     "note": ""
+    },
+    {
+     "es": "Palomita del valle",
+     "cn": "山谷小鸽",
+     "note": "法卢版"
+    },
+    {
+     "es": "Guarda mi llanto",
+     "cn": "守住我的哭泣",
+     "note": ""
+    },
+    {
+     "es": "La última retirada",
+     "cn": "最后的撤退",
+     "note": ""
+    },
+    {
+     "es": "Tierra milenaria",
+     "cn": "千年土地",
+     "note": ""
+    },
+    {
+     "es": "Palomita del valle",
+     "cn": "山谷小鸽",
+     "note": "索萨演唱版"
+    },
+    {
+     "es": "El sueño de Celedonio Olmos",
+     "cn": "塞莱多尼奥·奥尔莫斯之梦",
+     "note": ""
+    },
+    {
+     "es": "Aparicio Sosa",
+     "cn": "阿帕里西奥·索萨",
+     "note": ""
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/release/20362852-Ernesto-Sabato-Eduardo-Fal%C3%BA-Romance-De-La-Muerte-De-Juan-Lavalle",
+    "https://datos.bne.es/edicion/a7254628.html",
+    "https://www.mercedessosa.org/biografia/"
+   ],
+   "hue": 8,
+   "appendix": true
   },
   {
-   "id": "disco-de-oro-1975",
-   "year": 1975,
-   "title": "Disco de Oro",
-   "cn": "金唱片",
-   "label": "—",
-   "type": "compilation",
-   "note": "精选辑。",
+   "id": "el-santo-de-la-espada-1970",
+   "year": 1970,
+   "title": "El Santo de la Espada",
+   "cn": "剑之圣人",
+   "label": "Philips",
+   "type": "collaboration",
+   "note": "拉米雷斯唱片目录著录Philips 5085583 PY；索萨演唱曲目仅《向贝尔格拉诺告别》一首有据。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 9
+   "intro": "莱奥波尔多·托雷·尼尔松1970年圣马丁传记片的原声，音乐由阿里尔·拉米雷斯作曲、费利克斯·卢纳作词，布宜诺斯艾利斯音乐合奏团演奏。索萨在片中演唱《向贝尔格拉诺告别》，这首歌后来被收入2011年《被审查的歌》才首次数字化。",
+   "tracks": [
+    {
+     "es": "El santo de la espada",
+     "cn": "剑之圣人",
+     "note": "器乐"
+    },
+    {
+     "es": "Adiós a Belgrano",
+     "cn": "向贝尔格拉诺告别",
+     "note": "索萨演唱，版本一"
+    },
+    {
+     "es": "Avance español en San Lorenzo",
+     "cn": "西班牙军在圣洛伦索推进",
+     "note": "器乐"
+    },
+    {
+     "es": "Romance de Remedios y San Martín",
+     "cn": "雷梅迪奥斯与圣马丁的谣曲",
+     "note": "器乐"
+    },
+    {
+     "es": "Batalla de San Lorenzo",
+     "cn": "圣洛伦索之战",
+     "note": "器乐"
+    },
+    {
+     "es": "San Martín y O'Higgins en Chacabuco",
+     "cn": "圣马丁与奥希金斯在查卡布科",
+     "note": "器乐"
+    },
+    {
+     "es": "Vals del libertador",
+     "cn": "解放者圆舞曲",
+     "note": "器乐"
+    },
+    {
+     "es": "Gloria en Maipú",
+     "cn": "迈普的荣耀",
+     "note": "器乐"
+    },
+    {
+     "es": "Adiós a Belgrano",
+     "cn": "向贝尔格拉诺告别",
+     "note": "版本二"
+    }
+   ],
+   "sources": [
+    "http://musicaandina2011.blogspot.com/2019/04/discografia-de-ariel-ramirez.html",
+    "https://www.cancioneros.com/cc/20/0/discografia-de-mercedes-sosa",
+    "https://www.cancioneros.com/nd/2714/0/censurada-mercedes-sosa"
+   ],
+   "hue": 9,
+   "appendix": true
   },
   {
-   "id": "recital-1983",
-   "year": 1983,
-   "title": "Recital",
-   "cn": "独唱会",
-   "label": "—",
-   "type": "compilation",
-   "note": "精选辑。",
+   "id": "guemes-1971",
+   "year": 1971,
+   "title": "Güemes",
+   "cn": "格梅斯（电影原声）",
+   "label": "Philips",
+   "type": "collaboration",
+   "note": "2010年CD再版与流媒体在九首后加《胡安娜·阿苏尔杜伊》为第十首，原版LP（Philips 6347028）为九首。未查到任何名为 Cantata Güemes 的索萨唱片。 并无名为《Cantata Güemes》的索萨唱片。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 0
+   "intro": "托雷·尼尔松1971年电影《格梅斯，武装的土地》的原声，拉米雷斯作曲、卢纳作词，索萨在片中饰演胡安娜·阿苏尔杜伊——这是她唯一一次在电影里扮演角色。原版LP九首，三首由她演唱：《武装的土地》《为格梅斯哭泣》《格梅斯，北方的游击队员》，其余为哈伊梅·托雷斯等人演奏的器乐。所谓《格梅斯清唱剧》并无此碟，应是与这张原声或《考迪略们》中的格梅斯段落混淆。",
+   "tracks": [
+    {
+     "es": "La tierra en armas",
+     "cn": "武装的土地",
+     "note": "索萨演唱"
+    },
+    {
+     "es": "Carnavalito de los jujeños",
+     "cn": "胡胡伊人的小狂欢节",
+     "note": "器乐"
+    },
+    {
+     "es": "Llanto por Güemes",
+     "cn": "为格梅斯哭泣",
+     "note": "索萨演唱"
+    },
+    {
+     "es": "Camino a las montañas",
+     "cn": "通往群山的路",
+     "note": "器乐"
+    },
+    {
+     "es": "Las guerrillas",
+     "cn": "游击队",
+     "note": "器乐"
+    },
+    {
+     "es": "Güemes, el guerrillero del norte",
+     "cn": "格梅斯，北方的游击队员",
+     "note": "索萨演唱"
+    },
+    {
+     "es": "Bailecito de los hermanos",
+     "cn": "兄弟们的小舞曲",
+     "note": "器乐"
+    },
+    {
+     "es": "Muerte del héroe",
+     "cn": "英雄之死",
+     "note": "器乐"
+    },
+    {
+     "es": "Las batallas",
+     "cn": "战斗",
+     "note": "器乐"
+    }
+   ],
+   "sources": [
+    "https://www.discogs.com/es/release/8181714-Ariel-Ramirez-Mercedes-Sosa-G%C3%BCemes-Banda-Original-De-La-Pel%C3%ADcula-De-Leopoldo-Torre-Nilsson",
+    "https://vocesdelapatriagrande.blogspot.com/2012/06/ariel-ramirez-guemes-la-tierra-en-armas.html?m=1",
+    "https://www.edisalta.ar/cancionero.htm",
+    "https://www.deezer.com/mx/album/897395",
+    "https://casamundus.com.ar/gb/products/mercedes-sosa-guemes-la-tierra-en-armas-ed-remasterizada-cd/",
+    "https://andesnevados.blogspot.com/2011/11/mercedes-sosa-guemes-la-tierra-en-armas.html"
+   ],
+   "hue": 0,
+   "appendix": true
   },
   {
-   "id": "amigos-mios-1988",
-   "year": 1988,
-   "title": "Amigos Míos",
-   "cn": "我的朋友们",
-   "label": "—",
-   "type": "compilation",
-   "note": "精选辑。",
+   "id": "o-cio-da-terra-1977",
+   "year": 1977,
+   "title": "O Cio da Terra",
+   "cn": "大地的发情期",
+   "label": "Philips",
+   "type": "collaboration",
+   "note": "Cancioneros列入单曲/EP，西维基正文称 disco simple（单曲），巴西发行。类型只能填ep，须在介绍注明实为单曲。 应收（若容纳单曲），类别 ep。",
    "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 1
-  },
-  {
-   "id": "30-anos-1993",
-   "year": 1993,
-   "title": "30 Años",
-   "cn": "三十年",
-   "label": "Polygram",
-   "type": "compilation",
-   "note": "精选辑。豆瓣页（已打开核实）：评分9.4、仅1条评论。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 2
-  },
-  {
-   "id": "oro-1995",
-   "year": 1995,
-   "title": "Oro",
-   "cn": "金",
-   "label": "—",
-   "type": "compilation",
-   "note": "精选辑。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 3
-  },
-  {
-   "id": "the-best-of-mercedes-sosa-1997",
-   "year": 1997,
-   "title": "The Best of Mercedes Sosa",
-   "cn": "梅赛德斯·索萨精选",
-   "label": "—",
-   "type": "compilation",
-   "note": "精选辑。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 4
-  },
-  {
-   "id": "siempre-en-ti-2013",
-   "year": 2013,
-   "title": "Siempre en Ti",
-   "cn": "永远在你身边",
-   "label": "—",
-   "type": "compilation",
-   "note": "精选辑。",
-   "tag": "",
-   "intro": "",
-   "tracks": [],
-   "hue": 5
+   "intro": "1977年在巴西发行的两曲单曲，两首都是米尔顿·纳西门托的歌：《大地的发情期》词作者奇科·布阿尔克，《圣维森特》词作者费尔南多·布兰特。这是索萨第一次唱巴西歌曲，开了她此后把巴西曲目带进西语歌本的先河，《玛丽亚·玛丽亚》即由此而来。",
+   "tracks": [
+    {
+     "es": "O cio da terra",
+     "cn": "大地的发情期",
+     "note": "葡萄牙语"
+    },
+    {
+     "es": "San Vicente",
+     "cn": "圣维森特",
+     "note": "葡萄牙语"
+    }
+   ],
+   "sources": [
+    "https://es.wikipedia.org/wiki/Mercedes_Sosa",
+    "https://fernandolucini.blogspot.com/2011/09/mercedes-sosa.html",
+    "https://www.cancioneros.com/nd/2714/0/censurada-mercedes-sosa"
+   ],
+   "hue": 1,
+   "appendix": true
   }
  ],
  "songs": [
@@ -1444,7 +5233,33 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.cancioneros.com/letras/cancion/4481/gracias-a-la-vida-violeta-parra",
    "lyricsSource": "Cancioneros.com",
    "copyright": "© 版权曲（帕拉1967年去世，版权仍在）",
-   "rank": 1
+   "rank": 1,
+   "verseGuide": [
+    {
+     "part": "第一段·眼睛",
+     "text": "每段都以“感谢生活，它给了我这么多”起头。先谢一双眼睛：睁开便能分清黑白，看见高空星底，也能在人群中找到所爱的人。感恩从最基本的感知开始，落点却始终是具体的爱人。"
+    },
+    {
+     "part": "第二段·耳朵",
+     "text": "再谢听觉：它日夜收录蟋蟀与金丝雀，也收录锤子、涡轮、犬吠和暴雨，自然与劳动的声响并列；最后收束到爱人温柔的声音。世界越嘈杂，那个声音越成为辨认方向的坐标。"
+    },
+    {
+     "part": "第三段·语言",
+     "text": "生活又给了声音和字母表，于是有了思考和宣说的词语：“母亲、朋友、兄弟”，还有照亮所爱之人灵魂之路的光。从感官转到语言，感恩也从接受世界变成与人相连、为爱命名。"
+    },
+    {
+     "part": "第四段·双脚",
+     "text": "接着谢疲惫双脚的步伐：走过城市与水洼、海滩与沙漠、群山与平原，地理尺度不断放大，最后却回到“你的房子、你的街道、你的院子”。远行最终以抵达爱人的日常为归宿。"
+    },
+    {
+     "part": "第五段·心脏",
+     "text": "心脏会在胸腔里激荡：看见人类头脑结出的果实，看见善与恶相距多远，也看见爱人清澈眼睛的深处。这一段把创造、道德判断和爱情放在同一颗心里，情绪由感官升到价值。"
+    },
+    {
+     "part": "第六段·笑与泪",
+     "text": "最后谢笑声也谢哭泣，由此分清幸福与破碎；两者正是构成“我的歌”的材料，而你的歌、所有人的歌，原来是同一首歌。个人感恩在此汇入众人，索萨演唱时结尾还会再重复一句感谢。"
+    }
+   ]
   },
   {
    "id": "alfonsina-y-el-mar",
@@ -1459,7 +5274,33 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/37548/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 2
+   "rank": 2,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "海水轻舔柔软沙滩，她小小的足迹不再回来；一条只有痛苦与沉默的小径通向深水，另一条满是无言悲伤的小径通向泡沫。开篇不写事件，只写足迹消失和两条向海的路，死亡已被含蓄说出。"
+    },
+    {
+     "part": "第二段",
+     "text": "歌者追问：天知道什么焦虑陪着你，什么旧痛被你的声音咽下，才让你躺下，被海螺的歌声摇哄——那是海底黑暗中海螺唱的歌。追问没有答案，海的摇篮曲代替了安慰。"
+    },
+    {
+     "part": "副歌",
+     "text": "“你走了，阿方西娜，带着你的孤独”，去寻找什么新诗？一股古老的风与盐的声音撕裂并带走她的灵魂；她如在梦中远去，睡着了，身着大海。诗人身份与溺亡在此叠合，离去被写成寻诗。"
+    },
+    {
+     "part": "第三段",
+     "text": "五位小美人鱼将沿着海藻与珊瑚之路带她走，磷光闪闪的海马在她身旁围成圆圈，水中居民很快会来她身边游戏。阴森的海底被改写成童话般的迎接，温柔得近乎残忍。"
+    },
+    {
+     "part": "第四段",
+     "text": "视角忽然切到她自己的声音：请把灯调低一点，让我安静睡去，奶妈；如果他来找，不要说我在，就说阿方西娜不回来了，说我已经走了。临别嘱托把前面的神话拉回人间，拒绝被寻回。"
+    },
+    {
+     "part": "副歌重复",
+     "text": "副歌原样再现：带着孤独离去、寻找新诗、风与盐的古老声音、梦中身着大海。重复使告别没有真正结束——她的话说完了，歌仍目送她向海里走。"
+    }
+   ]
   },
   {
    "id": "todo-cambia",
@@ -1474,7 +5315,29 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/37545/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 3
+   "rank": 3,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "表面的变，深层的也变；思维方式变，世上一切都变。气候随岁月变，牧人换他的羊群。列举由抽象到具体，最后落到自己：“既然一切都变，我改变也不奇怪”，为全歌立下论点。"
+    },
+    {
+     "part": "第二段",
+     "text": "最精细的钻石在手手相传中改变光泽，小鸟换巢，爱人的感受变，行路人哪怕受伤害也要改变方向。变化不再只是自然规律，也包括珍贵之物、情感与人生道路，代价被明确点出。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌只反复一句“变，一切都变”，在全歌多次出现。它像钟摆一样把每组列举收紧：不解释、不安慰，只确认变化本身无可回避，也为后面的转折蓄势。"
+    },
+    {
+     "part": "第三段",
+     "text": "太阳在运行中改变，夜晚却依然存在；植物到春天换上绿衣，野兽换毛，老人头发变色。意象回到自然与衰老，时间在天体、季节、动物和人身上以不同速度留下痕迹。"
+    },
+    {
+     "part": "第四段·转折",
+     "text": "“但我的爱不变”，无论身在多远；对故乡与乡亲的记忆和痛苦也不变。昨天变过的，明天还得再变，正如我在这片遥远土地上改变。流亡者的处境点明：什么都可变，唯独牵挂不肯变。此段与副歌随后重复收尾。"
+    }
+   ]
   },
   {
    "id": "volver-a-los-17",
@@ -1489,7 +5352,33 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/volver-a-los-17/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 4
+   "rank": 4,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "活过一个世纪之后回到十七岁，像不懂行的人破译符号；忽然脆弱如一秒，又深切如孩子站在上帝面前。年龄的悖论开场：经验越多，感受反而越原始、越不设防。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌在每段之后重复：它缠绕着，如墙上的常春藤；它萌发着，如石头上的小青苔。爱情不被说成爆发，而是缓慢攀附、悄悄生长的植物，柔软却能占满坚硬表面。"
+    },
+    {
+     "part": "第二段",
+     "text": "我的脚步在后退，你们却在前进；彩虹般的盟约之弧闯进我的巢，带着全部色彩走过我的血管。连命运捆绑我们的坚硬锁链，也变成照亮安宁灵魂的精细钻石——束缚被爱情重新解释。"
+    },
+    {
+     "part": "第三段",
+     "text": "感情能做到的，知识做不到，最清晰的行事、最宽广的思想也做不到。它如体贴的魔法师瞬间改变一切，温柔地使我们远离怨恨与暴力；只有爱情凭它的学问，使我们如此天真。"
+    },
+    {
+     "part": "第四段",
+     "text": "爱情是原始纯洁的旋风，连凶猛野兽也低语甜美的颤音；它拦住朝圣者，解放囚徒，把老人变回孩子，把恶人只凭温情变得纯洁真诚。私人感受在此扩大为对世界秩序的改写。"
+    },
+    {
+     "part": "第五段",
+     "text": "窗户如施了魔法般大开，爱情披着斗篷如温暖清晨进来，在它美丽的晨曲中催开茉莉；它如六翼天使飞翔，给天空戴上耳环，让小天使把我的年岁变成了十七岁。开头的愿望到结尾成为已经发生的奇迹。"
+    }
+   ]
   },
   {
    "id": "solo-le-pido-a-dios",
@@ -1504,7 +5393,33 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/leon-gieco/194409/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲（Gieco在世）",
-   "rank": 5
+   "rank": 5,
+   "verseGuide": [
+    {
+     "part": "第一段·痛苦",
+     "text": "全歌是逐项祈祷，句式始终是“我只求上帝，让……不要使我无动于衷”。先求对痛苦不麻木，不让干枯的死亡找到一个空虚孤独、还没做够事情的我——怕的不是死，是白活。"
+    },
+    {
+     "part": "第二段·不义",
+     "text": "再求对不义不麻木：不要在一只利爪已经抓伤我的命运之后，又有人来打我的另一边脸。忍耐的宗教意象被反转，祈祷者拒绝把受害当作美德继续承受。"
+    },
+    {
+     "part": "第三段·战争",
+     "text": "再求对战争不麻木：战争是庞大的怪物，沉重地踩踏众人可怜的无辜。这两行随即重复一遍，是全歌第一次重复，重量因此加倍，也预示它将在结尾回来。"
+    },
+    {
+     "part": "第四段·欺骗",
+     "text": "再求对欺骗不麻木：如果一个叛徒能胜过许多人，愿那许多人不要轻易忘记他。矛头从抽象的恶转向具体的背叛与集体遗忘，记忆被当作抵抗。"
+    },
+    {
+     "part": "第五段·未来",
+     "text": "最后求对未来不麻木：被判绝望的是那个必须启程、去过另一种文化生活的人。流亡者的命运被点出，未来不是抽象时间，而是被迫离开故土的人要面对的生活。"
+    },
+    {
+     "part": "结尾·战争重现",
+     "text": "歌曲回到战争一段并再次重复怪物踩踏无辜的意象收尾。五项祈祷中只有战争被唱了两遍，结构本身说明：在所有不该麻木的事里，战争最迫近、最不容放下。"
+    }
+   ]
   },
   {
    "id": "como-la-cigarra",
@@ -1519,7 +5434,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/63295/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 6
+   "rank": 6,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "多少次他们杀了我，多少次我死去，然而我在这里复活。歌者甚至感谢不幸和握匕首的手，因为它杀得太拙劣，没能真正杀死她，她便继续歌唱。受害被改写成对方的失败。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌每段后重复：像蝉一样对着太阳歌唱，在地下待了一年之后，如同从战争归来的幸存者。蝉的蛰伏与出土成为全歌核心意象——沉默不是终结，是等待发声的季节。"
+    },
+    {
+     "part": "第二段",
+     "text": "多少次他们抹去我，多少次我消失；我独自哭着去参加自己的葬礼。我在手帕上打了个结提醒自己，后来却忘了那并非唯一一次，于是继续歌唱。遗忘在此不是软弱，而是活下去的办法。"
+    },
+    {
+     "part": "第三段·转向听者",
+     "text": "人称由“我”转为“你”：多少次他们杀了你，你就多少次复活；多少个夜晚你将在绝望中度过。而在沉船与黑暗的时刻，会有人来救你，为的是继续歌唱。个人自述变成对所有受难者的许诺。"
+    }
+   ]
   },
   {
    "id": "cancion-con-todos",
@@ -1534,7 +5467,21 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/63291/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 7
+   "rank": 7,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "我出发步行，沿着南方的宇宙之腰，踩在风与光最繁茂的地区；行走时感到整个美洲的皮肤贴在我的皮肤上，血液里有一条河，在我的声音里释放它的流量。个人身体与大陆合而为一，歌声被写成河流的出口，为副歌的合唱做准备。"
+    },
+    {
+     "part": "第二段",
+     "text": "地理逐一被点名：高地秘鲁的太阳，玻利维亚的面孔、锡与孤独，绿色的巴西亲吻我的智利、铜与矿物。我从南方上升，走向美洲的内脏与整体，一条纯粹的呐喊之根注定生长、爆发。矿产与孤独并列，富饶与被掠夺的历史不言而明，呐喊因此有了具体的来历。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌重复两遍：所有的声音、所有的手，所有的血都能成为风中的歌；和我一起唱吧，美洲的兄弟，用一声呐喊释放你的希望。独行者至此变成领唱者，前面身体与大陆的合一，落点是邀请所有人加入——歌名“与所有人一起的歌”在结构上被兑现。"
+    }
+   ]
   },
   {
    "id": "duerme-negrito",
@@ -1548,8 +5495,34 @@ window.SOSA_DATA={
    "keyLineCn": "睡吧，睡吧，小黑宝贝 / 你的妈妈在田里，小黑宝贝",
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/37550/",
    "lyricsSource": "Letras.com",
-   "copyright": "传统民谣，可给完整双语歌词（注明尤潘基整理）；本站暂不刊载未经核实的歌词全文",
-   "rank": 8
+   "copyright": "传统民谣（Atahualpa Yupanqui 搜集整理）；逐段大意中附完整中西对照，版本异文主要在衬词与重复",
+   "rank": 8,
+   "verseGuide": [
+    {
+     "part": "说明",
+     "text": "传统民谣式摇篮曲，经阿塔瓦尔帕·尤潘基搜集整理而广为流传（链接页版权信息署名尤潘基）；以下按链接所载索萨演唱版本完整对照，个别版本在衬词与段落重复上有异文。“negrito”是亲昵称呼小黑孩，“mobila”为衬词式呼唤，保留音译。"
+    },
+    {
+     "part": "第一段",
+     "text": "Duerme, duerme, negrito, / que tu mamá está en el campo, negrito. / Duerme, duerme, mobila, / que tu mamá está en el campo, mobila. ——睡吧，睡吧，小黑孩，你妈妈在田里，小黑孩。睡吧，睡吧，莫比拉，你妈妈在田里，莫比拉。"
+    },
+    {
+     "part": "第二段",
+     "text": "Te va a traer codornices para ti, / te va a traer rica fruta para ti, / te va a traer carne de cerdo para ti, / te va a traer muchas cosas para ti. ——她会给你带鹌鹑，给你带好吃的水果，给你带猪肉，给你带许多许多东西。"
+    },
+    {
+     "part": "第三段",
+     "text": "Y si el negro no se duerme, / viene el diablo blanco / ¡y zas! le come la patita. / Chicapumba, chicapumba, / apumba, chicapumba. ——要是小黑孩不睡觉，白魔鬼就会来，嚓！吃掉他的小脚丫。奇卡蓬巴，奇卡蓬巴，阿蓬巴，奇卡蓬巴（衬词）。"
+    },
+    {
+     "part": "第四段",
+     "text": "Duerme, duerme, negrito, / que tu mamá está en el campo, negrito, / trabajando, / trabajando duramente, trabajando, sí, / trabajando y va de luto, trabajando, sí, / trabajando y no le pagan, trabajando, sí, / trabajando y va tosiendo, trabajando, sí, / para el negrito chiquitito, / para el negrito, sí, / trabajando sí, trabajando sí. ——睡吧，睡吧，小黑孩，你妈妈在田里，小黑孩，在干活，拼命干活，是啊；干活，穿着丧服，是啊；干活，却不给工钱，是啊；干活，还在咳嗽，是啊——为了小小的小黑孩，为了小黑孩，是啊，在干活，是啊，在干活，是啊。"
+    },
+    {
+     "part": "结尾",
+     "text": "Duerme, duerme, negrito, / que tu mamá está en el campo, negrito. / Negrito, negrito. ——睡吧，睡吧，小黑孩，你妈妈在田里，小黑孩。小黑孩，小黑孩。摇篮曲的哄睡之下，藏着母亲无偿劳作、带病丧服的实情，这正是此歌的分量。"
+    }
+   ]
   },
   {
    "id": "la-maza",
@@ -1564,7 +5537,41 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.cancioneros.com/letras/cancion/4729/la-maza-silvio-rodriguez",
    "lyricsSource": "Cancioneros.com",
    "copyright": "© 版权曲（Rodríguez在世）",
-   "rank": 9
+   "rank": 9,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "全歌由“如果我不相信……”的排比推进。先说：若不信嘲鸫喉咙里的疯狂，不信山林里藏着颤音与恐惧——歌唱的源头被放在自然的野性与不安里。"
+    },
+    {
+     "part": "第二段",
+     "text": "若不信天平、不信平衡的理性，不信狂想、不信希望。理性与非理性并列，信的对象不是单一教条，而是秩序与越界同时存在。"
+    },
+    {
+     "part": "第三段",
+     "text": "若不信我所经营的事、不信我的道路，不信我的声音、不信我的沉默。排比由世界收回到歌手自身，沉默也被列为作品的一部分。"
+    },
+    {
+     "part": "副歌上",
+     "text": "副歌发问：“大锤若没有采石场，会是什么东西？”答案：一团绳索与肌腱的糊状物，肉与木头的杂烩，一件没有更好光彩的乐器，只有为舞台装上的小灯。没有根基与信念，歌手不过是拼凑的道具。"
+    },
+    {
+     "part": "副歌下",
+     "text": "问题对着“心”再问一遍，答案更尖锐：掌声叛徒的傀儡，用新杯子盛旧货的仆人，让黄昏诸神永存的人，配着破布与亮片煮沸的狂欢。失去信念的艺术沦为媚俗与怀旧的表演。"
+    },
+    {
+     "part": "第四段",
+     "text": "条件句重新开始：若不信最坚硬之物、不信欲望，不信我所相信的、不信某种纯粹之物。副歌的自省之后，信仰的清单继续加深。"
+    },
+    {
+     "part": "第五段",
+     "text": "若不信每一道伤口，不信那在四周徘徊的她，不信与生活结为兄弟所隐藏的东西。伤痛与亲近生活被并置，信不是避开痛苦，而是穿过它。"
+    },
+    {
+     "part": "第六段",
+     "text": "若不信听我歌唱的人，不信那使人疼痛的，不信那将留下的，不信那在斗争的。清单最后落在听者、痛苦、遗产与斗争上；链接页文本到此结束，未再印副歌，问题悬置，答案已在副歌中。"
+    }
+   ]
   },
   {
    "id": "balderrama",
@@ -1579,7 +5586,29 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/200654/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 10
+   "rank": 10,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "清晨来到运河边，夜晚唱着歌从巴尔德拉马家走出来。地点先被点明：这是萨尔塔一带彻夜歌舞的酒馆式聚会场所，歌从“夜里唱到天亮”这一事实开始，不交代人物。"
+    },
+    {
+     "part": "第二段",
+     "text": "屋里全是震颤：大鼓伴着巴瓜拉（北方民歌），吉他被拨得火花四溅、气氛沸腾。镜头由屋外清晨转入室内，声音与热度成为主角，解释了为什么夜晚要唱着出来。"
+    },
+    {
+     "part": "副歌",
+     "text": "“启明星，孤零零的，黎明的嫩芽；如果巴尔德拉马熄灭了，我们将流落何方？”副歌把酒馆写成众人的归宿：它若关门，夜歌者便无处可去，调侃中带着真切的依赖。"
+    },
+    {
+     "part": "第三段",
+     "text": "只要有人开口歌唱，赶车人就会伴唱；每一杯葡萄酒里，黎明的启明星都在颤抖。歌唱是即兴接力的，酒杯成了映着星光的小小水面，清晨意象与室内狂欢叠在一起。"
+    },
+    {
+     "part": "第四段",
+     "text": "结尾点题：这是黎明的桑巴，巴尔德拉马的摇篮曲——半夜里歌唱，凌晨时哭泣。一夜的欢闹在天亮时转为伤感，歌的情绪落点在此；链接页文本到此结束，未印副歌重复。"
+    }
+   ]
   },
   {
    "id": "zamba-para-olvidarte",
@@ -1594,7 +5623,29 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.cancioneros.com/nc/10070/0/zamba-para-olvidarte",
    "lyricsSource": "Cancioneros.com",
    "copyright": "© 版权曲",
-   "rank": 11
+   "rank": 11,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "叙述者质问旧爱为何回来：自己刚开始学着遗忘，对方离开时他曾痛哭，如今重逢只会把伤口重新揭开。锚点句是“No sé para qué volviste”（不知道你为何回来），整段的情绪不是挽留，而是怕回忆。"
+    },
+    {
+     "part": "第二段",
+     "text": "黄昏也变得阴郁，他宁愿沉默，不愿再谈那些已经不存在的事。两人之间剩下的不是可修复的关系，而是无话可说；他再次重复质问，并断定不说话反而更好，沉默成了自我保护。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌点明真相：那段爱最终什么也没留下，只剩一首可怜的歌在吉他上打转。这首为遗忘而作的桑巴反而久久思念着对方——越想忘，歌越替他记着，形成全曲最痛的反讽。"
+    },
+    {
+     "part": "第三段",
+     "text": "这首桑巴陪他度过了一部分孤独。他的生活仿佛随对方一起走了，连说几遍“跟你一起”，把失去说成整个人被带走；回忆因此不只是想念，而像再次经历一次离别。"
+    },
+    {
+     "part": "第四段",
+     "text": "结尾意象更身体化：双手因紧攥痛苦而像变成了泥土，阳光也已缺席。他反问对方还来寻找什么，最后请对方也把自己忘了。请求彼此遗忘，是他能给出的最后的体面。"
+    }
+   ]
   },
   {
    "id": "cuando-tenga-la-tierra",
@@ -1609,7 +5660,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/63297/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 12
+   "rank": 12,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "全曲以“Cuando tenga la tierra”（当我拥有土地时）为条件句反复推进。先说要播种父辈、即《马丁·菲耶罗》传统留下的言语，再说土地应属于奋斗者、教师、伐木工和工人，土地问题从一开始就连着文化与劳动。"
+    },
+    {
+     "part": "誓言段",
+     "text": "他向种子起誓：生活将像一串甜葡萄，众人酿出的酒里有歌声。种子、葡萄与酒把未来写成可收获、可共享的东西；“我将歌唱”的重复，让政治愿望落到庆典般的身体感受上。"
+    },
+    {
+     "part": "第二段",
+     "text": "想象继续放大：要把星星交给麦田里的“宇航员”和新月，要与蟋蟀组一支乐队，让思考的人也能歌唱。田野与宇宙、昆虫与思想并置，说明他要的不是一块私产，而是一个人人有位置的世界。"
+    },
+    {
+     "part": "农民段与结尾",
+     "text": "最后直接呼唤农民：当他拥有土地，世界的心脏才会跳动，遗忘与怜悯造成的恐怖将被眼泪洗去。结尾把月亮放进口袋，与树木、沉默、男人和女人一起散步歌唱，愿景由宣言变成日常生活的画面。"
+    }
+   ]
   },
   {
    "id": "te-recuerdo-amanda",
@@ -1624,7 +5693,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/1263963/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 13
+   "rank": 13,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "歌者唤起阿曼达的形象：湿漉漉的街道上，她笑着、头发沾着雨，跑向曼努埃尔工作的工厂。什么都不重要，只因她要去见他；重复的“跟他、跟他”把少女的急切和喜悦推到顶点。"
+    },
+    {
+     "part": "第二段",
+     "text": "两人只有五分钟，歌却说生命在这五分钟里是永恒的。工厂汽笛响起，意味着必须回去工作；她走过之处仿佛被照亮，短暂相会使她如花开放。爱情的强度正来自时间被劳动严格切碎。"
+    },
+    {
+     "part": "重现段",
+     "text": "开头的街道、工厂、笑容和雨发再次出现，像记忆不肯前进，只能重播同一幕。重复并非填充：听者已经隐约知道结局，于是同样的明亮画面第二次出现时，带上了挽歌的意味。"
+    },
+    {
+     "part": "转折与结尾",
+     "text": "转折陡然落下：从未伤害过人的曼努埃尔去了山区，五分钟之内便被摧毁。汽笛再响，许多人没有回来，他也不在其中。歌曲最后回到“Te recuerdo, Amanda”（我记得你，阿曼达），记忆成为对死者和幸存者共同的纪念。"
+    }
+   ]
   },
   {
    "id": "el-aparecido",
@@ -1639,7 +5726,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.cancioneros.com/letras/cancion/4212/el-aparecido-victor-jara",
    "lyricsSource": "Cancioneros.com",
    "copyright": "© 版权曲",
-   "rank": 14
+   "rank": 14,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "“显现者”在山丘间开路，足迹留在风里；鹰把飞翔借给他，沉默把他庇护起来。他不是以姓名和履历出现的人物，而像在自然中穿行的游击者或传说中的反抗者，行踪既真实又难以捕捉。"
+    },
+    {
+     "part": "第二段",
+     "text": "他从不抱怨寒冷，也不抱怨困倦。穷人感觉到他的脚步，便像盲人一样跟随他。这里的追随不是被命令，而是出于信任：受苦的人认出了一个愿意与他们同行、替他们开路的人。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌突然变成急促的呼喊：“Correlé”（快跑），从这里、那里、远处传来，警告他有人要杀他。前面缓慢的传奇叙述被追捕的现实打断，歌声本身像同伴在山间传递的警报。"
+    },
+    {
+     "part": "第三段",
+     "text": "他的头颅被金爪乌鸦竞价，权势者的怒火如把他钉上十字架；他是反叛之子，追随者越来越多。正因为他把生命无偿给予别人，掌权者才非要他死不可，迫害反而证明了他的意义。"
+    }
+   ]
   },
   {
    "id": "si-se-calla-el-cantor",
@@ -1654,7 +5759,33 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/63322/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 15
+   "rank": 15,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "开篇把歌手与生命等同：歌手沉默，生命也沉默，因为生命本身就是一首歌；希望、光明和喜悦会因恐惧而死。锚点句“Si se calla el cantor, calla la vida”确立了全曲的论点。"
+    },
+    {
+     "part": "第二段",
+     "text": "沉默的后果落到具体的人身上：报纸上卑微的麻雀般的人将孤单无援，港口工人只能画十字，追问谁来为他们的工资而斗争。歌手若不发声，最弱小的人便失去代言者。"
+    },
+    {
+     "part": "第三段",
+     "text": "歌者反问：如果唱歌的人不在讲坛上为受苦者、为无理由挨冻受穷的人发声，生活将变成什么样？这一段把艺术家的责任说得很直白——歌声必须站在受压迫者一边。"
+    },
+    {
+     "part": "第四段",
+     "text": "歌手沉默，玫瑰也会死去；没有歌声，玫瑰便失去意义。歌应当像光一样照在田野上，永远照亮底层的人。自然意象与社会立场在此合流，美不能与照亮苦难分开。"
+    },
+    {
+     "part": "第五段",
+     "text": "语气转为命令：不要让歌手沉默，因为怯懦的沉默会庇护压迫人的恶。真正的歌手不懂低头屈服，面对罪行绝不闭口。沉默不再是中立，而被判定为与恶同谋。"
+    },
+    {
+     "part": "第六段与尾声",
+     "text": "结尾呼唤所有旗帜升起，千把吉他要在夜里流血般奏出一首不朽的歌，传向无限。最后又回到首句“歌手沉默，生命沉默”，警告与号召首尾相扣，歌唱成为集体的行动。"
+    }
+   ]
   },
   {
    "id": "los-hermanos",
@@ -1669,7 +5800,29 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/200708/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 16
+   "rank": 16,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "歌者说自己有数不清的兄弟，分布在山谷、高山、潘帕草原和海边。每个人都有自己的劳动与梦想，前面是希望，后面是回忆；亲缘关系被扩展成整个大地上共同生活的人。"
+    },
+    {
+     "part": "第二段",
+     "text": "这些兄弟手心温暖，因为懂得友谊；他们有可哭的哭泣、可祈祷的祈祷，也有一个永远在更远处的敞开地平线。亲密与远方并存：彼此扶持的人，也共同朝向尚未到达的未来。"
+    },
+    {
+     "part": "第三段",
+     "text": "他强调寻找地平线需要坚韧与意志，而它越看似接近，反而退得越远。理想不因努力就立刻兑现，这一段给前面的温暖加上了清醒：兄弟情谊也包含长久的跋涉和失落。"
+    },
+    {
+     "part": "第四段",
+     "text": "众人就这样继续行走，被孤独磨炼，在世间彼此失散又重逢。他们凭遥远的目光和口中咬着的歌谣互相认出，那些歌谣是“无边无际的种子”，文化记忆成为认亲的暗号。"
+    },
+    {
+     "part": "结尾",
+     "text": "死者也活在他们身上，为的是不让任何人掉队。最后数不清的兄弟之外，还有一位美丽的姐妹，她的名字叫“¡libertad!”（自由）。全曲的亲情最终指向自由，自由被写成家人而非抽象口号。"
+    }
+   ]
   },
   {
    "id": "juana-azurduy",
@@ -1684,7 +5837,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/200692/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 17
+   "rank": 17,
+   "verseGuide": [
+    {
+     "part": "副歌",
+     "text": "副歌直接礼赞胡安娜·阿苏尔杜伊，称她为上秘鲁之花，说没有比她更勇敢的队长。她的声音越过胡胡伊传来，英勇的马蹄声仍在回响；历史人物被唱成仍在行军的在场者。"
+    },
+    {
+     "part": "第一段",
+     "text": "歌者说自己爱上了尚未成熟的祖国，整夜醒着注视它的面容。西班牙人休想通过，因为他们将不得不与妇女作战。祖国之爱与女性参战在此绑定，胡安娜不是例外，而是众多女性的代表。"
+    },
+    {
+     "part": "第二段",
+     "text": "大炮轰鸣，歌者请她借给自己步枪，说革命带着茉莉花的香气而来。炮火与花香并置，既不掩饰战争的残酷，也表明革命在他心中是带来新生的力量，而非单纯的杀戮。"
+    },
+    {
+     "part": "第三段与结尾",
+     "text": "太阳之地、上秘鲁的回声仍在呼唤图帕克·阿马鲁的名字，独立斗争接续了更早的原住民反抗。武装的土地化作女人，她是自由的亚马孙女战士；歌者愿加入她的队伍，听从她声音的号角，最后再回到炮声与茉莉香。"
+    }
+   ]
   },
   {
    "id": "piedra-y-camino",
@@ -1699,7 +5870,29 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/200723/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 18
+   "rank": 18,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "歌者从山上下来，路与石头相伴，灵魂里缠着一份悲伤。开篇没有交代悲伤的来历，只给出下山、道路和石头的画面，听者先感受到一个长期漂泊者的重量，再慢慢听他的辩白。"
+    },
+    {
+     "part": "第二段",
+     "text": "他回应恋人的指责：别说我不爱你，你也许永远不明白我为何离开。离别不是无情，而是连他自己也难以解释的命运；爱与远行之间的冲突，是这首歌的核心。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌给出答案：“Es mi destino, piedra y camino”（这是我的命运，石头与道路）。他是朝向一个遥远而美丽梦想的朝圣者。石头是脚下的艰难，道路是停不下来的方向，两者共同构成他的人生。"
+    },
+    {
+     "part": "第三段",
+     "text": "他越是寻找幸福，越是活在痛苦中；每当应该停留下来，他却又上路了。这一段把命运写成悖论：不是他不想要安稳，而是安稳一到，他体内行走的冲动便再次发作。"
+    },
+    {
+     "part": "第四段与尾声",
+     "text": "有时他像河流一样歌唱着到来，又在无人知晓时哭着离去。外在的歌声与内在的眼泪形成对照。副歌随后再现，石头与道路的命运没有被解决，只被再次确认。"
+    }
+   ]
   },
   {
    "id": "los-ejes-de-mi-carreta",
@@ -1714,7 +5907,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/atahualpa-yupanqui/849452/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 19
+   "rank": 19,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "赶车人因为不给车轴上油，被人叫作懒散邋遢的人。他反问：我就喜欢听车轴响，为什么要给它上油？锚点句“Porque no engraso los ejes”把一个生活习惯写成了对他人评判的拒绝。"
+    },
+    {
+     "part": "第二段",
+     "text": "他解释，沿着车辙一遍遍走下去实在太无聊，路又太长，没有任何东西可以消遣。车轴的吱呀声因此不是毛病，而是漫长旅途中的陪伴，是他给自己留的一点声响。"
+    },
+    {
+     "part": "第三段",
+     "text": "他说自己不需要安静，因为没有什么可想的；曾经有过要想的事，但那是很久以前了，如今不再想。表面是洒脱，底下却透着疲惫：不再思考，也许是想得太久之后的放弃。"
+    },
+    {
+     "part": "尾句",
+     "text": "最后他斩钉截铁地宣布：我车上的车轴，永远不会去上油。一句倔强的话收束全曲——宁可被叫作懒人，也要保留这点声响，它是他对孤独长路的回答。"
+    }
+   ]
   },
   {
    "id": "zamba-para-no-morir",
@@ -1729,7 +5940,29 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/200753/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 20
+   "rank": 20,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "歌者的声音将冲破黄昏，直到昨日的回声；他最终孤单下来，渴得要死、走得厌倦，却仍在太阳中生长，并以“Vivo”（活着）收束。衰竭与生长同时存在，是全曲的基本姿态。"
+    },
+    {
+     "part": "第二段",
+     "text": "意象转到树木：旧时光曾是花和结果的木材，后来斧头开始砍伐，树倒下、滚动；但树会重新变绿，成为“Nuevo”（新的）。个人的衰老被放进自然的循环里，死亡不是终点而是更新的一环。"
+    },
+    {
+     "part": "副歌",
+     "text": "当日光在天空中燃尽，他说自己要走了，带着惊奇的皮肤，嗓子喊哑也要喊出“我会回来”，把自己散布在空气中歌唱。离去与归来、消散与歌声合而为一，“Siempre”（永远）是他的誓言。"
+    },
+    {
+     "part": "第三段",
+     "text": "他的理智不求怜悯，已准备出发；他不怕仪式性的死亡，只怕沉睡和被抹去。一段历史将记着他，于是他仍是“活着”的。真正可怕的不是死，而是被遗忘。"
+    },
+    {
+     "part": "第四段",
+     "text": "他看见田野、果实和蜂蜜，还有心中想爱的渴望；遗忘战胜不了他，因为人可以在孩子身上归来，成为“新的”。副歌随后再现，归来的承诺由血脉、记忆和歌声共同兑现。"
+    }
+   ]
   },
   {
    "id": "cancion-para-un-nino-en-la-calle",
@@ -1744,7 +5977,33 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/1296977/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 21
+   "rank": 21,
+   "verseGuide": [
+    {
+     "part": "开篇",
+     "text": "歌把时间钉在“此时此刻”：就在这一刻，街上有一个孩子。不是远方的新闻，而是正在发生的现场。"
+    },
+    {
+     "part": "第一段",
+     "text": "接着唱大人的责任：保护正在生长的生命是人的荣誉，不能让童年散落在街头、让孩子像小船一样沉没。要在饥饿的位置放上一颗星。否则，在大地上排练欢乐与歌唱都毫无意义——只要还有孩子在街上，一切庆祝都是假的。"
+    },
+    {
+     "part": "说唱段一（孩子的自述）",
+     "text": "声音换成孩子自己：他吸入这个国家所有的毒，擦车、擦鞋、嗅胶、嗅毒品，偷钱包，却自称是好人、是没牙的笑。他是没屋顶的雨、战争剩下的东西、空肚子；不需要签证就能飞，因为他玩的是纸飞机。缺什么靠想象补。"
+    },
+    {
+     "part": "第二段",
+     "text": "歌声回到谴责：世界不该让爱光着脚走路。孩子举着报纸当翅膀，爬上火车，用疲倦的翅膀捶打我们的胸口。刚出生的生命不该被标价，童年不该为微薄收益冒险；如果那样，双手成了无用的包袱，心也只剩一句脏话。"
+    },
+    {
+     "part": "说唱段二（孩子的自述）",
+     "text": "孩子说夜里怎样睡：睁一只眼闭一只眼，怕“老虎”射来子弹；他的生活像没有小丑的马戏。他抛橙子杂耍，骑独轮车讨钱。他说自己是这片大陆的氧气，是总统疏忽掉的人；街上的垃圾是他的伪装——像不存在的东西，却还在呼吸。"
+    },
+    {
+     "part": "结尾",
+     "text": "最后把一个孩子放大为千百万：可怜的是忘了街上有孩子的人。孩子们攥紧小小的心，眼睛里带着寓言望着我们。因为没人保护这正在生长的生命，爱已经失落，就像流浪街头的孩子。歌在开篇的呼喊中收束：就在这一刻，街上有一个孩子。"
+    }
+   ]
   },
   {
    "id": "zona-de-promesas",
@@ -1759,7 +6018,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/1702757/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 22
+   "rank": 22,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "开头是对母亲说话：妈妈知道得很清楚，我打输了一场仗，只想回来亲亲她。这不是认输的羞耻，而是一种回家疗伤的请求。她想重新做自己的主人，不再害怕那条河——河会流血，也会平静下来——当她把自己的祈祷一一说给母亲听。河流的意象把内心的动荡写成自然：痛会涨潮，也会退潮。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌只有一句耐心的话：它来得很慢，但到最后、到最后，会有回报。这里的“它”没有明说，可以是痊愈、是答案、是命运的补偿。重复让等待本身成为主题——不是立刻得救，而是在迟迟不来之中仍然相信。"
+    },
+    {
+     "part": "第二段",
+     "text": "第二段把母亲唤作“小公主”：当我回来时，一切都在燃烧。再次沉入水中并不可怕，也不必怕河的流血与平静，因为她已经学会在沉默中潜水。这一段的转折在于：第一段是想躲回母亲怀里，第二段是带着烧伤回来，却发现自己已经有了在深水里闭气前行的本领。"
+    },
+    {
+     "part": "尾声",
+     "text": "副歌一遍遍重复“来得很慢，到最后会有回报”，最后落到歌名所指的地方——在承诺之区。那是一个尚未兑现、却被许诺过的地带：歌不说回报已经到来，只说它在那片区域里等着。整首歌因此停在希望与未完成之间。"
+    }
+   ]
   },
   {
    "id": "razon-de-vivir",
@@ -1774,7 +6051,21 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.cancioneros.com/nc/4377/0/razon-de-vivir-victor-heredia",
    "lyricsSource": "Cancioneros.com",
    "copyright": "© 版权曲（Heredia在世）",
-   "rank": 23
+   "rank": 23,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "整首歌由一连串“为了……”搭起来。第一段说：为了决定是否继续把这身血洒在土地上、让这颗心像鼓面一样在阳光与黑暗之间敲打；为了继续在这些沙漠里迎着太阳走下去；为了强调在这么多死者中间我还活着——要做这些决定、继续前行，只需要你在我身边，用你清澈的眼睛。段末点题：啊，爱的篝火与向导，你是我活下去的理由。"
+    },
+    {
+     "part": "第二段",
+     "text": "第二段把重量从个人扩展到所有人：为了减轻我们日子里沉重的负担、减轻人人背着的孤独——我们像一座座失落的孤岛；为了摆脱那种什么都要失去的感觉，分析该往哪里走、选择走法。结论仍回到同一句：只需要你在我身边，用你清澈的眼睛。爱在这里不是逃避，而是让人能继续思考与选择的条件。"
+    },
+    {
+     "part": "第三段",
+     "text": "第三段语气转亮：为了把美与光结合起来又不失去距离，为了和你在一起又不失去怀旧的那点天使气息；为了发现生命自顾自地走、从不向我们索取什么，并体会到一切都美好、而且不花一分钱。最后仍是那句需要：你清澈的眼睛在场，活着的理由就成立了。三段从生死、孤独走到日常之美，落点始终是同一个人的目光。"
+    }
+   ]
   },
   {
    "id": "yo-vengo-a-ofrecer-mi-corazon",
@@ -1789,7 +6080,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.cancioneros.com/nc/2187/0/yo-vengo-a-ofrecer-mi-corazon-fito-paez",
    "lyricsSource": "Cancioneros.com",
    "copyright": "© 版权曲（Páez在世）",
-   "rank": 24
+   "rank": 24,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "开头先反驳绝望：谁说一切都完了？我来献上我的心。河水带走了那么多血，我还是来献上我的心。接着她泼一盆冷水：这不会容易，我知道会发生什么；这也不会像我想的那么有用。献心被写成剖开胸膛、取出灵魂，像一记爱的刀伤——不是轻飘飘的表白，而是要见血的给予。"
+    },
+    {
+     "part": "第二段",
+     "text": "第二段给这颗心两个比喻：它是穷人的月亮，永远敞开；它像一份不可更改的文件。献心者许诺把同一根绳子的两端接起来，然后安静地、慢慢地离开；我把一切给你，你也给我一点什么，一点能让我稍稍好受些的东西。交换并不对等，却真实：给予者也需要被抚慰。"
+    },
+    {
+     "part": "第三段",
+     "text": "第三段把场景推向无人之境：当附近和远处都没有人时，我来献上我的心；当卫星也够不着时，我来献上我的心。随后她说明自己谈的是什么：谈国家与希望，谈生命也谈虚无，谈改变我们共同的家——哪怕只是为了改变而改变。个人的心由此连上集体的命运。"
+    },
+    {
+     "part": "结尾",
+     "text": "结尾只重复开头的两句：谁说一切都完了？我来献上我的心。绕了一圈之后，这句话不再是口号，而是经过了不易、无用、刀伤与孤独检验之后的坚持。歌就停在这份献出上，不保证结果。"
+    }
+   ]
   },
   {
    "id": "la-arenosa",
@@ -1804,7 +6113,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/200696/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 25
+   "rank": 25,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "这是一首写给家乡卡法亚特（Cafayate）的 cueca。开头亲昵地唤它“沙地、沙地小姑娘”，说这是我卡法亚特的土地；谁喝了它的酒，就会赢得睡意、忘掉忧愁。接着写卡尔查基河的水，是所有播种的父亲；人一旦离开家乡不再回来，就会边哭边唱、再也做不了梦。酒、水与离乡的痛，在一段里全交代了。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌向沙子祈求：沙啊，小沙子，盖住我的足迹吧。为什么要盖住？为了在葡萄收获的时节，我的生命能再回来看看她。足迹被沙掩埋不是消失，而是把归途藏起来、留待丰收时重走——离开与回来，在副歌里打了个结。"
+    },
+    {
+     "part": "第二段",
+     "text": "第二段把目光抬向月亮：沙丘的月亮、卡法亚特的小月亮、棕色沙子的月亮，照着缺席者的狂欢节。唱者请求让自己在酒里喝下卡法亚特的汁液，在 cueca 的舞步与歌声里迷失，趁还没死去之前尽情地唱。月亮、酒、舞蹈三样东西，把思乡变成了庆典。"
+    },
+    {
+     "part": "副歌再现",
+     "text": "副歌原样回来：沙盖住足迹，为了收获时节再回来。重复之后，这句祈求不再只是愿望，而像一句誓言——人可以走远，但足迹埋在沙里，家乡替他保管着回来的路。"
+    }
+   ]
   },
   {
    "id": "el-cosechero",
@@ -1819,7 +6146,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/el-cosechero/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 26
+   "rank": 26,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "歌从河上开始：老河穿过黎明，像一大片漂浮的水草，木筏在它疯狂的摇晃里前行。唱者表明去向——奔向收获，我要做一个采收工；在洁白的棉桃之间，我要唱出我的希望；用磨出老茧的双手，把我的心留在棉花里。劳动还没开始，心已经先交出去了。"
+    },
+    {
+     "part": "第二段",
+     "text": "接着写目的地查科的土地：长满 quebracho 硬木、野性难驯，它会在我的血里点燃一声粗哑的 sapucay 呐喊——那是当地人劳动与狂欢时的呼号。在棉田的垄沟里，我的草帽顶着太阳，将成为一座灯塔。卑微的草帽被写成发光的东西，是这一段最动人的意象。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌唱棉花一朵朵离去：那是被月光与汗水打湿的柔软的银子。而采收工想要的回报小得可怜——一间醉倒在梦与爱里的小茅屋。银子般的棉花流向远方，劳动者只留下一个安家的梦，对比里有辛酸，也有温柔。副歌连唱两遍，像棉桃一茬茬被摘走。"
+    },
+    {
+     "part": "第三段",
+     "text": "第二轮从出发地写起：我从科连特斯来，已经能看见巴兰克拉斯，岸边一把手风琴呜咽着缓慢的 chamamé 舞曲。随后“奔向收获、把心留在棉花里”和查科土地、草帽灯塔的段落原样重现，副歌也再唱两遍。重复不是偷懒，而是采收工年复一年的循环：出发、劳动、做梦，再出发。"
+    }
+   ]
   },
   {
    "id": "chacarera-del-55",
@@ -1834,7 +6179,29 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/1603612/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 27
+   "rank": 27,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "歌名里的“55”是一家酒馆，这首 chacarera 就属于它：它咬着梦，把我们整夜偷走。它是为歌者、为车夫、为在柜台边冒出来的人而生的；它为吉他手们的呐喊而诞生，愿酒的血管在喉咙里开花。开头几句把酒馆写成夜的中心，音乐、酒与人互相点燃。"
+    },
+    {
+     "part": "第二段",
+     "text": "接着一个人物从夜里走回来——盲人潘乔；成熟的 aloja 酒从一句歌谣里飞出来。酒、歌、老熟人，酒馆的夜一下子有了具体的脸。随后直接进入副歌，情绪从叙事转入祈求。"
+    },
+    {
+     "part": "副歌",
+     "text": "副歌是三句愿望：愿缓缓而来的酒把我打湿，愿心满意足的人念出我的名字，愿内心的痛苦全被掏出来。喝酒在这里不是放纵，而是求一场净化——被酒淋透、被人记住、把痛倒空。"
+    },
+    {
+     "part": "第三段",
+     "text": "下半首先给酒馆的酒下定义：无忧的梦想家、遗忘的驱赶者，55 的酒是古老的醉人者。接着点名祝酒：敬查乔·迪亚斯、敬马尔多纳多，敬那些爱上夜晚的追随者。然后语气一沉：我独自一人，对着星星发愁，守着留下的人们那朴素的醉意。热闹散场后，孤独露了出来。"
+    },
+    {
+     "part": "结尾与副歌再现",
+     "text": "结尾向醉意本身请求：为我歌唱吧，醉鬼，把我偷进你的梦里；在酒给我找来一个主人之前，先把酒安抚下来。随后副歌重现——愿酒打湿我、愿快乐的人念我的名字、愿痛苦被掏空。歌在酒馆的夜里打转，始终没走出去。"
+    }
+   ]
   },
   {
    "id": "sueno-con-serpientes",
@@ -1849,7 +6216,25 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/mercedes-sosa/200739/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 28
+   "rank": 28,
+   "verseGuide": [
+    {
+     "part": "引言",
+     "text": "索萨的版本先念一段布莱希特的话作为题词：有些人斗争一天，是好人；有些人斗争一年，是更好的人；有些人斗争许多年，是非常好的人；但有些人终生斗争，他们才是不可或缺的人。这段引言先给全歌定调：接下来那个与蛇搏斗的梦，要放在“终生斗争”的尺度上听。"
+    },
+    {
+     "part": "第一段",
+     "text": "梦开始了：我梦见蛇，海里的蛇，一片满是蛇的海。它们又长又透明，肚子里装着能从爱那里夺走的一切。蛇的意象先立起来——庞大、透明、贪婪，专门吞噬爱。梦的荒诞感来自写实：蛇的肚子、透明的身体，都被看得清清楚楚。"
+    },
+    {
+     "part": "第二段",
+     "text": "搏斗开始，而且越打越大：我杀死一条，出现一条更大的，肚子里有更多正在消化的地狱。它吞不下我，却想把我咽下去，结果被我太阳穴上的一片三叶草噎住。我觉得它疯了，喂它吃一只鸽子，用我的善意把它毒倒。武器不是刀，而是三叶草、鸽子与善——弱小之物恰恰是蛇咽不下去的。"
+    },
+    {
+     "part": "第三段",
+     "text": "最后它还是把我吞了。顺着它的食道往下滑时，我还在想接下来会发生什么；但当我到达它的胃里，它就毁灭了，我用一句诗确立了一个真理。结尾的转折是全歌的核心：被吞噬不是失败，进入怪物的内部、带着诗句抵达它的胃，反而让它崩解。斗争者与诗，在这里合而为一。"
+    }
+   ]
   },
   {
    "id": "anos",
@@ -1864,7 +6249,29 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.letras.com/pablo-milanes/26170/",
    "lyricsSource": "Letras.com",
    "copyright": "© 版权曲",
-   "rank": 29
+   "rank": 29,
+   "verseGuide": [
+    {
+     "part": "第一段",
+     "text": "开头平静地陈述一个事实：时间在流逝，我们渐渐变老，我表达爱的方式已不像从前。在每一次交谈、每一个吻、每一个拥抱里，总有一块理性强行挤进来。衰老在这里不写皱纹，而写亲密关系里多出来的那点克制——爱还在，只是被理智分走了一部分。"
+    },
+    {
+     "part": "转折段",
+     "text": "接着唱感受的变形：岁月过去，我的感觉变了样，昨日是爱的东西，慢慢变成另一种感情。回忆随即涌上来：多年前，牵你的手、偷一个吻，不必刻意安排时刻，那些就是真理的一部分。过去的自发与现在的克制对照，构成了这一段的刺痛。"
+    },
+    {
+     "part": "第二段",
+     "text": "第一段的开头重现，但有一个词变了：挤进交谈、亲吻与拥抱的，不再是理性，而是一块恐惧。理性尚可理解，恐惧则更深一层——怕失去、怕来不及、怕彼此变老。只改一个词，整首歌的温度就降了下来，这是这首歌最精巧的一笔。"
+    },
+    {
+     "part": "第三段",
+     "text": "然后写日常的妥协：我们活着，看着时光一小时一小时死去，旧日的争吵在道理中慢慢消失。你对一切都说好，我对什么都不说不，为的是建造那种惊人的和谐——而正是这种和谐，让心变老。不吵架了，却也失去了锋芒；和谐的代价被轻轻点破。"
+    },
+    {
+     "part": "尾声",
+     "text": "结尾回到开头的三句：因为时间在流逝，我们渐渐变老，我表达爱的方式已不像从前；交谈、亲吻、拥抱里，总挤进一块理性。歌没有给出解药，只是把这个事实又说了一遍，像人到中年对着镜子重复的那句话。"
+    }
+   ]
   },
   {
    "id": "himno-nacional-argentino",
@@ -1879,7 +6286,29 @@ window.SOSA_DATA={
    "lyricsUrl": "https://www.casarosada.gob.ar/nuestro-pais/simbolos-nacionales/letra-himno-nacional",
    "lyricsSource": "阿根廷总统府 Casa Rosada 官方站",
    "copyright": "词曲公共领域，录音受版权保护",
-   "rank": 30
+   "rank": 30,
+   "verseGuide": [
+    {
+     "part": "说明",
+     "text": "阿根廷国歌词作者是 Vicente López y Planes（比森特·洛佩斯-伊-普拉内斯），曲作者是 Blas Parera（布拉斯·帕雷拉），1813年5月11日由制宪议会批准，原名《爱国进行曲》（Marcha Patriótica）。原版很长，歌词中有大量针对西班牙殖民者的激烈措辞。1900年3月30日的法令规定：在官方或公共庆典以及国立学校中，只唱第一段、最后一段和副歌。因此现行官方演唱版由三部分拼成：第一段四行、最后一段四行、副歌三行。以下即现行版完整中西对照，词曲均为公共领域。"
+    },
+    {
+     "part": "第一段（现行版）",
+     "text": "Oíd, mortales, el grito sagrado:\n听啊，凡人们，这神圣的呼喊：\n¡Libertad! ¡Libertad! ¡Libertad!\n自由！自由！自由！\nOíd el ruido de rotas cadenas:\n听那锁链断裂的声响：\nVed en trono a la noble Igualdad.\n看高贵的平等登上宝座。"
+    },
+    {
+     "part": "最后一段（现行版）",
+     "text": "Ya su trono dignísimo abrieron\n南方联合省已经敞开\nlas Provincias Unidas del Sud,\n它那至为尊严的宝座，\ny los libres del mundo responden:\n世上自由的人们回应道：\n¡Al gran Pueblo Argentino, salud!\n向伟大的阿根廷人民致敬！"
+    },
+    {
+     "part": "副歌（现行版）",
+     "text": "Sean eternos los laureles\n愿我们赢得的桂冠\nque supimos conseguir:\n永垂不朽：\nCoronados de gloria vivamos,\n让我们戴着荣耀的冠冕活着，\no juremos con gloria morir.\n或者发誓光荣地死去。"
+    },
+    {
+     "part": "索萨版说明",
+     "text": "索萨晚年把国歌作为她最后一张专辑《Cantora》（2009年双碟）的收尾曲，放在《Cantora 2》的最后一首，与专辑里众多二重唱不同，这首由她领衔、与民间音乐人共同演唱。她曾说，若按自己的心意，她愿意唱“让我们发誓光荣地活着”，因为应当捍卫的是生命而非死亡；但出于尊重，她一字不改地唱了洛佩斯-伊-普拉内斯的原词。她去世于2009年10月4日，就在这张专辑发行后不久，因此这首国歌也成为她录音生涯的告别。"
+    }
+   ]
   }
  ]
 };

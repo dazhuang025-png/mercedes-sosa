@@ -271,3 +271,398 @@
   - [Argentina.gob.ar — Himno Nacional Argentino 现行歌词（官方 PDF）](https://www.argentina.gob.ar/sites/default/files/letra_himno_nacional_argentino.pdf)
   - [Cantora, un viaje íntimo — 国歌为 CD2 最后一首、民谣歌手合唱](https://es.wikipedia.org/wiki/Cantora,_un_viaje_%C3%ADntimo)
 - 存疑：索萨版末句“y juremos con gloria vivir”见于歌词站转写，未与唱片内页核对；正文以“她的版本”表述，未断言改词者为谁。
+
+## 唱片目录核实（2026-12-11）
+
+主目录 58 张（录音室 34、EP 2、现场 14、精选 8），772 首曲目；合作／原声附录 4 条不计总数。口径与不收清单见 README「目录口径」。以下逐张列主要来源（专辑页亦有链接）；版本差异与存疑见各专辑页说明。
+
+### 1962 La Voz de la Zafra（甘蔗收获之声，studio，12首）
+- https://perrerac.org/album/mercedes-sosa-la-voz-la-zafra-1962/6301/
+- https://www.discogs.com/release/9985421-Mercedes-Sosa-La-Voz-De-La-Zafra
+- https://en.wikipedia.org/wiki/La_voz_de_la_zafra
+- 版本／存疑：FolkloreCLUB与Cancioneros标1959年，英维基人物页称1959年录制；专辑页与西语资料作1961年录、1962年发，Discogs原版LP亦为1962年，故取1962。第3首有 Jangadero / Canción del jangadero 异写，第7首有 Nocturna / La nocturna 异写。厂牌细化为 RCA Victor Argentina，原版编号 LXA-7009。
+
+### 1965 Canciones con Fundamento（有根基的歌，studio，12首）
+- https://es.wikipedia.org/wiki/Canciones_con_fundamento
+- https://www.vinilogy.com/fondo/obra/11608804
+- https://www.discogs.com/release/7434410-Mercedes-Sosa-Canciones-Con-Fundamento
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- 版本／存疑：曲序冲突：西维基与Vinilogy所列原版LP面序以《灌溉的桑巴》开场；CD再版、流媒体与FolkloreCLUB改为近字母序，以《55年恰卡雷拉》开场、灌溉桑巴收尾。本表取原版LP序。另有El Grillo 001四曲EP先行，含其中四首。厂牌应作 Ediciones El Grillo（002）。
+
+### 1966 Yo No Canto por Cantar（我歌唱不是为歌唱，studio，12首）
+- http://discogs.com/es/release/4577636-Mercedes-Sosa-Yo-No-Canto-Por-Cantar
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- https://www.mercedessosa.org/biografia/
+- 版本／存疑：Philips 82089 PL（单声道）。
+
+### 1966 Hermano（兄弟，studio，12首）
+- https://perrerac.org/album/mercedes-sosa-hermano-1966/8488/
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- https://www.scielo.br/j/pm/a/cFLZPdCNJrtfHsZhDn7YYJK/?format=pdf&lang=es
+- 版本／存疑：第7首 chaguanco / chaguanaco 拼写各源不一，本表从Discogs与Perrerac作 chaguanco。应排在《我歌唱不是为歌唱》之后。Philips 82122 PL。
+
+### 1967 Juanito Laguna remonta un barrilete（小胡安放风筝，ep，4首）
+- https://folklorenoaargento.blogspot.com/2018/09/mercedes-sosa-juanito-laguna-remonta-un.html
+- https://www.vinilogy.com/fondo/obra/4697672
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：标题曲版权登记1969-1970，但索萨1967年已录制发行；与同年LP三首重叠，是否为同一录音未逐首比对，存疑。
+
+### 1967 Para Cantarle a Mi Gente（为我的人民歌唱，studio，12首）
+- https://www.cancioneros.com/nd/749/20/para-cantarle-a-mi-gente-mercedes-sosa
+- https://www.qobuz.com/ar-es/album/para-cantarle-a-mi-gente-mercedes-sosa/0060252742677
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- 版本／存疑：第3首Cancioneros/FolkloreCLUB作 Canción de cuna para dormir a un niño，Qobuz与2010再版作 Vidala para dormir a un chango，流媒体另作 Canción de cuna para dormir a un changuito pobre，系同一首的异名。Philips 82177 PL。
+
+### 1968 Con Sabor a Mercedes Sosa（梅赛德斯·索萨的味道，studio，12首）
+- https://www.discogs.com/es/release/4577602-Mercedes-Sosa-Con-Sabor-A-Mercedes-Sosa
+- https://perrerac.org/album/mercedes-sosa-sabor-mercedes-sosa-1968/10513/
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- 版本／存疑：Philips 82198 PL。
+
+### 1969 Mujeres Argentinas（阿根廷女人，studio，8首）
+- https://perrerac.org/album/mercedes-sosa-mujeres-argentinas-1969/1754/
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+
+### 1970 El Grito de la Tierra（大地的呼喊，studio，12首）
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- https://www.letras.com/mercedes-sosa/discografia/el-grito-de-la-tierra-1970/
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：第7首FolkloreCLUB/Letras作 El fiero，2010再版作 Zamba del fiero；第8首有 Ay soledad / Hay soledad 异写。Andes再版列表漏列第12首。Philips 6347005。
+
+### 1970 Navidad con Mercedes Sosa（与梅赛德斯共度圣诞，studio，12首）
+- http://perrerac.org/argentina/mercedes-sosa-navidad-con-mercedes-sosa-1970/1112/
+- https://folklorenoaargento.blogspot.com/2013/12/mercedes-sosa-navidad-con-mercedes-sosa.html
+- https://www.deezer.com/es/album/897393
+- 版本／存疑：FolkloreCLUB把第5首简作 Navidades、第6首简作 Ay；原版LP作 1970 Navidades 与 Ay para navidad。Philips 6347015。并非全由拉米雷斯/卢纳包办，仅开场曲出自二人。
+
+### 1971 Homenaje a Violeta Parra（致敬薇欧蕾塔·帕拉，studio，11首）
+- https://www.discogs.com/release/7509513-Mercedes-Sosa-Homenajea-Violeta-Parra-Homenaje-A-Violeta-Parra-Colecci%C3%B3n-Recital-Los-Grandes-Artist
+- https://www.qobuz.com/mx-es/album/homenaje-a-violeta-parra-mercedes-sosa/ddgny3cjfsh1b
+- https://www.surdoc.cl/index%2ephp/registro/53-34/pdf
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- 版本／存疑：第7首确认为 La carta（信），非 La cara：Discogs、Qobuz、智利SURDOC藏品记录与FolkloreCLUB一致，并注与Quilapayún合作。第8首 he/ha 异写并存。第3首墨西哥版误作 Según el favor del tiempo。年份1971正确（FolkloreCLUB误标1972）。Philips 6347035。
+
+### 1972 Cantata Sudamericana（南美清唱剧，studio，8首）
+- https://andesnevados.blogspot.com/2011/08/mercedes-sosa-cantata-sudamericana.html
+- https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3661&disco=CANTATA_SUDAMERICANA
+- https://indiehoy.com/indieayer/10-discos-argentinos-clave-de-1972-el-arte-como-respuesta-al-caos-politico/
+- 版本／存疑：西维基正文一度把本碟系于1971年，Discogs、CMTV与原版LP（Philips 6347080）均为1972年，取1972。
+
+### 1972 Hasta la Victoria（直到胜利，studio，12首）
+- https://www.discogs.com/es/master/748559-Mercedes-Sosa-Hasta-La-Victoria
+- https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2786&disco=HASTA_LA_VICTORIA
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- 版本／存疑：2010 Slidepack再版列表按字母序排列，并非原版曲序；原版LP序经Discogs、CMTV、FolkloreCLUB三源一致，即本表顺序。第8、9首有无定冠词的异写。Philips 6347068。
+
+### 1973 Si Se Calla el Cantor（如果歌者沉默，live，12首）
+- https://cantopopularuy.blogspot.com/2013/08/mercedes-sosa-y-gloria-martin-1973-si.html
+- http://discogs.com/es/artist/333361-Mercedes-Sosa
+- https://en.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：合作现场盘，索萨仅唱A面6首。
+
+### 1973 Traigo un Pueblo en Mi Voz（我的歌声带来一个民族，studio，10首）
+- https://www.discogs.com/es/master/906796-Mercedes-Sosa-Traigo-Un-Pueblo-En-Mi-Voz
+- https://www.cancioneros.com/nd/758/20./traigo-un-pueblo-en-mi-voz-mercedes-sosa
+- https://music.apple.com/us/album/traigo-un-pueblo-en-mi-voz/1496249614
+- 版本／存疑：第8首原版LP与流媒体作 Arana，Cancioneros与FolkloreCLUB作 El manco Arana，同一首。FolkloreCLUB误标1972年。年份1973正确。Philips 6347125。
+
+### 1975 A Que Florezca Mi Pueblo（愿我的人民开花，studio，12首）
+- https://www.discogs.com/master/559950-Mercedes-Sosa-A-Que-Florezca-Mi-Pueblo
+- https://www.cancioneros.com/nd/759/0/a-que-florezca-mi-pueblo-mercedes-sosa
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- 版本／存疑：Discogs标题曲拼作 A Que Floresca（原版LP印刷拼写），通行作 Florezca。2010再版第11轨只标 Bello jilguero。Philips 6347197。
+
+### 1975 Disco de Oro（金唱片，compilation，12首）
+- http://vocesdelapatriagrande.blogspot.com/2025/12/mercedes-sosa-disco-de-oro-1975-ed.html
+- https://andesnevados.blogspot.com/2011/09/mercedes-sosa-gracias-la-vida-espana.html
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：1995年《感谢生活》CD为同盘换题再版。 厂牌补Philips。
+
+### 1975 Niño de mañana（明日之子，ep，4首）
+- https://elrefugiodelosmusicos.blogspot.com/2011/02/el-sello-universal-reedito-doce-discos.html
+- https://www.cancioneros.com/cc/20/0/discografia-de-mercedes-sosa
+- http://sonidosdemiargentina.blogspot.com/2011/08/mercedes-sosa-censurada.html
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：第四首题名Drume negrito、Duerme negrito、Drume negrita三见；《Censurada》内页称EP四首只救回三首、流传开的是Duerme, negrita。EP确切曲序与面别、目录号（存疑），存疑。
+
+### 1976 En Dirección del Viento（顺风而行，studio，12首）
+- https://www.deezer.com/es/album/116279182
+- https://www.discogs.com/es/master/634906-Mercedes-Sosa-Mercedes-Sosa
+- https://www.cancioneros.com/nd/760/20/en-direccion-del-viento-mercedes-sosa
+- 版本／存疑：标题多名：阿根廷原版（Philips 6347266）题为 Mercedes Sosa，西班牙版 En dirección del viento，法/哥版 La Mamancy，2010再版 Mercedes Sosa '76。FolkloreCLUB与CMTV漏列第12首 Indio，Deezer与再版为12首，取12首。
+
+### 1976 Marrón / Mercedes Sosa Live（褐色／梅赛德斯·索萨现场，live，12首）
+- https://folklorenoaargento.blogspot.com/2018/01/mercedes-sosa-marron-mercedes-sosa-live.html
+- http://discogs.com/es/artist/333361-Mercedes-Sosa
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：演唱会确切日期地点（存疑）。
+
+### 1977 Mercedes Sosa Interpreta a Atahualpa Yupanqui（梅赛德斯演绎阿塔瓦尔帕·尤潘基，studio，12首）
+- https://www.discogs.com/master/353104-Mercedes-Sosa-Mercedes-Sosa-Interpreta-Atahualpa-Yupanqui
+- https://www.folkloreclub.com.ar/artista.asp?idartista=8
+- http://discogs.com/es/artist/333361-Mercedes-Sosa
+- 版本／存疑：Discogs标题作 Interpreta Atahualpa Yupanqui（无 a），阿根廷版与通行作 Interpreta a Atahualpa Yupanqui。第12首西班牙版误印 El alazain。Philips 6347318。
+
+### 1979 Serenata para la Tierra de Uno（为一个人的土地唱小夜曲，studio，10首）
+- https://www.discogs.com/release/5418082-Mercedes-Sosa-Serenata-Para-La-Tierra-De-Uno
+- https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2782&disco=SERENATA_PARA_LA_TIERRA_DE_UNO
+- https://www.letras.com/mercedes-sosa/discografia/serenata-para-la-tierra-de-uno-1979/
+
+### 1980 Gravado ao Vivo no Brasil（巴西现场录音，live，14首）
+- https://www.discogs.com/release/6115902-Mercedes-Sosa-Gravado-Ao-Vivo-No-Brasil
+- https://www.letras.com/mercedes-sosa/discografia/mercedes-sosa-gravado-ao-vivo-no-brasil-1980/
+- 版本／存疑：14首版将《为比奥莱塔辩护》与《感谢生活》分轨，部分目录合为13首。
+
+### 1981 A quién doy（我把琴弦交给谁，studio，14首）
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- https://www.cancioneros.com/nd/763/0/aqui-ndoymercedessosa
+- https://www.qobuz.com/ar-es/album/a-quien-doy-mercedes-sosa/ib1lsbdrwtpdb
+- 版本／存疑：年份冲突：西维基正文、Discogs艺人页、TodoMusica作1981且称1981年6月巴黎录音；Cancioneros、西维基模板、Qobuz的℗作1980。曲数：阿根廷版11首，含被删三首的完整版14首（Cancioneros合并列示）。
+
+### 1982 Mercedes Sosa en Argentina（梅赛德斯·索萨在阿根廷，live，20首）
+- https://en.wikipedia.org/wiki/Mercedes_Sosa
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- https://andesnevados.blogspot.com/search?updated-max=2011-09-08T08:31:00-07:00&max-results=60&reverse-paginate=true
+- 版本／存疑：CD再版18首与原版20首之差已注明。
+
+### 1983 Como un pájaro libre（如一只自由的鸟，studio，11首）
+- https://www.discogs.com/es/release/4502663-Mercedes-Sosa-Como-Un-Pajaro-Libre
+- https://www.letras.com/mercedes-sosa/discografia/como-un-pajaro-libre-1983/
+- https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3663&disco=COMO_UN_PAJARO_LIBRE
+- 版本／存疑：年份：唱片标℗1982、TodoMusica/Musica.com作1982；Discogs、CMTV、Letras、西维基作1983，取1983。
+
+### 1983 Mercedes Sosa '83（梅赛德斯·索萨 '83，studio，11首）
+- https://www.deezer.com/es/album/1250626
+- https://andesnevados.blogspot.com/2011/09/mercedes-sosa-83.html
+- https://www.cancioneros.com/nd/757/20./mercedessosa83mercedessosa
+- 版本／存疑：封面只印 MERCEDES SOSA，故又作同名专辑 Mercedes Sosa (1983)；与同年 Como un pájaro libre 是两张不同专辑，勿合并。
+
+### 1983 Recital（独唱会，compilation，12首）
+- https://www.discogs.com/es/release/7889058-Mercedes-Sosa-Recital
+- https://perrerac.org/album/mercedes-sosa-recital-1983/13574/
+- https://www.cancioneros.com/nd/801/20/recitalmercedessosa
+- 版本／存疑：西维基1975年、AllMusic1993年均非首发年。
+
+### 1984 ¿Será posible el Sur?（南方可能吗？，studio，10首）
+- https://www.discogs.com/es/release/14611224-Mercedes-Sosa-Sera-Posible-El-Sur?srsltid=AfmBOoru_rp2x4gGiPH_DDVzdR7Oit5fshVTyASKmQ2loOJt4QRv9e0i
+- https://www.letras.com/mercedes-sosa/discografia/sera-posible-el-sur-1984/
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：年份、厂牌无误；补10曲。
+
+### 1985 Corazón Americano（美洲之心，live，12首）
+- https://datos.bne.es/edicion/biso0000598292.html
+- https://perrerac.org/album/mercedes-sosa-leon-gieco-milton-nascimento-corazon-americano-1985/3791/
+- http://es.wikipedia.org/wiki/Coraz%C3%B3n_americano_/_El_gran_concierto
+- 版本／存疑：录于1984年、发行于1985年，个别版标1986年；11首目录是合并了两版《大地之歌》。 三人联名现场盘，按录音性质归live，合作关系见曲目注。
+
+### 1985 Vengo a ofrecer mi corazón（我来献上我的心，studio，10首）
+- https://www.discogs.com/release/4314388-Mercedes-Sosa-Vengo-A-Ofrecer-Mi-Coraz%C3%B3n
+- https://perrerac.org/album/mercedes-sosa-vengo-ofrecer-corazon-1985/5765/
+- https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2778&disco=VENGO_A_OFRECER_MI_CORAZ%26Oacute;N
+- 版本／存疑：Discogs个别条目为1987年再版；阿根廷/西班牙/美国原版均为1985。专辑名省去 Yo，首曲全名含 Yo。
+
+### 1986 Mercedes Sosa '86（梅赛德斯·索萨 '86，studio，10首）
+- https://www.discogs.com/es/release/4928059-Mercedes-Sosa-Mercedes-Sosa-86?srsltid=AfmBOorUtLtMelWONv5z-T55msoqd9LE_fELigNZl4a_aNn6mWOwBx2o
+- https://www.deezer.com/es/album/908974
+- https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3664&disco=MERCEDES_SOSA_'86
+- 版本／存疑：首曲 Murieta/Murrieta、末曲 La mazamorra/Digo la mazamorra 拼写与题名在LP与流媒体间不一，已注明。 年份、厂牌无误；补10曲。
+
+### 1987 Mercedes Sosa '87（梅赛德斯·索萨 '87，studio，10首）
+- https://www.discogs.com/es/master/557039-Mercedes-Sosa-Mercedes-Sosa
+- https://www.cancioneros.com/nd/770/14/mercedes-sosa-87-mercedes-sosa
+- https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3669&disco=MERCEDES_SOSA_'87
+- 版本／存疑：Musica.com的'87曲目表混入'86的 Somos hoy、Azul y blanco 等，系错误，勿用。哥伦比亚版以 Todo a pulmón 为题名。 年份、厂牌无误；补10曲。
+
+### 1988 Amigos Míos（我的朋友们，compilation，15首）
+- https://www.discogs.com/master/857637-Mercedes-Sosa-Amigos-Mios
+- https://www.cancioneros.com/nd/771/0/amigos-mios-mercedes-sosa
+- https://music.apple.com/ni/album/amigos-m%C3%ADos/1443295485
+- 版本／存疑：原版LP12首，《15 Éxitos》扩充版15首；西维基误作录音室。 核实结论：精选，非录音室。
+
+### 1989 Live in Europe（欧洲现场，live，12首）
+- https://www.discogs.com/release/9053331-Mercedes-Sosa-Live-In-Europe
+- https://critiquebrainz.org/release-group/3834433a-f42e-3e4e-94a5-90ff211afc54
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：录音1987年、首发1989年、阿根廷版1990年；1994年条目为再版。
+
+### 1991 De Mí（关于我，live，13首）
+- https://www.cancioneros.com/nd/773/20/de-mi-mercedes-sosa
+- https://www.letras.com/mercedes-sosa/discografia/de-mi-1991/
+- https://acordes.lacuerda.net/mercedes_sosa/canciones_y_momentos.shtml
+- 版本／存疑：黑胶作12首（末首合并），Cancioneros分作13首；与1991年12月20日Ferro球场同名大演出歌单不是一回事，专辑确切场次（存疑）。 核实结论：现场专辑，非录音室。
+
+### 1993 30 Años（三十年，compilation，20首）
+- https://www.discogs.com/es/release/3605526-Mercedes-Sosa-30-A%C3%B1os
+- https://www.cancioneros.com/nd/774/0/30-anos-mercedes-sosa
+- https://www.deezer.com/mx/album/150710522
+- 版本／存疑：流媒体客座标注有误，见曲目注。
+
+### 1993 Sino（命运，studio，12首）
+- https://www.deezer.com/us/album/150706142
+- https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3665&disco=SINO
+- https://andesnevados.blogspot.com/2011/09/mercedes-sosa-sino.html
+- https://www.letras.com/mercedes-sosa/discografia/sino-1992/
+- 版本／存疑：旧站称找不到曲目不成立：12曲完整可查，《Cinco siglos igual》为末曲。
+
+### 1994 Gestos de amor（爱的姿态，studio，16首）
+- https://www.todomusica.org/mercedes_sosa/disco_gestos_de_amor_.shtml
+- https://www.cancioneros.com/nd/776/0/gestos-de-amor-mercedes-sosa
+- https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2772&disco=GESTOS_DE_AMOR
+- 版本／存疑：厂牌：TodoMusica作Polydor、专辑内页作PolyGram 526354-2、2010再版作Philips；取Polydor（PolyGram旗下）。 补16曲；厂牌以Polydor为准。
+
+### 1995 Oro（金，compilation，17首）
+- https://www.cancioneros.com/nd/777/20/oro-mercedes-sosa
+- https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2771&disco=ORO
+- https://www.todomusica.org/mercedes_sosa/disco_oro.shtml
+- 版本／存疑：个别目录作1996年。 厂牌补PolyGram。
+
+### 1996 Escondido en mi país（藏在我的祖国，studio，15首）
+- https://www.discogs.com/release/7767350
+- https://www.todomusica.org/mercedes_sosa/disco_escondido_en_mi_pais_.shtml
+- https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2770&disco=ESCONDIDO_EN_MI_PA%26Iacute;S
+- 版本／存疑：Discogs个别条目年份1995，多数来源及美国版为1996，取1996。首曲 Viejas promesas 被CMTV误拼 Vejas。 补15曲（含附赠曲）；厂牌Polydor。
+
+### 1997 Alta Fidelidad（高保真，studio，12首）
+- https://www.discogs.com/es/release/5290345-Mercedes-Sosa-Alta-Fidelidad-Mercedes-Sosa-Canta-Charly-García
+- https://es.wikipedia.org/wiki/Alta_fidelidad_(%C3%A1lbum)
+- https://www.cancioneros.com/nd/779/20/alta-fidelidad-mercedes-sosa
+- 版本／存疑：西维基录音室专辑模板漏列此碟（正文与专条均有），勿据模板判为非录音室专辑。首曲单复数 Cuchillo/Cuchillos 来源不一，Discogs/西维基作复数。
+
+### 1997 The Best of Mercedes Sosa（梅赛德斯·索萨最佳精选，compilation，14首）
+- https://www.discogs.com/master/1070701-Mercedes-Sosa-The-Best-Of-Mercedes-Sosa
+- https://www.deezer.com/en/album/847432022
+- https://www.allmusic.com/album/release/the-best-of-mercedes-sosa-mr0003703363
+- 版本／存疑：个别零售目录曲目表与三方来源不符，未采。 厂牌补Mercury。
+
+### 1998 Al despertar（醒来时，studio，17首）
+- https://www.todomusica.org/mercedes_sosa/disco_al_despertar.shtml
+- https://www.cifraclub.com/mercedes-sosa/discografia/al-despertar-1998/
+- https://www.oldiebutgoldie.com.ar/r/mercedes-sosa-al-despertar-8093673
+- 版本／存疑：补17曲；厂牌Mercury。
+
+### 1999 Misa Criolla（克里奥尔弥撒，studio，11首）
+- https://www.discogs.com/release/6848899-Mercedes-Sosa-Misa-Criolla
+- https://www.deezer.com/en/album/123758
+- https://www.discogs.com/release/3323697-Mercedes-Sosa-Misa-Criolla
+- 版本／存疑：Credo节奏应为chacarera trunca。 复核通过，11首无误。
+
+### 2002 Acústico en Vivo（原声现场，live，24首）
+- https://www.todomusica.org/mercedes_sosa/disco_acustico.shtml
+- https://marcelosapunar.com/mercedes-sosa-6/
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：演出在2001年、发行2002年，个别阿根廷CD标2003年。
+
+### 2003 Argentina Quiere Cantar（阿根廷要歌唱，live，13首）
+- https://www.cancioneros.com/nd/797/0/argentina-quiere-cantar-victor-heredia-mercedes-sosa-leon-gieco
+- https://www.deezer.com/mx/album/307533
+- https://beta.critiquebrainz.org/release-group/f8a6af51-71b9-4271-8bb8-9658b3bacf26?l=fr
+- 版本／存疑：CMTV曲序与Cancioneros、Deezer、MusicBrainz互换两组顺序，此处从后三者。 三人联名现场盘。
+
+### 2005 Corazón Libre（自由的心，studio，17首）
+- https://www.discogs.com/release/15862909-Mercedes-Sosa-Coraz%C3%B3n-Libre
+- https://www.qobuz.com/co-es/album/corazon-libre-mercedes-sosa/0002894775950
+- https://www.cancioneros.com/nd/940/20/corazon-libre-mercedes-sosa
+- https://www.deezer.com/es/album/6521013
+- 版本／存疑：16vs17之争实为15/16/17三版：Discogs阿根廷版15首（无Todo cambia、无A mis hermanos heridos）；Cancioneros列16首（含Todo cambia）；Qobuz/Deezer国际版17首（再加A mis hermanos heridos，流媒体误拼Hermanons）。另有Marcelo Perea的《Sacame chacarera》仅见数字下载、后收入2013《Siempre en ti》，不在上述任何一版CD内，不宜拼成18首混合版。
+
+### 2009 Cantora 1（女歌者 1，studio，17首）
+- https://es.wikipedia.org/wiki/Cantora,_un_viaje_%C3%ADntimo
+- https://www.cancioneros.com/nd/1987/20/cantora-1-mercedes-sosa
+- https://music.apple.com/co/album/cantora/325187455
+- 版本／存疑：第7首词序Agua, fuego, tierra y viento与Agua, tierra, fuego y viento两见；Apple流媒体把本卷单称Cantora。 复核通过，17首。类型保留studio，性质为对唱专辑。
+
+### 2009 Cantora 2（女歌者 2，studio，19首）
+- https://es.wikipedia.org/wiki/Cantora,_un_viaje_%C3%ADntimo
+- https://www.discogs.com/es/release/10269366-Mercedes-Sosa-Cantora
+- https://music.apple.com/hn/album/cantora-2/1566970564
+- https://www.cancioneros.com/nd/2038/20/cantora-2-mercedes-sosa
+- 版本／存疑：实体版18首（Discogs/Cancioneros/维基）vs流媒体19首（Apple/Deezer，多La soledad，个别站误作Vidala de la soledad）。
+
+### 2010 Deja la Vida Volar (En Gira)（让生命飞翔（巡演中），live，17首）
+- https://www.discogs.com/release/27438864-Mercedes-Sosa-Deja-La-Vida-Volar-En-Gira
+- https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=7216&disco=DEJA_LA_VIDA_VOLAR_-_EN_GIRA
+- 版本／存疑：原版CD17首，部分流媒体14首。 身后发行。
+
+### 2011 Censurada（被审查的歌，compilation，15首）
+- https://www.cancioneros.com/nd/2714/0/censurada-mercedes-sosa
+- https://www.qobuz.com/co-es/album/censurada-edicion-definitiva-y-segui-cantando-mercedes-sosa/0060252777235
+- https://www.deezer.com/mx/album/1296562
+- 版本／存疑：标题多版：封面作Censurada，流媒体作Censurada. Edición Definitiva: Y Seguí Cantando或Y Seguí Cantando: Canciones Censuradas e Inéditas；年份2011无争议，录音1969-1980。所谓被禁时段各源作1976-1982，实际选曲跨度更宽。
+
+### 2013 Siempre en Ti（永远在你心中，compilation，17首）
+- https://www.discogs.com/release/8347948-Mercedes-Sosa-Siempre-En-Ti
+- http://vocesdelapatriagrande.blogspot.com/2020/06/mercedes-sosa-edicion-definitiva.html
+- 版本／存疑：西维基对内容性质的描述不准确。 档案精选，厂牌补Universal。
+
+### 2014 Ángel（天使，live，15首）
+- https://www.cancioneros.com/nd/3567/0/angel-mercedes-sosa
+- https://www.cancioneros.com/in.php?NM=2&XX=3567&DATA=1795993200
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- 版本／存疑：西维基误作录音室专辑；第7首两题同曲，首句为Como dicho al pasar。 1992-1996年现场档案，身后发行。
+
+### 2015 Lucerito（小晨星，studio，14首）
+- https://es.wikipedia.org/wiki/Lucerito_(%C3%A1lbum)
+- https://www.deezer.com/es/album/10764270
+- https://www.cmtv.com.ar/noticias/noticia_completa.php?bnid=280&nid=17353&artista=Mercedes_Sosa&titulo=Lucerito
+- 版本／存疑：录音年份2000、发行2015；个别宣传称14首皆首次录制，与CMTV的6首未再重录、8首为原始版说法需并读。El olvidau作者宣传稿误拼Duende Guernica，应为Garnica。
+
+### 2024 En vivo en el Gran Rex 2006（2006年大雷克斯剧院现场，live，26首）
+- https://www.cancioneros.com/nd/5451/20./en-vivo-en-el-gran-rex-2006-mercedes-sosa
+- https://beta.critiquebrainz.org/release-group/9968d7a4-6eaa-4f37-8c32-e37059197064?l=ru
+- https://inamu.musica.ar/mercedes-sosa-gran-rex-vinilo
+- 版本／存疑：录音2006年、发行2024年；后出的13首黑胶精选是子集，不另计。
+
+### 2024 Mercedes Sosa en Nueva York, 1974（1974年纽约的梅赛德斯·索萨，live，22首）
+- https://lacoplera.com.ar/single-post/disco-in%C3%A9dito-concierto-de-mercedes-sosa-en-nueva-york-en-1974
+- https://lefcasademusica.com/productos/mercedes-sosa-en-new-york-1974-cd-nuevo
+- https://www.allmusic.com/album/mercedes-sosa-en-new-york-1974-mw0004382564
+
+### 2025 Suiza 1980 (Remastering 2025)（瑞士1980（2025重制），live，13首）
+- https://es.wikipedia.org/wiki/Ac%C3%BAstico_en_Suiza
+- https://www.diariodecultura.com.ar/musica/publicaron-un-disco-inedito-de-mercedes-sosa-durante-su-exilio-en-suiza-todos-los-detalles-del-material/
+- https://lavereda.com.ar/mercedes-sosa-y-el-concierto-oculto-de-suiza-1980/
+- 版本／存疑：录音1980年、正式发行2025年；个别说法称2022年曾流出。
+
+### 1965 Romance de la Muerte de Juan Lavalle（胡安·拉瓦列之死的谣曲，collaboration，附录，14首）
+- https://www.discogs.com/es/release/20362852-Ernesto-Sabato-Eduardo-Fal%C3%BA-Romance-De-La-Muerte-De-Juan-Lavalle
+- https://datos.bne.es/edicion/a7254628.html
+- https://www.mercedessosa.org/biografia/
+- 版本／存疑：西班牙国家图书馆著录的曲目含两面重复出现的主题曲，顺序与Discogs条目略有出入；索萨演唱《山谷小鸽》在B面一事两源一致。 Philips 82055-PL。
+
+### 1970 El Santo de la Espada（剑之圣人，collaboration，附录，9首）
+- http://musicaandina2011.blogspot.com/2019/04/discografia-de-ariel-ramirez.html
+- https://www.cancioneros.com/cc/20/0/discografia-de-mercedes-sosa
+- https://www.cancioneros.com/nd/2714/0/censurada-mercedes-sosa
+- 版本／存疑：拉米雷斯唱片目录著录Philips 5085583 PY；索萨演唱曲目仅《向贝尔格拉诺告别》一首有据。
+
+### 1971 Güemes（格梅斯（电影原声），collaboration，附录，9首）
+- https://www.discogs.com/es/release/8181714-Ariel-Ramirez-Mercedes-Sosa-G%C3%BCemes-Banda-Original-De-La-Pel%C3%ADcula-De-Leopoldo-Torre-Nilsson
+- https://vocesdelapatriagrande.blogspot.com/2012/06/ariel-ramirez-guemes-la-tierra-en-armas.html?m=1
+- https://www.edisalta.ar/cancionero.htm
+- https://www.deezer.com/mx/album/897395
+- https://casamundus.com.ar/gb/products/mercedes-sosa-guemes-la-tierra-en-armas-ed-remasterizada-cd/
+- https://andesnevados.blogspot.com/2011/11/mercedes-sosa-guemes-la-tierra-en-armas.html
+- 版本／存疑：2010年CD再版与流媒体在九首后加《胡安娜·阿苏尔杜伊》为第十首，原版LP（Philips 6347028）为九首。未查到任何名为 Cantata Güemes 的索萨唱片。 并无名为《Cantata Güemes》的索萨唱片。
+
+### 1977 O Cio da Terra（大地的发情期，collaboration，附录，2首）
+- https://es.wikipedia.org/wiki/Mercedes_Sosa
+- https://fernandolucini.blogspot.com/2011/09/mercedes-sosa.html
+- https://www.cancioneros.com/nd/2714/0/censurada-mercedes-sosa
+- 版本／存疑：Cancioneros列入单曲/EP，西维基正文称 disco simple（单曲），巴西发行。类型只能填ep，须在介绍注明实为单曲。 应收（若容纳单曲），类别 ep。
+
+### 未收进主目录（理由）
+
+- 《La Negra》(1988)：《Mercedes Sosa '87》欧洲异版，曲目增删重排，不重复计。
+- 《Vivir》(1987)、《Voz y sentimiento》(1992/1996)：旧录音重编精选，西维基误列录音室。
+- 《Serie Millennium 21》(1999)：系列精选，21 首仅 17 首可核实，不编造补齐。
+- 《Para cantar he nacido / 40 Obras Fundamentales》(1999)：双 CD 精选，收它则无理由拒收同类系列盘。
+- 《En familia》(1994)：盗录；《Radio Deutsche Welle》：广播录音，无正式商业发行证据。
+- 《Canción con todos》(2009)、《En vivo》(2013)：厂牌与正式发行证据不足，待证。
+- 《Canta Mercedes Sosa》EP (1976)：仅西维基一源，Discogs／Cancioneros 均无，无曲目证据。
+- 单曲（1969、1973/74 瓜拉尼合作等）：非专辑，不收；《O Cio da Terra》两曲单曲列附录。
+- 《Cantora 3》：不存在，《Cantora, un viaje íntimo》是两卷＋纪录片合装。
+
+### 逐段大意说明
+
+30 首逐段大意据各首原歌词链接页的段落结构转述（来源见上文逐首歌词链接），每首 3–8 段、约 310–550 字；《Duerme, negrito》与阿根廷国歌为公共领域完整中西对照（约 950–1250 字）。结构存疑：《La maza》链接页未印收尾副歌；《Te recuerdo, Amanda》链接页尾截断；《El aparecido》链接页只到第三段；《Canción para un niño en la calle》含说唱段的版本结构；《Zona de promesas》分段按语义推断。

@@ -5,11 +5,14 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const norm=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9\u4e00-\u9fff]+/g," ").trim();
 const songAliases={"duerme negrita":"duerme-negrito","duerme negrito":"duerme-negrito"};
 function findSong(title){const n=norm(title);return songs.find(x=>norm(x.es)===n)||songs.find(x=>x.id===songAliases[n]);}
-const typeName={studio:"录音室专辑",live:"现场专辑",ep:"EP",compilation:"精选辑"};
+const typeName={studio:"录音室专辑",live:"现场专辑",ep:"EP",compilation:"精选辑",collaboration:"合作／原声（附录）"};
+const mainAlbums=albums.filter(a=>!a.appendix), appendixAlbums=albums.filter(a=>a.appendix);
+const countType=t=>mainAlbums.filter(a=>a.type===t).length;
+const totalTracks=mainAlbums.reduce((n,a)=>n+a.tracks.length,0);
 const featured=albums.find(a=>a.id==="mercedes-sosa-en-argentina-1982");
 function cover(a,cls="cover"){return `<div class="${cls} g${a.hue}" aria-hidden="true"><div class="yr">${a.year} · ${esc(typeName[a.type])}</div><div class="es">${esc(a.title)}</div><div class="cn">${esc(a.cn)}</div></div>`}
 function trackList(a){
-  if(!a.tracks.length)return `<div class="note">曲目单待补充：启动包未收录本张专辑的完整曲目，本站不凭空补齐。${a.note?esc(a.note):""}</div>`;
+  if(!a.tracks.length)return `<div class="note">本条目不列曲目。${a.note?esc(a.note):""}</div>`;
   return `<ol class="tracks">${a.tracks.map(t=>{
     const s=findSong(t.es);
     const name=s?`<a href="#/song/${s.id}">${esc(t.es)}</a> <span class="badge">必听 ${s.rank} · 深度解读</span>`:esc(t.es);
@@ -20,18 +23,20 @@ function buildNav(){
   const decades=[1960,1970,1980,1990,2000,2010,2020];
   let h=`<h3>档案</h3><a href="#/">首页</a><a href="#/about">关于她</a><a href="#/timeline">时间线</a><a href="#/movement">新歌运动</a><a href="#/playlist">必听歌单（30首）</a><a href="#/albums">全部专辑</a>`;
   for(const d of decades){
-    const list=albums.filter(a=>Math.floor(a.year/10)*10===d).sort((x,y)=>x.year-y.year);
+    const list=mainAlbums.filter(a=>Math.floor(a.year/10)*10===d).sort((x,y)=>x.year-y.year);
     if(!list.length)continue;
     h+=`<h3>${d}s</h3>`+list.map(a=>`<a href="#/album/${a.id}" data-id="${a.id}"><span class="yr">${a.year}</span>${esc(a.title)}</a>`).join("");
   }
+  if(appendixAlbums.length)h+=`<h3>合作／原声附录</h3>`+appendixAlbums.map(a=>`<a href="#/album/${a.id}" data-id="${a.id}"><span class="yr">${a.year}</span>${esc(a.title)}</a>`).join("");
   sidebar.innerHTML=h;
 }
 function home(){
-  const key=albums.filter(a=>a.tracks.length);
+  const keyIds=["canciones-con-fundamento-1965","mujeres-argentinas-1969","homenaje-a-violeta-parra-1971","hasta-la-victoria-1972","cantata-sudamericana-1972","mercedes-sosa-en-argentina-1982","vengo-a-ofrecer-mi-corazon-1985","misa-criolla-1999","corazon-libre-2005","cantora-1-2009","cantora-2-2009"];
+  const key=keyIds.map(id=>albums.find(a=>a.id===id)).filter(Boolean);
   return `<p class="tag">Mercedes Sosa · 1935–2009</p>
   <h1>拉丁美洲的良心</h1>
   <p class="lede">梅赛德斯·索萨（Haydée Mercedes Sosa），阿根廷民谣歌后，人称“La Negra”。一把深沉的女低音，唱出了整个拉丁美洲底层人民的声音——“无声者的声音”“拉丁美洲的良心”。</p>
-  <p>她在中文世界里几乎没有系统的介绍。这个档案从专辑、曲目和中文解读开始，为中国读者搭一座桥。受版权保护的歌曲不刊完整歌词：每首必听给一句话概括、深度解读、关键句短引，并附经核实的原歌词外链。</p>
+  <p>她在中文世界里几乎没有系统的介绍。这个档案以中文自包含阅读为主：主目录 ${mainAlbums.length} 张专辑、${totalTracks} 首曲目条目，每张有完整曲目单与中文介绍；30 首必听另有深度解读、逐段大意与关键句短引，不打开境外链接也能读懂。受版权保护的歌曲不刊完整歌词与整首逐行翻译，原歌词外链仅作核对。</p>
   <p><a href="#/about">关于她</a> · <a href="#/timeline">时间线</a> · <a href="#/movement">什么是新歌运动</a> · <a href="#/playlist">先听这30首</a></p>
   <h2>首页主打 · 回归之夜</h2>
   <div class="hero">${cover(featured)}<div>
@@ -39,7 +44,7 @@ function home(){
     <p>${esc(featured.intro)}</p><p class="muted">${esc(featured.label)} · 现场双张 · 20首</p>
   </div></div>
   ${trackList(featured)}
-  <h2>重点专辑（有完整曲目）</h2><div class="grid">${key.map(albumCard).join("")}</div>
+  <h2>重点专辑</h2><div class="grid">${key.map(albumCard).join("")}</div>
   <h2>西班牙语发音小提示</h2>
   <p><strong>ll</strong> 多读作近似“y”或“j”；<strong>ñ</strong> 读作“尼亚”一类的鼻音；<strong>j</strong> 是喉部摩擦音，近似汉语拼音的“h”但更重；<strong>c</strong> 在 e、i 前在拉美多读作“s”。歌名里的重音符号标示重读位置，如 <em>Corazón</em> 重音在最后一音节。</p>
   <div class="note">试听：本站不托管音频。网易云／QQ音乐是否收录索萨的歌，站外无法核实（未核实），须在 App 内搜索确认后再决定外链试听方式。</div>`;
@@ -50,7 +55,8 @@ function albumPage(a){
   <h1>${esc(a.title)}</h1><p class="lede">${esc(a.cn)}</p>
   <p class="muted">${a.year} · 厂牌：${esc(a.label)}</p>
   ${a.intro?`<p>${esc(a.intro)}</p>`:""}${a.note?`<p class="note">${esc(a.note)}</p>`:""}
-  </div></div><h2>曲目${a.tracks.length?`（${a.tracks.length}首）`:""}</h2>${trackList(a)}`;
+  </div></div><h2>曲目${a.tracks.length?`（${a.tracks.length}首）`:""}</h2>${trackList(a)}
+  ${a.sources&&a.sources.length?`<h2>资料来源</h2><ul>${a.sources.map(u=>{let h=u;try{h=new URL(u).hostname}catch(e){}return `<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(h)} ↗</a></li>`}).join("")}</ul><p class="muted">曲目顺序以原始 LP／CD 版为准；版本差异见上方说明。中文译名为本站暂译。</p>`:""}`;
 }
 function paragraphs(text){return String(text||"").split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p.trim())}</p>`).join("")}
 function songPage(s){
@@ -63,6 +69,7 @@ function songPage(s){
   <h1>${esc(s.es)}</h1><p class="lede">${esc(s.cn)}</p>
   <p class="one-line">${esc(s.desc)}</p>
   <h2>深度解读</h2><div class="deep">${paragraphs(s.deep)||`<p>${esc(s.desc)}</p>`}</div>
+  ${s.verseGuide?`<h2>逐段大意</h2><div class="verse-guide">${(Array.isArray(s.verseGuide)?s.verseGuide.map(v=>`<h3>${esc(v.part||"")}</h3>${paragraphs(v.text||"")}`).join(""):paragraphs(s.verseGuide))}</div><p class="muted">逐段大意为中文转述，帮助不打开境外链接也能读懂全歌；受版权保护的歌曲不作整首逐行翻译。公共领域作品的完整对照见正文注明。</p>`:""}
   ${s.keyLineEs?`<h2>关键句</h2><blockquote class="keyline"><p class="es-line">${esc(s.keyLineEs)}</p><p>${esc(s.keyLineCn||"")}</p></blockquote>`:""}
   <h2>原歌词</h2>${lyrics}
   <h2>档案信息</h2>
@@ -71,7 +78,7 @@ function songPage(s){
     <dt>代表专辑／年份</dt><dd>${esc(s.album)}</dd>
     <dt>版权状态</dt><dd>${esc(s.copyright)}</dd>
   </dl>
-  <p class="muted">本站对受版权保护的歌曲不刊载完整歌词与完整中文翻译，只作一句话概括、中文深度解读与关键句短引；原歌词请通过上方外链到来源站阅读。本站不托管音频。</p>
+  <p class="muted">本站对受版权保护的歌曲不刊载完整歌词与完整中文翻译，只作一句话概括、深度解读、逐段大意转述与关键句短引；原歌词外链仅作核对，不必打开也能读懂。本站不托管音频。</p>
   <nav class="song-nav">${prev?`<a href="#/song/${prev.id}">← ${prev.rank}. ${esc(prev.es)}</a>`:"<span></span>"}${next?`<a href="#/song/${next.id}">${next.rank}. ${esc(next.es)} →</a>`:"<span></span>"}</nav>`;
 }
 const pages={
@@ -79,7 +86,7 @@ about:`<h1>关于她</h1>
 <p>梅赛德斯·索萨（Haydée Mercedes Sosa，1935年7月9日—2009年10月4日），阿根廷民谣歌后，人称“La Negra”（黑姑娘），以纪念她的迪亚吉塔（Diaguita）原住民血统。1950年，15岁的她在图库曼地方电台歌唱比赛中获胜出道；1965年在科斯金（Cosquín）全国民谣节上一鸣惊人。</p>
 <p>她是阿根廷 nuevo cancionero（新歌本运动）的核心人物，拉美 nueva canción（新歌运动）的旗帜——一把深沉的女低音，唱出了整个拉丁美洲底层人民的声音，被称为“无声者的声音”“拉丁美洲的良心”。</p>
 <p>1976年军政府上台后她屡遭死亡威胁；1979年在拉普拉塔的一场音乐会上被当场逮捕（全场观众一同被捕，国际施压后获释），随后被禁演，流亡巴黎、马德里；1982年2月回国，在布宜诺斯艾利斯歌剧院（Teatro Ópera）连演数场，成为民主回归前夜的象征。</p>
-<p>她一生录制约40张录音室专辑，六获拉丁格莱美奖（含2004年终身成就奖），1995年获阿根廷科内克斯钻石奖，2009年10月4日病逝于布宜诺斯艾利斯，享年74岁，全国哀悼三日。2019年谷歌涂鸦纪念她；2023年《滚石》评选她为史上200位最伟大歌手第160位。</p>
+<p>讣闻常说她录了约40张专辑，那是生前主要作品的约数；本站按首发年与录音性质核实，主目录收录音室专辑 ${countType("studio")} 张、EP ${countType("ep")} 张、现场专辑 ${countType("live")} 张、精选辑 ${countType("compilation")} 张，共 ${mainAlbums.length} 张（另有合作／原声附录 ${appendixAlbums.length} 条不计入总数）。她六获拉丁格莱美奖（含2004年终身成就奖），1995年获阿根廷科内克斯钻石奖，2009年10月4日病逝于布宜诺斯艾利斯，享年74岁，全国哀悼三日。2019年谷歌涂鸦纪念她；2023年《滚石》评选她为史上200位最伟大歌手第160位。</p>
 <h2>与琼·贝兹的交集</h2><p>两人是跨越美洲的民谣姐妹。贝兹曾说，被索萨的歌声感动得跪下来吻她的脚。索萨也多次翻唱、传播贝兹的歌。</p>`,
 timeline:`<h1>时间线</h1><ul class="timeline">
 <li><strong>1935</strong> 生于图库曼</li><li><strong>1950</strong> 15岁在图库曼地方电台歌唱比赛中获胜出道</li>
@@ -112,16 +119,24 @@ function playlist(){
       <p class="song-links"><a href="#/song/${s.id}">深度解读 →</a>${s.lyricsUrl?` · <a href="${esc(s.lyricsUrl)}" target="_blank" rel="noopener noreferrer">原歌词（${esc(s.lyricsSource||"外链")}）↗</a>`:` · <span class="muted">原歌词链接暂缺</span>`}</p>
     </li>`};
   const tier=(title,list)=>`<h2>${title}</h2><ul class="songlist rich">${list.map(item).join("")}</ul>`;
-  return `<h1>必听歌单 · 核心30首</h1><p class="lede">为中国新听众分三层：先听5首，再听10首，然后深入15首。每首有一句话概括、350–600字深度解读、关键句短引与经核实的原歌词外链；受版权保护的歌曲本站不刊完整歌词。</p>`
+  return `<h1>必听歌单 · 核心30首</h1><p class="lede">分三层：先听5首，再听10首，然后深入15首。每首有一句话概括、深度解读、逐段大意、关键句短引与原歌词外链；逐段大意为中文转述，不打开境外链接也能读懂整首歌。</p>`
    +tier("先听这5首",songs.slice(0,5))+tier("再听这10首",songs.slice(5,15))+tier("深入这15首",songs.slice(15,30));
 }
 function albumsPage(){
-  return `<h1>全部专辑</h1><p class="lede">录音室专辑表（启动包表格实列35张，1962–2015；启动包正文称“38张”，与表格不一致，本站以表格为准并在此注明）、EP、现场专辑与精选辑，共${albums.length}个条目。重点专辑有完整曲目，其余曲目单待补充，不凭空补齐。</p><div class="grid">${albums.map(albumCard).join("")}</div>`;
+  const sec=(t,title,desc)=>{const list=mainAlbums.filter(a=>a.type===t);return list.length?`<h2>${title}（${list.length}张）</h2><p class="muted">${desc}</p><div class="grid">${list.map(albumCard).join("")}</div>`:""};
+  return `<h1>全部专辑</h1>
+  <p class="lede">主目录共 ${mainAlbums.length} 张、${totalTracks} 首曲目条目：录音室 ${countType("studio")} 张、EP ${countType("ep")} 张、现场 ${countType("live")} 张、精选 ${countType("compilation")} 张，每张均有完整曲目单与中文介绍。年份一律用首发年，录音年在介绍中注明；类型按录音性质判定。</p>
+  <div class="note"><strong>目录口径：</strong>收以她名义首发的录音室、EP、正式现场专辑（含身后档案盘）与有代表性的精选辑。不收外国异版与换题再版（如《La Negra》是《Mercedes Sosa '87》欧洲异版）、系列廉价精选、重编精选误列的“录音室专辑”（如《Vivir》）、盗录与广播录音。讣闻“约40张”是约数，流媒体“38／41–42张”把现场、精选、异版混算，都不是同一把尺子。合作／原声作品单列附录，不计入主目录总数。</div>
+  ${sec("studio","录音室专辑","含身后发行的《Lucerito》；《Censurada》是档案选集，归入精选辑。")}
+  ${sec("ep","EP","四曲 EP 单列；两曲单曲列入附录。")}
+  ${sec("live","现场专辑","含日本版《Marrón》与身后档案盘；《Mercedes Sosa en Nueva York, 1974》首发于2024年，《Suiza 1980》首发于2025年。")}
+  ${sec("compilation","精选辑","只保留有独有材料或阶段代表意义的精选，不再扩充为发行数据库。")}
+  <h2>合作／原声附录（${appendixAlbums.length}条，不计入主目录）</h2><p class="muted">她只唱其中一至数首的合作、电影原声与单曲，完整曲目照列并注明她演唱的部分。</p><div class="grid">${appendixAlbums.map(albumCard).join("")}</div>`;
 }
 function searchPage(q){
   const n=norm(q.trim());
-  const as=albums.filter(a=>norm([a.title,a.cn,a.year,a.label,a.intro,a.tracks.map(t=>t.es+" "+t.cn).join(" ")].join(" ")).includes(n));
-  const ss=songs.filter(s=>norm([s.es,s.cn,s.author,s.album,s.desc,s.deep,s.keyLineEs,s.keyLineCn].join(" ")).includes(n));
+  const as=albums.filter(a=>norm([a.title,a.cn,a.year,a.label,a.intro,a.note,a.tracks.map(t=>t.es+" "+t.cn).join(" ")].join(" ")).includes(n));
+  const ss=songs.filter(s=>norm([s.es,s.cn,s.author,s.album,s.desc,s.deep,JSON.stringify(s.verseGuide||""),s.keyLineEs,s.keyLineCn].join(" ")).includes(n));
   return `<h1>搜索：${esc(q)}</h1><p class="muted">找到 ${ss.length} 首必听歌曲、${as.length} 张专辑。中文与西班牙语均可搜。</p>
   ${ss.length?`<h2>歌曲</h2><ul class="songlist">${ss.map(s=>`<li><a href="#/song/${s.id}"><strong>${esc(s.es)}</strong>（${esc(s.cn)}）</a><br>${esc(s.desc)}${s.deep?`<br><span class="muted">${esc(String(s.deep).split(/\n\s*\n/)[0].slice(0,90))}……</span>`:""}</li>`).join("")}</ul>`:""}
   ${as.length?`<h2>专辑</h2><div class="grid">${as.map(albumCard).join("")}</div>`:""}
