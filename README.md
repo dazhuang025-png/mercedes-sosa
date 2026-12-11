@@ -50,3 +50,14 @@ Mercedes Sosa 中文档案站：非盈利歌迷站，以中文自包含阅读为
 ## 文件
 
 - `index.html` 页面骨架 · `styles.css` 样式 · `data.js` 专辑与歌曲数据 · `app.js` 路由／搜索／渲染 · `vercel.json` 托管配置 · `README.md` 本文件 · `SOURCES.md` 逐首与逐张来源、存疑与目录口径记录
+
+## 专辑封面
+
+62 条专辑（主目录 58＋附录 4）中 **60 条**已放真实专辑封面缩略图（约 500px），2 条暂缺保留陶土色渐变文字占位。封面全部外链稳定图源，不下载托管到仓库：Deezer 37、Apple Music（mzstatic）16、MusicBrainz Cover Art Archive 7。每张逐条核对专辑名／年份／曲目数，难找的早期与现场盘另下载肉眼核对封面印刷标题；2026-12-11 全量验证 60/60 返回 HTTP 200、content-type 为 image/jpeg。
+
+暂缺封面（查过 iTunes／Deezer／MusicBrainz Cover Art Archive／Discogs／网页搜索，均无稳定可核实图源，不以电影海报、其他专辑封面或生成图冒充）：
+
+- 《El Santo de la Espada》（1970，附录原声）——原版 LP 封面照片只见于收藏者社交帖，无稳定直链。
+- 《O Cio da Terra》（1977，附录单曲）——巴西 7 寸单曲封面只见于视频画面与二手 listing（无图），无稳定直链。
+
+封面仅作唱片目录识别的缩略图展示，版权归唱片公司／权利方所有；本站为非盈利个人档案，权利方可通过 GitHub 仓库联系删除。逐张图源见 `SOURCES.md`「专辑封面来源」与各专辑页封面注脚。

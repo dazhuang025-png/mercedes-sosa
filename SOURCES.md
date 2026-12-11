@@ -666,3 +666,74 @@
 ### 逐段大意说明
 
 30 首逐段大意据各首原歌词链接页的段落结构转述（来源见上文逐首歌词链接），每首 3–8 段、约 310–550 字；《Duerme, negrito》与阿根廷国歌为公共领域完整中西对照（约 950–1250 字）。结构存疑：《La maza》链接页未印收尾副歌；《Te recuerdo, Amanda》链接页尾截断；《El aparecido》链接页只到第三段；《Canción para un niño en la calle》含说唱段的版本结构；《Zona de promesas》分段按语义推断。
+
+### 专辑封面来源（2026-12-11）
+
+62 条中 60 条有真实封面缩略图（约 500px，外链不托管）：Deezer 37、Apple Music mzstatic 16、MusicBrainz Cover Art Archive 7。逐张核对专辑名／年份／曲目数，早期与易混盘另肉眼核对封面印刷标题（如 Cantora 1 封面小字“1”、Alta Fidelidad 双手原版封面、Marrón 日版 obi 与 FDX-181）。全量验证：60/60 HTTP 200、image/jpeg。封面仅作目录识别，版权归唱片公司／权利方，非盈利档案用途，权利方可联系删除。
+
+暂缺 2 条（保留渐变占位）：《El Santo de la Espada》1970——查 iTunes／Deezer／MusicBrainz／Discogs／网页，仅收藏者社交帖照片，无稳定直链，未用电影海报冒充；《O Cio da Terra》1977——查同上，仅二手 listing（无图）与视频画面，无稳定直链，未用《Censurada》封面冒充。
+
+| 专辑 | 图源 | 来源页 |
+|---|---|---|
+| La Voz de la Zafra（1962） | Apple Music | https://music.apple.com/us/album/la-voz-de-la-zafra/472112160?uo=4 |
+| Canciones con Fundamento（1965） | Apple Music | https://music.apple.com/us/album/canciones-con-fundamento/78500458?uo=4 |
+| Yo No Canto por Cantar（1966） | Deezer | https://www.deezer.com/album/61962882 |
+| Hermano（1966） | Deezer | https://www.deezer.com/album/745726 |
+| Juanito Laguna remonta un barrilete（1967） | MusicBrainz Cover Art Archive | https://musicbrainz.org/release/c721f578-c61b-4c7d-be37-7b7b0d748633 |
+| Para Cantarle a Mi Gente（1967） | Deezer | https://www.deezer.com/album/897390 |
+| Con Sabor a Mercedes Sosa（1968） | Deezer | https://www.deezer.com/album/897391 |
+| Mujeres Argentinas（1969） | Apple Music | https://music.apple.com/us/album/mujeres-argentinas/1444063211?uo=4 |
+| El Grito de la Tierra（1970） | Deezer | https://www.deezer.com/album/897392 |
+| Navidad con Mercedes Sosa（1970） | Deezer | https://www.deezer.com/album/897393 |
+| Homenaje a Violeta Parra（1971） | Deezer | https://www.deezer.com/album/447185775 |
+| Cantata Sudamericana（1972） | Deezer | https://www.deezer.com/album/121098 |
+| Hasta la Victoria（1972） | Deezer | https://www.deezer.com/album/931430 |
+| Si Se Calla el Cantor（1973） | MusicBrainz Cover Art Archive | https://musicbrainz.org/release/e96b68ed-5be1-4d31-b0b1-5425e7b83202 |
+| Traigo un Pueblo en Mi Voz（1973） | Apple Music (mzstatic) | https://music.apple.com/ar/album/traigo-un-pueblo-en-mi-voz/1496249614?uo=4 |
+| A Que Florezca Mi Pueblo（1975） | Deezer | https://www.deezer.com/album/931450 |
+| Disco de Oro（1975） | MusicBrainz Cover Art Archive | https://musicbrainz.org/release/1f4c1ac6-fb3d-47b7-be50-e6d94662d1be |
+| Niño de mañana（1975） | MusicBrainz Cover Art Archive | https://musicbrainz.org/release/e55c8962-539c-4058-9c36-78bf5dbe1f44 |
+| En Dirección del Viento（1976） | Deezer | https://www.deezer.com/album/116279182 |
+| Marrón / Mercedes Sosa Live（1976） | MusicBrainz Cover Art Archive | https://musicbrainz.org/release/54fb6b3e-0ddf-4144-9405-0a3249e345ff |
+| Mercedes Sosa Interpreta a Atahualpa Yupanqui（1977） | Deezer | https://www.deezer.com/album/931453 |
+| Serenata para la Tierra de Uno（1979） | Apple Music / iTunes Search API (mzstatic), album 1442533652 | https://music.apple.com/es/album/serenata-para-la-tierra-de-uno/1442533652?uo=4 |
+| Gravado ao Vivo no Brasil（1980） | Deezer | https://www.deezer.com/album/496680331 |
+| A quién doy（1981） | Deezer | https://www.deezer.com/album/315684337 |
+| Mercedes Sosa en Argentina（1982） | Deezer | https://www.deezer.com/album/121055432 |
+| Como un pájaro libre（1983） | Deezer | https://www.deezer.com/album/931452 |
+| Mercedes Sosa '83（1983） | Deezer | https://www.deezer.com/album/1250626 |
+| Recital（1983） | Deezer | https://www.deezer.com/album/129468832 |
+| ¿Será posible el Sur?（1984） | Deezer | https://www.deezer.com/album/145270032 |
+| Corazón Americano（1985） | Apple Music / iTunes Search API (mzstatic), album 1442548126 | https://music.apple.com/es/album/coraz%C3%B3n-americano-live/1442548126?uo=4 |
+| Vengo a ofrecer mi corazón（1985） | Deezer | https://www.deezer.com/album/320918237 |
+| Mercedes Sosa '86（1986） | Deezer | https://www.deezer.com/album/908974 |
+| Mercedes Sosa '87（1987） | Apple Music (mzstatic) | https://music.apple.com/es/album/mercedes-sosa-87/1442583317?uo=4 |
+| Amigos Míos（1988） | Deezer | https://www.deezer.com/album/522252 |
+| Live in Europe（1989） | Deezer API cover_big, album 1121171 | https://www.deezer.com/album/1121171 |
+| De Mí（1991） | Deezer | https://www.deezer.com/album/121099 |
+| 30 Años（1993） | Deezer | https://www.deezer.com/album/150710522 |
+| Sino（1993） | Deezer | https://www.deezer.com/album/150706142 |
+| Gestos de amor（1994） | Deezer | https://www.deezer.com/album/230169 |
+| Oro（1995） | Deezer | https://www.deezer.com/album/259358132 |
+| Escondido en mi país（1996） | Deezer | https://www.deezer.com/album/122257 |
+| Alta Fidelidad（1997） | MusicBrainz Cover Art Archive, release ddc70a4b-6f84-46f0-9a82-8230509bb2da | https://musicbrainz.org/release/ddc70a4b-6f84-46f0-9a82-8230509bb2da |
+| The Best of Mercedes Sosa（1997） | Deezer API cover_big, album 847432022 | https://www.deezer.com/album/847432022 |
+| Al despertar（1998） | Deezer | https://www.deezer.com/album/216509 |
+| Misa Criolla（1999） | Deezer | https://www.deezer.com/album/123758 |
+| Acústico en Vivo（2002） | Apple Music | https://music.apple.com/us/album/ac%C3%BAstico-en-vivo/1679678282?uo=4 |
+| Argentina Quiere Cantar（2003） | Apple Music | https://music.apple.com/us/album/argentina-quiere-cantar/721635029?uo=4 |
+| Corazón Libre（2005） | Deezer API cover_big, album 6521013 | https://www.deezer.com/album/6521013 |
+| Cantora 1（2009） | Apple Music / iTunes Search API (mzstatic), album 325187455 | https://music.apple.com/ar/album/cantora/325187455?uo=4 |
+| Cantora 2（2009） | Apple Music | https://music.apple.com/us/album/cantora-2/1566970564?uo=4 |
+| Deja la Vida Volar (En Gira)（2010） | Deezer | https://www.deezer.com/album/934000 |
+| Censurada（2011） | Deezer | https://www.deezer.com/album/1296562 |
+| Siempre en Ti（2013） | Apple Music (mzstatic) | https://music.apple.com/us/album/siempre-en-t%C3%AD/1823687967?uo=4 |
+| Ángel（2014） | Deezer | https://www.deezer.com/album/8877579 |
+| Lucerito（2015） | Apple Music | https://music.apple.com/us/album/lucerito/1016221035?uo=4 |
+| En vivo en el Gran Rex 2006（2024） | Apple Music | https://music.apple.com/us/album/en-vivo-en-el-gran-rex-2006-en-vivo/1761952609?uo=4 |
+| Mercedes Sosa en Nueva York, 1974（2024） | MusicBrainz Cover Art Archive | https://musicbrainz.org/release/eed40bdd-837a-4f82-abf4-75f1d6fc6338 |
+| Suiza 1980 (Remastering 2025)（2025） | Apple Music | https://music.apple.com/us/album/suiza-1980-remastering-2025/1858095825?uo=4 |
+| Romance de la Muerte de Juan Lavalle（1965） | Apple Music (mzstatic) | https://music.apple.com/us/album/romance-de-la-muerte-de-juan-lavalle/829417552?uo=4 |
+| El Santo de la Espada（1970） | 暂缺，渐变占位 | — |
+| Güemes（1971） | Deezer | https://www.deezer.com/album/897395 |
+| O Cio da Terra（1977） | 暂缺，渐变占位 | — |

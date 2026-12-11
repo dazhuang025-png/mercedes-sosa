@@ -77,7 +77,10 @@ window.SOSA_DATA={
     "https://www.discogs.com/release/9985421-Mercedes-Sosa-La-Voz-De-La-Zafra",
     "https://en.wikipedia.org/wiki/La_voz_de_la_zafra"
    ],
-   "hue": 0
+   "hue": 0,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/aa/94/5e/mzi.sezfeojc.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music",
+   "coverSourcePage": "https://music.apple.com/us/album/la-voz-de-la-zafra/472112160?uo=4"
   },
   {
    "id": "canciones-con-fundamento-1965",
@@ -157,7 +160,10 @@ window.SOSA_DATA={
     "https://www.discogs.com/release/7434410-Mercedes-Sosa-Canciones-Con-Fundamento",
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
    ],
-   "hue": 1
+   "hue": 1,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d08/h07/mzi.hpwzoxcq.tif/500x500bb.jpg",
+   "coverSource": "Apple Music",
+   "coverSourcePage": "https://music.apple.com/us/album/canciones-con-fundamento/78500458?uo=4"
   },
   {
    "id": "yo-no-canto-por-cantar-1966",
@@ -236,7 +242,10 @@ window.SOSA_DATA={
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8",
     "https://www.mercedessosa.org/biografia/"
    ],
-   "hue": 2
+   "hue": 2,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c5f9663aa1db97c917e520307953daba/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/61962882"
   },
   {
    "id": "hermano-1966",
@@ -315,7 +324,10 @@ window.SOSA_DATA={
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8",
     "https://www.scielo.br/j/pm/a/cFLZPdCNJrtfHsZhDn7YYJK/?format=pdf&lang=es"
    ],
-   "hue": 3
+   "hue": 3,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/32e5cc24246d6fc7864b910e9daa8905/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/745726"
   },
   {
    "id": "juanito-laguna-remonta-un-barrilete-1967",
@@ -354,7 +366,10 @@ window.SOSA_DATA={
     "https://www.vinilogy.com/fondo/obra/4697672",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 4
+   "hue": 4,
+   "coverUrl": "https://coverartarchive.org/release/c721f578-c61b-4c7d-be37-7b7b0d748633/9806311387-500.jpg",
+   "coverSource": "MusicBrainz Cover Art Archive",
+   "coverSourcePage": "https://musicbrainz.org/release/c721f578-c61b-4c7d-be37-7b7b0d748633"
   },
   {
    "id": "para-cantarle-a-mi-gente-1967",
@@ -433,7 +448,10 @@ window.SOSA_DATA={
     "https://www.qobuz.com/ar-es/album/para-cantarle-a-mi-gente-mercedes-sosa/0060252742677",
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
    ],
-   "hue": 5
+   "hue": 5,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/af3ad2b892517075ae6d0eac7d55559d/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/897390"
   },
   {
    "id": "con-sabor-a-mercedes-sosa-1968",
@@ -512,7 +530,10 @@ window.SOSA_DATA={
     "https://perrerac.org/album/mercedes-sosa-sabor-mercedes-sosa-1968/10513/",
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
    ],
-   "hue": 6
+   "hue": 6,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/adba0c806f8a7e269c704598f4165bad/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/897391"
   },
   {
    "id": "mujeres-argentinas-1969",
@@ -571,7 +592,10 @@ window.SOSA_DATA={
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 7
+   "hue": 7,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c5/f7/f4/c5f7f44e-1932-8838-8aa9-867a344fdaa7/00602527427867.rgb.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music",
+   "coverSourcePage": "https://music.apple.com/us/album/mujeres-argentinas/1444063211?uo=4"
   },
   {
    "id": "el-grito-de-la-tierra-1970",
@@ -650,7 +674,10 @@ window.SOSA_DATA={
     "https://www.letras.com/mercedes-sosa/discografia/el-grito-de-la-tierra-1970/",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 8
+   "hue": 8,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e1b295d3326f8a8c51cbd1ca56ddcef9/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/897392"
   },
   {
    "id": "navidad-con-mercedes-sosa-1970",
@@ -729,7 +756,10 @@ window.SOSA_DATA={
     "https://folklorenoaargento.blogspot.com/2013/12/mercedes-sosa-navidad-con-mercedes-sosa.html",
     "https://www.deezer.com/es/album/897393"
    ],
-   "hue": 9
+   "hue": 9,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c1c07413ee606b1124bba40b9d3d9467/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/897393"
   },
   {
    "id": "homenaje-a-violeta-parra-1971",
@@ -804,7 +834,10 @@ window.SOSA_DATA={
     "https://www.surdoc.cl/index%2ephp/registro/53-34/pdf",
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
    ],
-   "hue": 0
+   "hue": 0,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/99df11b7cf00d00eb373df81d1c809ba/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/447185775"
   },
   {
    "id": "cantata-sudamericana-1972",
@@ -863,7 +896,10 @@ window.SOSA_DATA={
     "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3661&disco=CANTATA_SUDAMERICANA",
     "https://indiehoy.com/indieayer/10-discos-argentinos-clave-de-1972-el-arte-como-respuesta-al-caos-politico/"
    ],
-   "hue": 1
+   "hue": 1,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/7434c8a1676af23277fb6eedc15ffadd/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/121098"
   },
   {
    "id": "hasta-la-victoria-1972",
@@ -942,7 +978,10 @@ window.SOSA_DATA={
     "https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2786&disco=HASTA_LA_VICTORIA",
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
    ],
-   "hue": 2
+   "hue": 2,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4612f12379c7bc79aa6f08dd0829fa92/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/931430"
   },
   {
    "id": "si-se-calla-el-cantor-1973",
@@ -1021,7 +1060,10 @@ window.SOSA_DATA={
     "http://discogs.com/es/artist/333361-Mercedes-Sosa",
     "https://en.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 3
+   "hue": 3,
+   "coverUrl": "https://coverartarchive.org/release/e96b68ed-5be1-4d31-b0b1-5425e7b83202/11239746394-500.jpg",
+   "coverSource": "MusicBrainz Cover Art Archive",
+   "coverSourcePage": "https://musicbrainz.org/release/e96b68ed-5be1-4d31-b0b1-5425e7b83202"
   },
   {
    "id": "traigo-un-pueblo-en-mi-voz-1973",
@@ -1090,7 +1132,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/nd/758/20./traigo-un-pueblo-en-mi-voz-mercedes-sosa",
     "https://music.apple.com/us/album/traigo-un-pueblo-en-mi-voz/1496249614"
    ],
-   "hue": 4
+   "hue": 4,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1a/92/24/1a9224b5-5a6d-0d5e-e981-e525a0f29b54/20UMGIM02175.rgb.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music (mzstatic)",
+   "coverSourcePage": "https://music.apple.com/ar/album/traigo-un-pueblo-en-mi-voz/1496249614?uo=4"
   },
   {
    "id": "a-que-florezca-mi-pueblo-1975",
@@ -1169,7 +1214,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/nd/759/0/a-que-florezca-mi-pueblo-mercedes-sosa",
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8"
    ],
-   "hue": 5
+   "hue": 5,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1665e0847f5c6c7b40c7135fd6cd14ec/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/931450"
   },
   {
    "id": "disco-de-oro-1975",
@@ -1248,7 +1296,10 @@ window.SOSA_DATA={
     "https://andesnevados.blogspot.com/2011/09/mercedes-sosa-gracias-la-vida-espana.html",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 6
+   "hue": 6,
+   "coverUrl": "https://coverartarchive.org/release/1f4c1ac6-fb3d-47b7-be50-e6d94662d1be/9806585049-500.jpg",
+   "coverSource": "MusicBrainz Cover Art Archive",
+   "coverSourcePage": "https://musicbrainz.org/release/1f4c1ac6-fb3d-47b7-be50-e6d94662d1be"
   },
   {
    "id": "nino-de-manana-1975",
@@ -1288,7 +1339,10 @@ window.SOSA_DATA={
     "http://sonidosdemiargentina.blogspot.com/2011/08/mercedes-sosa-censurada.html",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 7
+   "hue": 7,
+   "coverUrl": "https://coverartarchive.org/release/e55c8962-539c-4058-9c36-78bf5dbe1f44/9806661314-500.jpg",
+   "coverSource": "MusicBrainz Cover Art Archive",
+   "coverSourcePage": "https://musicbrainz.org/release/e55c8962-539c-4058-9c36-78bf5dbe1f44"
   },
   {
    "id": "en-direccion-del-viento-1976",
@@ -1367,7 +1421,10 @@ window.SOSA_DATA={
     "https://www.discogs.com/es/master/634906-Mercedes-Sosa-Mercedes-Sosa",
     "https://www.cancioneros.com/nd/760/20/en-direccion-del-viento-mercedes-sosa"
    ],
-   "hue": 8
+   "hue": 8,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e44d40dce87579cdc6b653de94ecd1bc/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/116279182"
   },
   {
    "id": "marron-mercedes-sosa-live-1976",
@@ -1446,7 +1503,11 @@ window.SOSA_DATA={
     "http://discogs.com/es/artist/333361-Mercedes-Sosa",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 9
+   "hue": 9,
+   "coverUrl": "https://coverartarchive.org/release/54fb6b3e-0ddf-4144-9405-0a3249e345ff/28477332982-500.jpg",
+   "coverSource": "MusicBrainz Cover Art Archive",
+   "coverSourcePage": "https://musicbrainz.org/release/54fb6b3e-0ddf-4144-9405-0a3249e345ff",
+   "coverStyle": "transform:scale(1.14) translateY(3.5%)"
   },
   {
    "id": "mercedes-sosa-interpreta-a-atahualpa-yupanqui-1977",
@@ -1525,7 +1586,10 @@ window.SOSA_DATA={
     "https://www.folkloreclub.com.ar/artista.asp?idartista=8",
     "http://discogs.com/es/artist/333361-Mercedes-Sosa"
    ],
-   "hue": 0
+   "hue": 0,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/df502a9a0ef3ff1debf3e528f0c58921/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/931453"
   },
   {
    "id": "serenata-para-la-tierra-de-uno-1979",
@@ -1594,7 +1658,10 @@ window.SOSA_DATA={
     "https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2782&disco=SERENATA_PARA_LA_TIERRA_DE_UNO",
     "https://www.letras.com/mercedes-sosa/discografia/serenata-para-la-tierra-de-uno-1979/"
    ],
-   "hue": 1
+   "hue": 1,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a0/3c/45/a03c457b-97bb-059d-42a6-27dbc32db590/00602527426877.rgb.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music / iTunes Search API (mzstatic), album 1442533652",
+   "coverSourcePage": "https://music.apple.com/es/album/serenata-para-la-tierra-de-uno/1442533652?uo=4"
   },
   {
    "id": "gravado-ao-vivo-no-brasil-1980",
@@ -1682,7 +1749,10 @@ window.SOSA_DATA={
     "https://www.discogs.com/release/6115902-Mercedes-Sosa-Gravado-Ao-Vivo-No-Brasil",
     "https://www.letras.com/mercedes-sosa/discografia/mercedes-sosa-gravado-ao-vivo-no-brasil-1980/"
    ],
-   "hue": 2
+   "hue": 2,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6e00fa79671ef8fb370f3ed0b629f08e/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/496680331"
   },
   {
    "id": "a-quien-doy-1981",
@@ -1771,7 +1841,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/nd/763/0/aqui-ndoymercedessosa",
     "https://www.qobuz.com/ar-es/album/a-quien-doy-mercedes-sosa/ib1lsbdrwtpdb"
    ],
-   "hue": 3
+   "hue": 3,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b485981f5ca075ecac788081e196faa3/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/315684337"
   },
   {
    "id": "mercedes-sosa-en-argentina-1982",
@@ -1890,7 +1963,10 @@ window.SOSA_DATA={
     "https://es.wikipedia.org/wiki/Mercedes_Sosa",
     "https://andesnevados.blogspot.com/search?updated-max=2011-09-08T08:31:00-07:00&max-results=60&reverse-paginate=true"
    ],
-   "hue": 4
+   "hue": 4,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/de08090627aecc06e2ed59f5a42f5dc0/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/121055432"
   },
   {
    "id": "como-un-pajaro-libre-1983",
@@ -1964,7 +2040,10 @@ window.SOSA_DATA={
     "https://www.letras.com/mercedes-sosa/discografia/como-un-pajaro-libre-1983/",
     "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3663&disco=COMO_UN_PAJARO_LIBRE"
    ],
-   "hue": 5
+   "hue": 5,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/b45ef13171040ac874ee7263bb3e93d9/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/931452"
   },
   {
    "id": "mercedes-sosa-1983",
@@ -2038,7 +2117,10 @@ window.SOSA_DATA={
     "https://andesnevados.blogspot.com/2011/09/mercedes-sosa-83.html",
     "https://www.cancioneros.com/nd/757/20./mercedessosa83mercedessosa"
    ],
-   "hue": 6
+   "hue": 6,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e50c733aa3ff69e26862daccefc64b9c/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/1250626"
   },
   {
    "id": "recital-1983",
@@ -2117,7 +2199,10 @@ window.SOSA_DATA={
     "https://perrerac.org/album/mercedes-sosa-recital-1983/13574/",
     "https://www.cancioneros.com/nd/801/20/recitalmercedessosa"
    ],
-   "hue": 7
+   "hue": 7,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/34f1ebdf5d89a3e6fb2420cf2d217e9c/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/129468832"
   },
   {
    "id": "sera-posible-el-sur-1984",
@@ -2186,7 +2271,10 @@ window.SOSA_DATA={
     "https://www.letras.com/mercedes-sosa/discografia/sera-posible-el-sur-1984/",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 8
+   "hue": 8,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/4bbf058bbe848d6eb572fd1829fdd043/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/145270032"
   },
   {
    "id": "corazon-americano-1985",
@@ -2265,7 +2353,10 @@ window.SOSA_DATA={
     "https://perrerac.org/album/mercedes-sosa-leon-gieco-milton-nascimento-corazon-americano-1985/3791/",
     "http://es.wikipedia.org/wiki/Coraz%C3%B3n_americano_/_El_gran_concierto"
    ],
-   "hue": 9
+   "hue": 9,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/29/31/682931a9-c4d5-a854-a264-ee9036598e9e/00602527426907.rgb.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music / iTunes Search API (mzstatic), album 1442548126",
+   "coverSourcePage": "https://music.apple.com/es/album/coraz%C3%B3n-americano-live/1442548126?uo=4"
   },
   {
    "id": "vengo-a-ofrecer-mi-corazon-1985",
@@ -2334,7 +2425,10 @@ window.SOSA_DATA={
     "https://perrerac.org/album/mercedes-sosa-vengo-ofrecer-corazon-1985/5765/",
     "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2778&disco=VENGO_A_OFRECER_MI_CORAZ%26Oacute;N"
    ],
-   "hue": 0
+   "hue": 0,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/99bb0653d0430d70b001e68f9af2e50f/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/320918237"
   },
   {
    "id": "mercedes-sosa-86-1986",
@@ -2403,7 +2497,10 @@ window.SOSA_DATA={
     "https://www.deezer.com/es/album/908974",
     "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3664&disco=MERCEDES_SOSA_'86"
    ],
-   "hue": 1
+   "hue": 1,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/3381aada1f37f33114cb19435b6266cc/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/908974"
   },
   {
    "id": "mercedes-sosa-87-1987",
@@ -2472,7 +2569,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/nd/770/14/mercedes-sosa-87-mercedes-sosa",
     "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=3669&disco=MERCEDES_SOSA_'87"
    ],
-   "hue": 2
+   "hue": 2,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/11/5d/ff/115dfff0-1b7c-b043-9634-0d3716163eb7/00602527428000.rgb.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music (mzstatic)",
+   "coverSourcePage": "https://music.apple.com/es/album/mercedes-sosa-87/1442583317?uo=4"
   },
   {
    "id": "amigos-mios-1988",
@@ -2566,7 +2666,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/nd/771/0/amigos-mios-mercedes-sosa",
     "https://music.apple.com/ni/album/amigos-m%C3%ADos/1443295485"
    ],
-   "hue": 3
+   "hue": 3,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/aadd68219460d988c8fff05bc5522427/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/522252"
   },
   {
    "id": "live-in-europe-1989",
@@ -2645,7 +2748,10 @@ window.SOSA_DATA={
     "https://critiquebrainz.org/release-group/3834433a-f42e-3e4e-94a5-90ff211afc54",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 4
+   "hue": 4,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5240101cec418752ace791ab510e24a3/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer API cover_big, album 1121171",
+   "coverSourcePage": "https://www.deezer.com/album/1121171"
   },
   {
    "id": "de-mi-1991",
@@ -2729,7 +2835,10 @@ window.SOSA_DATA={
     "https://www.letras.com/mercedes-sosa/discografia/de-mi-1991/",
     "https://acordes.lacuerda.net/mercedes_sosa/canciones_y_momentos.shtml"
    ],
-   "hue": 5
+   "hue": 5,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/d754a123f0760b47d445944f59aa29f6/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/121099"
   },
   {
    "id": "30-anos-1993",
@@ -2848,7 +2957,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/nd/774/0/30-anos-mercedes-sosa",
     "https://www.deezer.com/mx/album/150710522"
    ],
-   "hue": 6
+   "hue": 6,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/613d8b9e5505f1dc0fdcab73cfda860d/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/150710522"
   },
   {
    "id": "sino-1993",
@@ -2928,7 +3040,10 @@ window.SOSA_DATA={
     "https://andesnevados.blogspot.com/2011/09/mercedes-sosa-sino.html",
     "https://www.letras.com/mercedes-sosa/discografia/sino-1992/"
    ],
-   "hue": 7
+   "hue": 7,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/c67bbf0d331f8e412046943768a28a1d/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/150706142"
   },
   {
    "id": "gestos-de-amor-1994",
@@ -3027,7 +3142,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/nd/776/0/gestos-de-amor-mercedes-sosa",
     "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2772&disco=GESTOS_DE_AMOR"
    ],
-   "hue": 8
+   "hue": 8,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/68ccfa47b5ab908785e2744f561c252d/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/230169"
   },
   {
    "id": "oro-1995",
@@ -3131,7 +3249,10 @@ window.SOSA_DATA={
     "https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2771&disco=ORO",
     "https://www.todomusica.org/mercedes_sosa/disco_oro.shtml"
    ],
-   "hue": 9
+   "hue": 9,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/da6cd5df4fd9482e541b4a55d9e9abab/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/259358132"
   },
   {
    "id": "escondido-en-mi-pais-1996",
@@ -3225,7 +3346,10 @@ window.SOSA_DATA={
     "https://www.todomusica.org/mercedes_sosa/disco_escondido_en_mi_pais_.shtml",
     "https://mail.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=2770&disco=ESCONDIDO_EN_MI_PA%26Iacute;S"
    ],
-   "hue": 0
+   "hue": 0,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/611313f251111b86fddf33c2a1b3e589/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/122257"
   },
   {
    "id": "alta-fidelidad-1997",
@@ -3304,7 +3428,10 @@ window.SOSA_DATA={
     "https://es.wikipedia.org/wiki/Alta_fidelidad_(%C3%A1lbum)",
     "https://www.cancioneros.com/nd/779/20/alta-fidelidad-mercedes-sosa"
    ],
-   "hue": 1
+   "hue": 1,
+   "coverUrl": "https://coverartarchive.org/release/ddc70a4b-6f84-46f0-9a82-8230509bb2da/3283729421-500.jpg",
+   "coverSource": "MusicBrainz Cover Art Archive, release ddc70a4b-6f84-46f0-9a82-8230509bb2da",
+   "coverSourcePage": "https://musicbrainz.org/release/ddc70a4b-6f84-46f0-9a82-8230509bb2da"
   },
   {
    "id": "the-best-of-mercedes-sosa-1997",
@@ -3393,7 +3520,10 @@ window.SOSA_DATA={
     "https://www.deezer.com/en/album/847432022",
     "https://www.allmusic.com/album/release/the-best-of-mercedes-sosa-mr0003703363"
    ],
-   "hue": 2
+   "hue": 2,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/6fc065121d1591240603f00649c47d2d/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer API cover_big, album 847432022",
+   "coverSourcePage": "https://www.deezer.com/album/847432022"
   },
   {
    "id": "al-despertar-1998",
@@ -3497,7 +3627,10 @@ window.SOSA_DATA={
     "https://www.cifraclub.com/mercedes-sosa/discografia/al-despertar-1998/",
     "https://www.oldiebutgoldie.com.ar/r/mercedes-sosa-al-despertar-8093673"
    ],
-   "hue": 3
+   "hue": 3,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/0d1de6124dbd319720e8f212d00942e0/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/216509"
   },
   {
    "id": "misa-criolla-1999",
@@ -3571,7 +3704,10 @@ window.SOSA_DATA={
     "https://www.deezer.com/en/album/123758",
     "https://www.discogs.com/release/3323697-Mercedes-Sosa-Misa-Criolla"
    ],
-   "hue": 4
+   "hue": 4,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/e54391b4f6d3e967d6de76a5bbac8718/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/123758"
   },
   {
    "id": "acustico-en-vivo-2002",
@@ -3710,7 +3846,10 @@ window.SOSA_DATA={
     "https://marcelosapunar.com/mercedes-sosa-6/",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 5
+   "hue": 5,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/88/48/b3/8848b38b-b7a8-75b5-574f-d09fc39d6b11/1963621268893_cover.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music",
+   "coverSourcePage": "https://music.apple.com/us/album/ac%C3%BAstico-en-vivo/1679678282?uo=4"
   },
   {
    "id": "argentina-quiere-cantar-2003",
@@ -3794,7 +3933,10 @@ window.SOSA_DATA={
     "https://www.deezer.com/mx/album/307533",
     "https://beta.critiquebrainz.org/release-group/f8a6af51-71b9-4271-8bb8-9658b3bacf26?l=fr"
    ],
-   "hue": 6
+   "hue": 6,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ca/36/83/ca368357-db58-536a-8e4c-444d73de690a/00724359074757.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music",
+   "coverSourcePage": "https://music.apple.com/us/album/argentina-quiere-cantar/721635029?uo=4"
   },
   {
    "id": "corazon-libre-2005",
@@ -3899,7 +4041,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/nd/940/20/corazon-libre-mercedes-sosa",
     "https://www.deezer.com/es/album/6521013"
    ],
-   "hue": 7
+   "hue": 7,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/5408fbed0f10a1c2f939c74c0ee91c59/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer API cover_big, album 6521013",
+   "coverSourcePage": "https://www.deezer.com/album/6521013"
   },
   {
    "id": "cantora-1-2009",
@@ -4003,7 +4148,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/nd/1987/20/cantora-1-mercedes-sosa",
     "https://music.apple.com/co/album/cantora/325187455"
    ],
-   "hue": 8
+   "hue": 8,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Features/e2/5f/56/dj.vrczdtib.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music / iTunes Search API (mzstatic), album 325187455",
+   "coverSourcePage": "https://music.apple.com/ar/album/cantora/325187455?uo=4"
   },
   {
    "id": "cantora-2-2009",
@@ -4118,7 +4266,10 @@ window.SOSA_DATA={
     "https://music.apple.com/hn/album/cantora-2/1566970564",
     "https://www.cancioneros.com/nd/2038/20/cantora-2-mercedes-sosa"
    ],
-   "hue": 9
+   "hue": 9,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/df/fa/e9dffaba-fa83-8fc8-f9de-ec89a46840ce/886449279623.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music",
+   "coverSourcePage": "https://music.apple.com/us/album/cantora-2/1566970564?uo=4"
   },
   {
    "id": "deja-la-vida-volar-en-gira-2010",
@@ -4221,7 +4372,10 @@ window.SOSA_DATA={
     "https://www.discogs.com/release/27438864-Mercedes-Sosa-Deja-La-Vida-Volar-En-Gira",
     "https://www.cmtv.com.ar/discos_letras/show.php?bnid=280&banda=Mercedes_Sosa&DS_DS=7216&disco=DEJA_LA_VIDA_VOLAR_-_EN_GIRA"
    ],
-   "hue": 0
+   "hue": 0,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/8aacc371be299df0f1305e1287cbed2f/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/934000"
   },
   {
    "id": "censurada-2011",
@@ -4315,7 +4469,10 @@ window.SOSA_DATA={
     "https://www.qobuz.com/co-es/album/censurada-edicion-definitiva-y-segui-cantando-mercedes-sosa/0060252777235",
     "https://www.deezer.com/mx/album/1296562"
    ],
-   "hue": 1
+   "hue": 1,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/9602012aa25a7bca371cdab4d93e4554/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/1296562"
   },
   {
    "id": "siempre-en-ti-2013",
@@ -4418,7 +4575,10 @@ window.SOSA_DATA={
     "https://www.discogs.com/release/8347948-Mercedes-Sosa-Siempre-En-Ti",
     "http://vocesdelapatriagrande.blogspot.com/2020/06/mercedes-sosa-edicion-definitiva.html"
    ],
-   "hue": 2
+   "hue": 2,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/1c/98/f31c98a3-ed92-a05d-f125-cbecbbc66dec/23UMGIM62079.rgb.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music (mzstatic)",
+   "coverSourcePage": "https://music.apple.com/us/album/siempre-en-t%C3%AD/1823687967?uo=4"
   },
   {
    "id": "angel-2014",
@@ -4512,7 +4672,10 @@ window.SOSA_DATA={
     "https://www.cancioneros.com/in.php?NM=2&XX=3567&DATA=1795993200",
     "https://es.wikipedia.org/wiki/Mercedes_Sosa"
    ],
-   "hue": 3
+   "hue": 3,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/f94fb69f6a5e2eccc3635b824cefa804/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/8877579"
   },
   {
    "id": "lucerito-2015",
@@ -4601,7 +4764,10 @@ window.SOSA_DATA={
     "https://www.deezer.com/es/album/10764270",
     "https://www.cmtv.com.ar/noticias/noticia_completa.php?bnid=280&nid=17353&artista=Mercedes_Sosa&titulo=Lucerito"
    ],
-   "hue": 4
+   "hue": 4,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/fd/57/ec/fd57ec88-4a12-5156-ad17-601befa12270/886445324686.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music",
+   "coverSourcePage": "https://music.apple.com/us/album/lucerito/1016221035?uo=4"
   },
   {
    "id": "en-vivo-en-el-gran-rex-2006-2024",
@@ -4750,7 +4916,10 @@ window.SOSA_DATA={
     "https://beta.critiquebrainz.org/release-group/9968d7a4-6eaa-4f37-8c32-e37059197064?l=ru",
     "https://inamu.musica.ar/mercedes-sosa-gran-rex-vinilo"
    ],
-   "hue": 5
+   "hue": 5,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/06/e1/3106e125-334c-1f48-658f-33348c39efee/8721093555285.png/500x500bb.jpg",
+   "coverSource": "Apple Music",
+   "coverSourcePage": "https://music.apple.com/us/album/en-vivo-en-el-gran-rex-2006-en-vivo/1761952609?uo=4"
   },
   {
    "id": "mercedes-sosa-en-nueva-york-1974-2024",
@@ -4879,7 +5048,10 @@ window.SOSA_DATA={
     "https://lefcasademusica.com/productos/mercedes-sosa-en-new-york-1974-cd-nuevo",
     "https://www.allmusic.com/album/mercedes-sosa-en-new-york-1974-mw0004382564"
    ],
-   "hue": 6
+   "hue": 6,
+   "coverUrl": "https://coverartarchive.org/release/eed40bdd-837a-4f82-abf4-75f1d6fc6338/43966865277-500.jpg",
+   "coverSource": "MusicBrainz Cover Art Archive",
+   "coverSourcePage": "https://musicbrainz.org/release/eed40bdd-837a-4f82-abf4-75f1d6fc6338"
   },
   {
    "id": "suiza-1980-remastering-2025-2025",
@@ -4963,7 +5135,10 @@ window.SOSA_DATA={
     "https://www.diariodecultura.com.ar/musica/publicaron-un-disco-inedito-de-mercedes-sosa-durante-su-exilio-en-suiza-todos-los-detalles-del-material/",
     "https://lavereda.com.ar/mercedes-sosa-y-el-concierto-oculto-de-suiza-1980/"
    ],
-   "hue": 7
+   "hue": 7,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/b0/0c/e6b00c71-9dfa-052f-e25d-50f0813645d8/1963624082694_cover.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music",
+   "coverSourcePage": "https://music.apple.com/us/album/suiza-1980-remastering-2025/1858095825?uo=4"
   },
   {
    "id": "romance-de-la-muerte-de-juan-lavalle-1965",
@@ -5053,7 +5228,10 @@ window.SOSA_DATA={
     "https://www.mercedessosa.org/biografia/"
    ],
    "hue": 8,
-   "appendix": true
+   "appendix": true,
+   "coverUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/4a/d8/7d/4ad87d69-48aa-3af6-4c95-04f9f8db2c41/888608640640.jpg/500x500bb.jpg",
+   "coverSource": "Apple Music (mzstatic)",
+   "coverSourcePage": "https://music.apple.com/us/album/romance-de-la-muerte-de-juan-lavalle/829417552?uo=4"
   },
   {
    "id": "el-santo-de-la-espada-1970",
@@ -5186,7 +5364,10 @@ window.SOSA_DATA={
     "https://andesnevados.blogspot.com/2011/11/mercedes-sosa-guemes-la-tierra-en-armas.html"
    ],
    "hue": 0,
-   "appendix": true
+   "appendix": true,
+   "coverUrl": "https://cdn-images.dzcdn.net/images/cover/1acebb2af36662ed8840e36e9a0305e4/500x500-000000-80-0-0.jpg",
+   "coverSource": "Deezer",
+   "coverSourcePage": "https://www.deezer.com/album/897395"
   },
   {
    "id": "o-cio-da-terra-1977",

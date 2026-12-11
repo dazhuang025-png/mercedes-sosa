@@ -22,7 +22,10 @@ h2{color:var(--terra);margin-top:1.6em}
 .lede{font-size:1.08rem}
 .muted{color:var(--muted)} .tag{display:inline-block;background:#ecd9ba;border-radius:999px;padding:1px 10px;font-size:.85rem;margin-right:6px}
 .hero{display:grid;grid-template-columns:280px 1fr;gap:26px;align-items:start;margin:18px 0}
-.cover{border-radius:14px;min-height:280px;padding:22px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 10px 30px rgba(59,36,22,.25)}
+.cover{position:relative;overflow:hidden;border-radius:14px;min-height:280px;aspect-ratio:1/1;padding:22px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 10px 30px rgba(59,36,22,.25);border:1px solid var(--terra2)}
+.cover-fallback{position:relative;z-index:0}
+.cover.has-cover{padding:0;background:#e8d9bd}
+.cover.has-cover img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 .cover .es{font-size:1.55rem;font-weight:700;line-height:1.35}.cover .cn{font-size:1.05rem;opacity:.95}.cover .yr{opacity:.85}
 .g0{background:linear-gradient(150deg,#a64b2a,#6e2f1a)}.g1{background:linear-gradient(150deg,#c97b4a,#8a4b24)}
 .g2{background:linear-gradient(150deg,#8a6d3b,#5c4520)}.g3{background:linear-gradient(150deg,#b5542d,#74351f)}
@@ -31,7 +34,9 @@ h2{color:var(--terra);margin-top:1.6em}
 .g8{background:linear-gradient(150deg,#8c4a32,#552a1e)}.g9{background:linear-gradient(150deg,#b87a45,#77502a)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px;margin:18px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink)}
-.card .cover{min-height:150px;border-radius:0;box-shadow:none;padding:14px}.card .cover .es{font-size:1.05rem}
+.card .cover{min-height:0;aspect-ratio:1/1;border-radius:0;border:0;border-bottom:1px solid var(--line);box-shadow:none;padding:14px}.card .cover.has-cover{padding:0}.card .cover .es{font-size:1.05rem}
+.hero .cover{width:100%;max-width:320px}
+@media(max-width:820px){.hero .cover{max-width:min(320px,100%)}}
 .card .meta{padding:10px 14px;font-size:.92rem}
 ol.tracks{padding-left:1.6em}ol.tracks li{margin:.35em 0}
 .note{background:#f7e6c8;border-left:4px solid var(--terra2);padding:10px 16px;border-radius:0 10px 10px 0}

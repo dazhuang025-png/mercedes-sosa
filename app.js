@@ -10,7 +10,11 @@ const mainAlbums=albums.filter(a=>!a.appendix), appendixAlbums=albums.filter(a=>
 const countType=t=>mainAlbums.filter(a=>a.type===t).length;
 const totalTracks=mainAlbums.reduce((n,a)=>n+a.tracks.length,0);
 const featured=albums.find(a=>a.id==="mercedes-sosa-en-argentina-1982");
-function cover(a,cls="cover"){return `<div class="${cls} g${a.hue}" aria-hidden="true"><div class="yr">${a.year} · ${esc(typeName[a.type])}</div><div class="es">${esc(a.title)}</div><div class="cn">${esc(a.cn)}</div></div>`}
+function cover(a,cls="cover"){
+  const fallback=`<div class="cover-fallback" aria-hidden="true"><div class="yr">${a.year} · ${esc(typeName[a.type])}</div><div class="es">${esc(a.title)}</div><div class="cn">${esc(a.cn)}</div></div>`;
+  if(!a.coverUrl)return `<div class="${cls} g${a.hue}">${fallback}</div>`;
+  return `<div class="${cls} has-cover g${a.hue}">${fallback}<img src="${esc(a.coverUrl)}" alt="${esc(a.title)}（${esc(a.cn)}）专辑封面" loading="lazy" decoding="async" ${a.coverStyle?` style="${esc(a.coverStyle)}"`:""} referrerpolicy="no-referrer" onerror="this.remove()"></div>`;
+}
 function trackList(a){
   if(!a.tracks.length)return `<div class="note">本条目不列曲目。${a.note?esc(a.note):""}</div>`;
   return `<ol class="tracks">${a.tracks.map(t=>{
@@ -55,6 +59,7 @@ function albumPage(a){
   <h1>${esc(a.title)}</h1><p class="lede">${esc(a.cn)}</p>
   <p class="muted">${a.year} · 厂牌：${esc(a.label)}</p>
   ${a.intro?`<p>${esc(a.intro)}</p>`:""}${a.note?`<p class="note">${esc(a.note)}</p>`:""}
+  ${a.coverUrl?`<p class="muted cover-credit">封面缩略图仅作唱片目录识别，版权归唱片公司／权利方；图源：${a.coverSourcePage?`<a href="${esc(a.coverSourcePage)}" target="_blank" rel="noopener noreferrer">${esc(a.coverSource||"外部图源")} ↗</a>`:esc(a.coverSource||"外部图源")}。</p>`:`<p class="muted cover-credit">暂未找到经核实的真实封面图源，故保留文字占位，不以其他专辑封面或生成图冒充。</p>`}
   </div></div><h2>曲目${a.tracks.length?`（${a.tracks.length}首）`:""}</h2>${trackList(a)}
   ${a.sources&&a.sources.length?`<h2>资料来源</h2><ul>${a.sources.map(u=>{let h=u;try{h=new URL(u).hostname}catch(e){}return `<li><a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(h)} ↗</a></li>`}).join("")}</ul><p class="muted">曲目顺序以原始 LP／CD 版为准；版本差异见上方说明。中文译名为本站暂译。</p>`:""}`;
 }
