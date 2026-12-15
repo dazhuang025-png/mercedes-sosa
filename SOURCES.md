@@ -991,3 +991,14 @@
 - **Chacarera del olvidao**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。
 - **Solo para mí**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。词曲分工据专辑署名惯例，待核实。
 - **Entrevista**：访谈口述曲目，无歌词；未核实访谈逐字稿，内容构成据专辑介绍概括。
+
+## 2026-12-15 完整中西对照升级记录
+
+复核 6 首原标公有领域/传统民谣歌曲的依据与索萨演唱版本，5 首升级为完整中西对照（西语原文逐段＋中文全译，格式同《Duerme, negrito》），站内完整对照共 7 首：
+
+- **La cuartelera**：西班牙国家图书馆（BNE）《Romance de la muerte de Juan Lavalle》目录标注“tradicional”，并注明组曲音乐出自 Eduardo Falú、唯此曲例外（datos.bne.es/edicion/a7254628）；吉他文献称生于 19 世纪战场、法卢搜集编曲。歌词取 LaCuerda/Folklore del Norte 所载法卢版。组曲中由法卢演唱。
+- **Quien te amaba ya se va**：Cancioneros 索萨版署 Popular；阿根廷教育部 Educ.ar 标注“Anónimo popular，recopilación Alberto Rodríguez”；唱片目录作 Popular Tradicional / Alberto Rodríguez Escudero（搜集者）。歌词取 Cancioneros 索萨版。
+- **Viva Jujuy**：TodoTango 称 Rafael Rossi 为“recopilación del bailecito”；民谣文献标注“Anónimo popular recopilado por Rafael Rossi”。歌词与段落顺序、异文（joyita mía / tú eres mi vida）取 Cancioneros 索萨版注记。
+- **La arribeña**：唱片目录署 Popular Tradicional / Atahualpa Yupanqui，尤潘基为搜集编曲（1944 年已有 Dúo Benítez-Pacheco 录音）。歌词取 Cancioneros/Letras 所载版本，piedral 拼法从 Cancioneros。
+- **El día que me quieras**：词 Alfredo Le Pera、曲 Carlos Gardel，1935 年 6 月 24 日同逝于空难；阿根廷著作权法作者身后 70 年，保护期已届满（另有资料称 1965 年已入公有领域、权利金延至 2005 年）。歌词含朗诵段，取 LetrasTango/Cifra Club 所载全曲。
+- **Drume negrito（未升级）**：1975 年 EP《Niño de mañana》该轨归属仍查不清——多份目录作 Eliseo Grenet 的《Drume negrita》（与 1976 年同名曲可能为同一首），且该曲作者另有 Ernesto Grenet（1908–1981）/Nicolás Guillén 诗作之说；与尤潘基采集的传统摇篮曲《Duerme negrito》是两首不同的歌。依据不足，保留原逐段译述，copyright 字段已改为如实存疑说明，待核对 EP 实物唱片。

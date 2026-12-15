@@ -7849,19 +7849,35 @@ window.SOSA_DATA={
    "keyLineCn": "兵营姑娘",
    "lyricsUrl": "https://chords.lacuerda.net/eduardo_falu/la_cuartelera",
    "lyricsSource": "LaCuerda",
-   "copyright": "传统民谣，公共领域（依据：唱片内页及 BNE 目录标注 zamba tradicional）",
+   "copyright": "传统民谣，公共领域（西班牙国家图书馆目录标注 tradicional；19世纪战场歌谣，Eduardo Falú 搜集编曲）；逐段大意中附完整中西对照",
    "verseGuide": [
     {
+     "part": "说明",
+     "text": "传统桑巴（zamba tradicional），西班牙国家图书馆（BNE）《Romance de la muerte de Juan Lavalle》目录明确标注“tradicional”，并注明组曲音乐出自 Eduardo Falú、唯此曲例外；吉他文献称它生于19世纪阿根廷战场，由法卢搜集并以吉他编曲唱红。组曲中此曲由法卢演唱。以下为完整中西对照，演唱时每段末两句常重复。"
+    },
+    {
      "part": "第一段",
-     "text": "炮兵在炮旁单膝跪地，勇敢奔赴战争；号角响起，外国的手想降下我们的旗。"
+     "text": "Somos los artilleros / que a la par del cañón / echan rodilla en tierra, / los que a la guerra van con valor. ——我们是炮兵，在大炮旁单膝跪地，是勇敢奔赴战场的人。"
+    },
+    {
+     "part": "第一段（续）",
+     "text": "Es que ha sonao el clarín / y allá voy a luchar; / peligra nuestra bandera, / mano extranjera la quiere arriar. ——号角已经响起，我要去那里战斗；我们的旗帜危急，外国的手想把它降下。（sonao 为口语化的 sonado）"
     },
     {
      "part": "副歌",
-     "text": "山后日出时，兵营桑巴将看着旗帜飘扬。"
+     "text": "Cuando detrás de los cerros alumbra el sol, / la zamba cuartelera a mi bandera verá flamear. ——当太阳在群山背后亮起，兵营桑巴将看着我的旗帜飘扬。"
     },
     {
      "part": "第二段",
-     "text": "他生于萨尔塔，是古埃梅斯之子，愿为祖国洒血；炮将轰鸣，他却不愿留爱人独处，怕被遗忘。"
+     "text": "Salta en mi cuna, sí, / de Güemes hijo soy; / por mi patria argentina / con gusto siempre la sangre doy. ——萨尔塔是我的摇篮，是的，我是古埃梅斯之子；为了我的祖国阿根廷，我甘愿随时献出鲜血。"
+    },
+    {
+     "part": "第二段（续）",
+     "text": "El quinto ya va a partir / y el cañón va a tronar. / No quiero dejarte sola, mi negra, / porque me has de olvidar. ——第五部队就要出发，大炮将要轰鸣。我不想留你一人，我的姑娘，因为你会把我忘掉。（mi negra 为亲昵称呼）"
+    },
+    {
+     "part": "副歌（再）",
+     "text": "Cuando detrás de los cerros alumbra el sol, / la zamba cuartelera a mi bandera verá flamear. ——当太阳在群山背后亮起，兵营桑巴将看着我的旗帜飘扬。"
     }
    ]
   },
@@ -9201,15 +9217,27 @@ window.SOSA_DATA={
    "keyLineCn": "若听见钟声敲响，别问谁死了。",
    "lyricsUrl": "https://www.cancioneros.com/letras/cancion/8178/quien-te-amaba-ya-se-va-mercedes-sosa",
    "lyricsSource": "Cancioneros.com",
-   "copyright": "传统民谣，公共领域（Cancioneros 署 Popular，专辑资料亦作民间歌）",
+   "copyright": "传统民谣，公共领域（Cancioneros 署 Popular；阿根廷教育部 Educ.ar 标注“Anónimo popular”，Alberto Rodríguez 搜集）；逐段大意中附完整中西对照",
    "verseGuide": [
     {
+     "part": "说明",
+     "text": "库约地区流传的托纳达（tonada），作者佚名：Cancioneros 索萨版署“Popular（民间）”，阿根廷教育部 Educ.ar 的乐谱资源标注“Anónimo popular（民间佚名），Alberto Rodríguez 搜集”；唱片目录中 Rodríguez Escudero 的署名是搜集者。以下按索萨演唱版本完整对照。"
+    },
+    {
      "part": "第一段",
-     "text": "爱你的人就要走了，因为另一个人已经来了。你的折磨结束了，你讨厌的人要走了，因为另一个人已经来了。"
+     "text": "Quien te amaba ya se va, / quien te amaba ya se va, / supuesto que otro ha venido. ——爱你的人就要走了，爱你的人就要走了，因为另一个人已经来了。"
+    },
+    {
+     "part": "第一段（续）",
+     "text": "Se acabaron tus tormentos, / ya se va tu aborrecido, / supuesto que otro ha venido. ——你的折磨结束了，你讨厌的人就要走了，因为另一个人已经来了。"
     },
     {
      "part": "第二段",
-     "text": "若听见钟声敲响，别问谁死了：我的爱不在身边，死的还能是谁？别问谁死了。门多萨万岁，我美丽的库约故乡。"
+     "text": "Si sienten doblar campanas, / no pregunten quién murió. / Que estando mi amor ausente, / quién ha de ser sino yo, / no pregunten quién murió. ——若听见钟声敲响，别问谁死了。我的爱不在身边，死的还能是谁？别问谁死了。"
+    },
+    {
+     "part": "结尾",
+     "text": "Que viva Mendoza viva, / que viva Mendoza viva, / mi hermosa tierra cuyana. ——门多萨万岁，门多萨万岁，我美丽的库约故乡。"
     }
    ]
   },
@@ -9257,15 +9285,27 @@ window.SOSA_DATA={
    "keyLineCn": "胡胡伊万岁！普纳万岁！我的爱人万岁！",
    "lyricsUrl": "https://www.cancioneros.com/letras/cancion/8268/viva-jujuy-mercedes-sosa",
    "lyricsSource": "Cancioneros.com",
-   "copyright": "传统民谣，公共领域（流媒体标 Popular Tradicional，Rafael Rossi 编曲）",
+   "copyright": "传统民谣，公共领域（民间佚名，Rafael Rossi 搜集整理）；逐段大意中附完整中西对照",
    "verseGuide": [
     {
+     "part": "说明",
+     "text": "胡胡伊流传的拜莱西托（bailecito），民间佚名：TodoTango 称 Rafael Rossi 的贡献是“搜集”（recopilación）这首拜莱西托，民谣文献亦标注“Anónimo popular recopilado por Rafael Rossi（民间佚名，罗西搜集）”。以下按索萨演唱的段落顺序完整对照；她唱“joyita mía（我的小宝贝）”“tú eres mi vida（你是我的生命）”，其他版本有“coyita mía”“tú eres mi dueña”等异文。"
+    },
+    {
      "part": "第一段",
-     "text": "胡胡伊万岁，胡胡伊姑娘的美丽万岁；我褐肤姑娘乌黑的辫子万岁。乌马瓦卡的褐肤姑娘，不要离开我的爱，你是我的主人。"
+     "text": "¡Viva Jujuy y la hermosura / de las jujeñas! / ¡Vivan las trenzas bien renegridas / de mi morena! ——胡胡伊万岁，胡胡伊姑娘的美丽万岁！我褐肤姑娘乌黑的辫子万岁！"
+    },
+    {
+     "part": "第一段（续）",
+     "text": "De mi morena, / joyita mía… / No te separes de mis amores; / tú eres mi vida. ——我的褐肤姑娘，我的小宝贝……不要离开我的爱，你是我的生命。"
     },
     {
      "part": "第二段",
-     "text": "胡胡伊万岁，普纳万岁，我的爱人万岁，我峡谷彩绘的山峦万岁。乌马瓦卡的峡谷啊，不要离开我的爱，你是我的主人。"
+     "text": "¡Viva Jujuy! ¡Viva la Puna! / ¡Viva mi amada! / ¡Vivan los cerros pintarrajeados / de mi quebrada! ——胡胡伊万岁！普纳高原万岁！我的爱人万岁！我峡谷里彩绘般的山峦万岁！"
+    },
+    {
+     "part": "第二段（续）",
+     "text": "De mi quebrada, / humahuaqueña… / No te separes de mis amores; / tú eres mi dueña. ——我乌马瓦卡的峡谷啊……不要离开我的爱，你是我的主人。"
     }
    ]
   },
@@ -11881,7 +11921,7 @@ window.SOSA_DATA={
    "keyLineCn": "睡吧，睡吧，小黑孩／你妈妈在田里干活",
    "lyricsUrl": "https://es.wikipedia.org/wiki/Duerme_negrito",
    "lyricsSource": "维基百科（西语）",
-   "copyright": "传统民谣，公共领域（尤潘基自述为加勒比地区传统歌谣、由其采集传播）",
+   "copyright": "归属存疑，暂不作完整对照（1975年EP该轨多份目录作 Eliseo Grenet 的《Drume negrita》，与尤潘基采集的传统摇篮曲《Duerme negrito》可能为两首不同的歌，待核对唱片）",
    "verseGuide": [
     {
      "part": "第一段",
@@ -12577,15 +12617,35 @@ window.SOSA_DATA={
    "keyLineCn": "高原小桑巴／你从哪里来？",
    "lyricsUrl": "https://www.letras.com/atahualpa-yupanqui/850442/traduction-francaise.html",
    "lyricsSource": "Letras.com",
-   "copyright": "传统民谣，公共领域（多份目录署 Popular Tradicional，尤潘基整理）",
+   "copyright": "传统民谣，公共领域（唱片目录署 Popular Tradicional，Atahualpa Yupanqui 搜集编曲）；逐段大意中附完整中西对照",
    "verseGuide": [
     {
+     "part": "说明",
+     "text": "阿根廷西北传统桑巴：多份唱片目录标注“Popular Tradicional（民间传统）／Atahualpa Yupanqui”，尤潘基的角色是搜集与编曲（recopilación y arreglo），1944年已有他人录音。以下按索萨演唱版本完整对照；演唱时每段末句常重复，副歌末尾有些版本加一声“¡aura!”（来啊，助兴的呼喊）。"
+    },
+    {
      "part": "第一段",
-     "text": "歌者问高原小桑巴：你从哪里来？谁知道你将哭诉怎样的缺席与乡愁。"
+     "text": "Zambita arribeña, / ¿de dónde vendrás? / Quién sabe qué ausencias / y qué nostalgias llorarás. ——高原小桑巴，你从哪里来？谁知道你将哭诉怎样的缺席与乡愁。"
+    },
+    {
+     "part": "第一段（续）",
+     "text": "Allá en las quebradas / y en el pajonal / se estira tu canto / como un lamento del piedral. ——在那峡谷与茅草原上，你的歌声伸展开来，像石滩上传来的哀诉。"
+    },
+    {
+     "part": "副歌",
+     "text": "Por esos cerros se llevan los vientos / los tristes acentos de mi soledad. / A veces el llanto se vuelve canto / en el andar. ——风从那些山间带走我孤独的悲声。有时，哭泣在行走中变成了歌唱。"
     },
     {
      "part": "第二段",
-     "text": "他说想忘记你，高原小桑巴，却不可能，我的宝贝；你的形象追随着我，如同桑巴带着一段回忆。"
+     "text": "Zambita arribeña, / tal vez un amor / te dio la tristeza / que en estos tiempos sufro yo. ——高原小桑巴，也许是一段爱情给了你悲伤，而如今承受这悲伤的是我。"
+    },
+    {
+     "part": "第二段（续）",
+     "text": "Caminos andando, / quién sabe por qué, / igual que la zamba, / con un recuerdo viviré. ——在路上走着，谁知道为什么；像这首桑巴一样，我将带着一段回忆活下去。"
+    },
+    {
+     "part": "副歌（再）",
+     "text": "Por esos cerros se llevan los vientos / los tristes acentos de mi soledad. / A veces el llanto se vuelve canto / en el andar. ——风从那些山间带走我孤独的悲声。有时，哭泣在行走中变成了歌唱。"
     }
    ]
   },
@@ -13133,19 +13193,39 @@ window.SOSA_DATA={
    "keyLineCn": "你爱我的那一天 / 那朵装点的玫瑰",
    "lyricsUrl": "https://www.cifraclub.com/carlos-gardel/el-dia-que-me-quieras/letra/",
    "lyricsSource": "Cifra Club",
-   "copyright": "公共领域（词曲作者均卒于1935年，保护期已届满）",
+   "copyright": "公共领域（词 Alfredo Le Pera、曲 Carlos Gardel，均卒于1935年；按阿根廷著作权法保护期已届满）；逐段大意中附完整中西对照",
    "verseGuide": [
     {
-     "part": "第一段",
-     "text": "你的叹息抚摸我的梦，黑眼睛望着我时生活欢笑，你的轻笑如歌、抚平伤口，一切都被遗忘。"
+     "part": "说明",
+     "text": "1935年同名电影主题歌，Alfredo Le Pera 作词、Carlos Gardel 作曲，歌词化用墨西哥诗人 Amado Nervo 的同名诗。两人1935年6月24日在同一场空难中去世；按阿根廷著作权法（作者身后70年），保护期已届满。以下为全曲完整中西对照，包括中间的朗诵段。"
+    },
+    {
+     "part": "引子",
+     "text": "Acaricia mi ensueño / el suave murmullo de tu suspirar; / ¡cómo ríe la vida / si tus ojos negros me quieren mirar! ——你叹息的轻柔低语抚摸着我的梦；当你的黑眼睛愿意望着我，生活笑得多么欢畅！"
+    },
+    {
+     "part": "引子（续）",
+     "text": "Y si es mío el amparo / de tu risa leve, que es como un cantar, / ella aquieta mi herida: / ¡todo, todo se olvida! ——若你如歌的轻笑成为我的庇护，它便抚平我的伤口：一切，一切都被遗忘！"
     },
     {
      "part": "副歌",
-     "text": "你爱我的那天，玫瑰盛装、钟声宣告你属于我，喷泉诉说爱情；夜里星星嫉妒、萤火虫守望。"
+     "text": "El día que me quieras, / la rosa que engalana / se vestirá de fiesta / con su mejor color. / Al viento las campanas / dirán que ya eres mía, / y locas las fontanas / me contarán tu amor. ——你爱我的那一天，装点的玫瑰将穿上节日的盛装，披上它最美的颜色。风中的钟声将宣告你已属于我，欢腾的喷泉将向我诉说你的爱。"
+    },
+    {
+     "part": "副歌（续）",
+     "text": "La noche que me quieras, / desde el azul del cielo, / las estrellas celosas / nos mirarán pasar; / y un rayo misterioso / hará nido en tu pelo, / luciérnaga curiosa / que verá… ¡que eres mi consuelo! ——你爱我的那一夜，嫉妒的星星将从蔚蓝的天空看着我们走过；一道神秘的光将在你发间筑巢，那是好奇的萤火虫，它将看见……你就是我的慰藉！"
     },
     {
      "part": "朗诵段",
-     "text": "那一天只有和谐，黎明清澈、清泉欢畅，歌唱的鸟儿也会把琴弦变甜。"
+     "text": "El día que me quieras / no habrá más que armonías; / será clara la aurora / y alegre el manantial. / Traerá quieta la brisa / rumor de melodías, / y nos darán las fuentes / su canto de cristal. ——你爱我的那一天，世间只剩下和谐；黎明将清澈，泉水将欢畅。宁静的微风将带来旋律的低语，喷泉将献给我们水晶般的歌声。"
+    },
+    {
+     "part": "结尾",
+     "text": "El día que me quieras / endulzará sus cuerdas / el pájaro cantor; / florecerá la vida, / no existirá el dolor… ——你爱我的那一天，歌唱的鸟儿将让它的琴弦变得甜美；生命将开花，痛苦将不复存在……"
+    },
+    {
+     "part": "副歌（再）",
+     "text": "La noche que me quieras, / desde el azul del cielo, / las estrellas celosas / nos mirarán pasar; / y un rayo misterioso / hará nido en tu pelo, / luciérnaga curiosa / que verá… ¡que eres mi consuelo! ——你爱我的那一夜，嫉妒的星星将从蔚蓝的天空看着我们走过；一道神秘的光将在你发间筑巢，那是好奇的萤火虫，它将看见……你就是我的慰藉！"
     }
    ]
   },
