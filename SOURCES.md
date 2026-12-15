@@ -737,3 +737,257 @@
 | El Santo de la Espada（1970） | 暂缺，渐变占位 | — |
 | Güemes（1971） | Deezer | https://www.deezer.com/album/897395 |
 | O Cio da Terra（1977） | 暂缺，渐变占位 | — |
+
+
+## 2026-12-15 全曲目补齐记录
+
+- 新增 472 条歌曲档案（502 条总计，含必听 30 首；806 首曲目条目映射到 500 首不同的歌）。逐首核词曲作者与原歌词链接：458 首有外链、44 首无可靠原文页而留空（页面如实说明）。链接批量检查：439 个不同 URL 中 293 个直连返回 200，其余多为 Letras.com／Cifra Club 对机器访问的 403 防护，页面本身经搜索索引与逐首打开核实存在。
+- 变体题名归一：Duerme negrita→Duerme, negrito（必听）、La chacarera del 55→Chacarera del 55（必听）、Galopa Murrieta→Galopa, Murieta、La simple→Solo pa' bailarla、A veces canta en milongas→Y la milonga lo sabe。
+- 封面仍为 60/62：《El Santo de la Espada》《O Cio da Terra》2026-12-15 复查仍无稳定可核实图源，保留文字占位。
+- 以下 245 条存疑／消歧说明为撰写时记录（作者署名异文、版本差异、链接为含歌词引文的文章页等），供后续复核；公开页面只呈现核实后的结论与必要的如实说明。
+
+- **El jangadero**：部分唱片目录将1965年版误记为 Jaime Dávalos–Eduardo Falú 的《Canción del jangadero》，经核为错误记载；两次出现均按 Ramón Ayala 版处理。
+- **La de los humildes**：又名《Zamba de los humildes》。
+- **Recuerdos del Paraguay**：Portal Guaraní 上同作者的《Recuerdos》是另一首歌，勿混。
+- **Aparicio Sosa**：链接为评论文章，含该曲歌词引文，非完整歌词页；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。
+- **Cielo enlutado**：链接为评论文章，含该曲歌词引文，非完整歌词页；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。歌词含历史 coplas 成分，整体按受保护处理。
+- **El sueño de Celedonio Olmos**：未找到可靠歌词原文，逐段大意据公开介绍概括；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。关键句据公开评论引文。
+- **Elegía por la muerte de un guerrero**：未找到可靠歌词原文，逐段大意据公开介绍概括；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。未找到确证歌词短引，关键句暂用标题语。
+- **Guarda mi llanto**：未找到可靠歌词原文，逐段大意据公开介绍概括；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。关键句据公开评论引文。
+- **Ki Chororo**：歌名亦拼作 Ky chororo。
+- **La cuartelera**：又名《La Artillera》；组曲中由法卢演唱，索萨未演唱。
+- **La última retirada**：未找到可靠歌词原文，逐段大意据公开介绍概括；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。未找到确证歌词短引，关键句暂用标题语。
+- **Marcha de los derrotados**：未找到可靠歌词原文，逐段大意据公开介绍概括；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。未找到确证歌词短引，关键句暂用标题语。
+- **María de los Dolores**：未找到可靠歌词原文，逐段大意据公开介绍概括；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。未找到确证歌词短引，关键句暂用标题语。
+- **Palomita del valle**：链接为评论文章，含该曲歌词引文，非完整歌词页；本曲为索萨在组曲中演唱的 vidalita，后亦收入其他专辑。
+- **Poncho celeste**：链接为评论文章，含该曲歌词引文，非完整歌词页；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。
+- **Quebracho Herrado**：未找到可靠歌词原文，逐段大意据公开介绍概括；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。未找到确证歌词短引，关键句暂用标题语。
+- **Tierra milenaria**：未找到可靠歌词原文，逐段大意据公开介绍概括；本曲为组曲段落，索萨未演唱（法卢演唱、萨瓦托朗诵）。未找到确证歌词短引，关键句暂用标题语。
+- **Zamba del riego**：副歌首词有 Morada/Dorada 异文。
+- **Canción para mi América**：不同版本有 esperando/gritando 等异文。
+- **Chayita del vidalero**：链接为他人演唱版歌词页，歌词相同。
+- **Esto azul**：个别学术表格将词曲均记为 Lima Quintana，唱片署名为 Lima Quintana 词、Eduardo Aragón 曲，此处以唱片署名为准。
+- **La solitaria**：部分网络目录误记作者为 Luigi Jusid，唱片署名与歌词页均为 Moncho Miérez。
+- **Monte chaqueño**：唱片署名为 Kelo Palacios；另有说法称词曲为 José María Tolosa，且 La Callejera 有同名异歌（歌词完全不同），此处 occurrences 归 Palacios 版。
+- **Para mañana**：部分网络目录误记作者为 Hermanos Núñez，唱片署名为 Moncho Miérez。
+- **Quiero ser luz**：作者病中写作、不久去世的说法版本不一，细节待核。
+- **Zamba al zafrero**：链接为作者专题文章，含完整歌词引文。
+- **Zamba del chaguanco**：中文名暂译“查关科”，2002年版作“查瓜恩科”，系同一词 chaguanco 的不同音译。
+- **Canción de cuna para dormir a un niño**：又名 Vidala para dormir a un chango（ pobre）。
+- **Juanito Laguna remonta un barrilete**：曲作者一作 Iván Cosentino，Cancioneros 作 René Cosentino。
+- **La oncena**：作者次序各源不一：Cancioneros 作 Eduardo Lagos - Juan Goñi，Qobuz 分作 Goñi 词、Lagos 曲。
+- **Los machetes**：Cancioneros 专辑页仅署 Hermanos Núñez，Qobuz/Octavado 另署词作者 Ángel Petrocelli；又名 Danza de los machetes。
+- **Para cantarle a mi gente**：词作者 Héctor Negro 本名 Ismael Héctor Varela，部分来源以本名署名。
+- **La añera**：作者署名不一：多作 Arsenio Aguirre - Atahualpa Yupanqui，Discogs/Qobuz 作 Yupanqui 词、Nabor Córdoba 曲。
+- **Luna tucumana**：Pablo del Cerro 为尤潘基之妻 Paula Pepin 的笔名，部分来源以本名署名。
+- **Pobre mi negra**：专辑资料多标“Popular argentina（阿根廷民间歌）”，流媒体署名 Camino/Gómez Carrillo，按版权曲处理。
+- **Quien te amaba ya se va**：Discogs 曾署 Raúl A. Rodríguez，Cancioneros 与多数专辑资料作 Popular（民间）。
+- **Viva Jujuy**：Discogs 曾署 Sergio Villar，多数资料作 Rafael Rossi 编的传统拜莱西托。
+- **Avance español en San Lorenzo**：器乐曲，无歌词原文，故无原文链接与关键句；逐段说明据曲名与电影史实概括。
+- **Batalla de San Lorenzo**：器乐曲，无歌词原文，故无原文链接与关键句；逐段说明据曲名与电影史实概括。
+- **Canción de cuna de la torcaz**：曲名一作 torcaza。
+- **El fiero**：又名 Zamba del fiero。
+- **El santo de la espada**：器乐曲，无歌词原文，故无原文链接与关键句；逐段说明据曲名与电影史实概括。
+- **Gloria en Maipú**：器乐曲，无歌词原文，故无原文链接与关键句；逐段说明据曲名与电影史实概括。
+- **Guarden la luna**：Cancioneros 所载歌词有一处缺字（…），大意不受影响。
+- **La cruz del niño**：词作者一作 Carlos Alberto Ceretti（原版唱片资料），多数来源作 Hamlet Lima Quintana。
+- **La media luna**：乌纳穆诺1936年逝世，诗作在许多法域已入公共领域；阿切罗的曲仍受保护，故整首按版权曲处理。
+- **Navidad 2000**：1970年原版外，2013年《Siempre en Ti》收有1973年与 Los Arroyeños 的版本，系同一首歌。
+- **Picapedrero**：又作《Canción del picapedrero》。
+- **Romance de Remedios y San Martín**：器乐曲，无歌词；逐段大意据曲名与影片场景概括。
+- **San Martín y O'Higgins en Chacabuco**：器乐曲，无歌词；逐段大意据曲名与影片场景概括。
+- **Vals del libertador**：器乐曲，无歌词；逐段大意据曲名与影片场景概括。
+- **Bailecito de los hermanos**：器乐曲，无歌词；逐段大意据曲名与影片场景概括。
+- **Camino a las montañas**：器乐曲，无歌词；逐段大意据曲名与影片场景概括。
+- **Carnavalito de los jujeños**：器乐曲，无歌词；逐段大意据曲名与影片场景概括。
+- **Defensa de Violeta**：诗朗诵曲，索萨不演唱；1980年巴西现场版与下一首合为一轨。
+- **La carta**：原名《Los hambrientos piden pan》；与 Quilapayún 合唱。
+- **Las batallas**：器乐曲，无歌词；逐段大意据曲名与影片场景概括。
+- **Las guerrillas**：器乐曲，无歌词；逐段大意据曲名与影片场景概括。
+- **Los pueblos americanos**：链接页为 Quilapayún 版，内含帕拉原版歌词与各版本异同说明，并注明索萨遵循伊莎贝尔与安赫尔·帕拉的版本。
+- **Muerte del héroe**：器乐曲，无歌词；逐段大意据曲名与影片场景概括。
+- **Alcen la bandera**：原文链接为《南美清唱剧》乐谱集PDF，内含本曲歌词。
+- **Antiguos dueños de flechas**：又作《Antiguos dueños de las flechas》，通称《Indio Toba》；链接为 Jairo 版歌词谱，词曲同为卢纳—拉米雷斯。
+- **Campana de palo**：链接为专辑页，内含本曲歌词。
+- **Canta tu canción**：原文链接为《南美清唱剧》乐谱集PDF，内含本曲歌词。
+- **Canto vital**：未找到可靠歌词原文，逐段大意据公开介绍概括。
+- **Cruzando por la ciudad**：个别唱片数据库误标作者为卡图洛·卡斯蒂略—萨拉曼卡；Cancioneros、letras.com 与专辑曲目资料均作桑帕约，从后者。
+- **Es Sudamérica mi voz**：原文链接为《南美清唱剧》乐谱集PDF，内含本曲歌词。
+- **Hasta la victoria**：链接为专辑页，内含本曲歌词。
+- **Pampa del sur**：又作《Pampas del sur》；原文链接为乐谱集PDF，内含本曲歌词。
+- **A mi hermano Miguel**：巴列霍1938年逝世，诗作在许多法域已入公共领域；里特罗的曲仍受保护，故整首按版权曲处理。
+- **Arana**：又名 El manco Arana（独臂阿拉纳）；部分唱片目录只署 Pepe Núñez。
+- **El candidato**：本曲在专辑B面由格洛丽亚·马丁演唱，并非索萨演唱；未找到可靠歌词原文，逐段大意据公开介绍与引用片段概括，作者署名待核实。
+- **El cóndor vuelve**：曲作者一说 Eduardo Aragón，见学术引用；部分目录未署曲作者。
+- **Eso es así**：本曲在专辑B面由格洛丽亚·马丁演唱，并非索萨演唱；未找到可靠歌词原文，逐段大意据公开介绍概括，作者署名待核实。
+- **La canción de alguien que no quería marcharse**：本曲在专辑B面由格洛丽亚·马丁演唱，并非索萨演唱；题名各版略异；未找到可靠歌词原文，逐段大意据公开介绍概括，作者署名待核实。
+- **Mujer**：本曲在专辑B面由格洛丽亚·马丁演唱，并非索萨演唱；未找到可靠歌词原文，逐段大意据公开介绍概括，作者署名待核实。
+- **Mundo pequeño**：本曲在专辑B面由格洛丽亚·马丁演唱，并非索萨演唱；未找到可靠歌词原文，逐段大意据公开介绍概括，作者署名待核实。
+- **País cultural**：本曲在专辑B面由格洛丽亚·马丁演唱，并非索萨演唱；未找到可靠歌词原文，逐段大意据公开介绍概括，作者署名待核实。
+- **Si un hijo quieren de mí**：部分介绍误署词曲为 Ariel Ramírez／Juan L. Ortiz，唱片目录作 Leonardo Castillo／Ángel Ritro，从唱片目录。
+- **Terceto autóctono**：长曲约15分钟，为三段式民歌康塔塔。
+- **Algarrobo, algarrobal**：维达拉查耶拉（vidala chayera）体裁。
+- **Ay, este azul**：又名 Azul provinciano（省城之蓝）。
+- **Chacarera de un triste**：部分流媒体目录署 Julio Argentino Jerez，唱片目录作 Hermanos Simón，从唱片目录并存疑。
+- **Cuando estoy triste**：又名 Cajita de música（音乐盒）；原诗题为 Papel de lija（砂纸）。
+- **Drume negrito**：存疑：1975年EP《Niño de mañana》该轨多份目录作 Eliseo Grenet 的 Drume negrita，与1976年同名曲可能为同一首；本条按输入题名与尤潘基采集的传统摇篮曲 Duerme negrito 撰写，归属待协调者核对唱片。
+- **Duerme, mi tripón**：未找到可靠歌词原文全文页，逐段大意据公开介绍中引用的歌词片段概括；Cancioneros 作 Mi tripón。
+- **Niño de mañana**：未找到可靠歌词原文，逐段大意据公开介绍概括。
+- **Regreso a la tonada**：歌词页仅见开头片段，逐段大意据已见部分概括。
+- **Se equivocó la paloma**：又名 La paloma；原诗1941年发表于布宜诺斯艾利斯。
+- **Subo, subo / Bello jilguero**：两曲连唱为一轨；《我登高》词作者各目录说法不一，有的署 Manuel José Castilla。
+- **Drume negrita**：部分目录作 Ernesto Grenet，应为 Eliseo Grenet；与传统摇篮曲 Duerme negrito 是两首不同的歌，勿混。
+- **Indio**：秘鲁华尔兹（vals peruano）体裁，1966年作品。
+- **La Mamancy**：瓦伊诺（huayno）体裁；Mamancy 为克丘亚语式昵称。
+- **La trunca norte**：特伦卡为恰卡雷拉的变体体裁。
+- **Los pueblos de gesto antiguo**：流媒体简作 Pueblos de gesto antiguo；曲作者名一作 Tacúm Lazarte。歌词页仅见片段，逐段大意据已见部分概括。
+- **Muchacho pelador**：歌词页仅见片段，逐段大意据已见部分概括。
+- **Poema 15**：原诗出自《二十首情诗与一首绝望的歌》（1924）。
+- **Chacarera de las piedras**：又名 Y cantaban las piedras（石头在歌唱）。
+- **Guitarra, dímelo tú**：又名 Guitarra mía（我的吉他）。
+- **La arribeña**：歌词页为法译对照页，含西语原文片段；逐段大意据已见片段概括。
+- **La viajerita**：地名拼写各歌词源不一，转述中避开具体地名。
+- **O cio da terra**：葡萄牙语演唱。个别数据库误加 Jimmy Webb 署名，未采用。
+- **San Vicente**：葡萄牙语演唱；个别版本题名误拼 San Vincente。
+- **Cuando muere el angelito**：其他歌手版本多一段持烛守灵的引子，索萨版无此段，转述以索萨版为准。
+- **En la siesta**：部分版本题作 Juancito en la siesta。
+- **Ky Chororo**：题名释义有两说：一说 ky chororó 意为“划呀划”，一说为 tataupá 鸟鸣拟声（有作者自述支持后者），存疑并列。
+- **La paciencia pobrecita**：又名 Tejedoras。
+- **Antiguos dueños de las flechas**：出自1972年《Cantata Sudamericana》，又称 Indio Toba。
+- **Canción de las simples cosas**：题名词序各源略异（de las simples cosas / de las cosas simples），以输入为准。
+- **Cuando me acuerdo de mi país**：原作结尾为“despierto fusil”（醒来成步枪），索萨唱作“despierto clavel”（醒来成康乃馨），多源注明。
+- **El día que me quieras**：加德尔与勒佩拉均于1935-06-24在同一空难中去世。
+- **Fuego en Anymaná**：地名拼写 Anymaná / Animaná 并存；阿根廷审查版删去此曲。
+- **Gente humilde**：索萨唱西班牙语版（副歌保留葡萄牙语），与输入《Censurada》条目备注“葡萄牙语”不符，以实际演唱为准。
+- **Los mareados**：部分数据库另列 Raúl Doblas、Alberto Weisbach 为词作者。
+- **Polleritas**：组曲三段作者如上；部分来源只列其中三位。
+- **Santafesino de veras**：拼写 Santafesino / Santafecino 并存。
+- **Soy pan, soy paz, soy más**：索萨版唱 soy la que está por acá，原作作 soy el que está por acá。
+- **Como un pájaro libre**：1979年版曾被审查删去。
+- **Corazón maldito**：索萨版略去原作第三段。
+- **Doña Ubensa**：拼写亦作 Doña Ubenza。
+- **Guitarra enlunarada**：原作葡萄牙语，索萨唱缩减西班牙语版；词曲分工未核实，并列两名。
+- **La resentida**：作者拼写有 Ferro / Fierro 两说，以 Ferro 为主；个别数据库误署他人，未采用。
+- **María, María**：索萨唱西班牙语版；个别歌词源作“que nos alienta”。
+- **Me voy pa'l Mollar**：组曲署名分歧：部分来源署 Jorge Berchesi 与 Hugo De Sanctis，另有来源含 Margarita Palacios、传统成分等多人；构成不清，版权按受保护处理。
+- **Simplemente luz**：作者名拼写各源不一（De Sanctis / De Sanctus、Berchesi / Berchessi）。
+- **Tonada del otoño**：题名亦作 Tonada de otoño。
+- **Tríptico mocoví**：歌词原文见于教育专题页而非专门歌词站；词中莫科维语词汇拼写各版本略有出入。
+- **Corazón de estudiante**：原曲为葡萄牙语《Coração de estudante》，索萨唱西班牙语版；西语译者未核实。
+- **Mi abuela bailó la zamba**：个别资料误署 Saúl「Cuti」Carabajal；唱片与歌词站一致作 Carlos Carabajal 作词、Peteco Carabajal 作曲。
+- **Pequeña**：输入备注作「探戈」，实为1949年圆舞曲（vals）。
+- **Siembra**：原曲为葡萄牙语《Semeadura》，索萨唱西班牙语版；西语译者未核实。
+- **Vira viró**：原曲为葡萄牙语，索萨唱西班牙语版；个别歌词站另署 Edmundo Front，疑为西语版作者，未核实。
+- **Casamiento de negros**：民间风格作品，但作者明确为 Violeta Parra，按版权曲处理；《美洲之心》版结尾另加升天段。
+- **Cio da terra**：葡萄牙语原曲；专辑中另有索萨朗诵版一轨。
+- **Circo Marimbondo**：葡萄牙语原曲，本轨由 Milton Nascimento 领唱；题名亦见拼作 Maribondo。
+- **Los bailes de la vida**：原曲为葡萄牙语《Nos bailes da vida》，索萨唱西班牙语版；西语译者未核实。
+- **Quiero amar mi país**：题名亦作 Quiero amar a mi país。
+- **Agüita demorada**：署名作 Hermanos Núñez，词作者为 José「Pepe」Núñez。
+- **Cuando se muere un Cristiano**：题名中的 Cristiano 指逝者 Lucho Díaz 的名字谐音与身份，歌为悼念之作。
+- **Galopa, Murieta**：与本批 galopamurrieta 为同一首歌，题名拼写 Murieta/Murrieta 之异，交协调者合并处理。
+- **La mazamorra**：专辑题作 La mazamorra，流媒体与歌词站多作 Digo la mazamorra。
+- **Somos hoy**：词作者 Héctor Negro 本名 Ismael Héctor Varela，流媒体署名作后者。
+- **Barrio de la Cruz**：原曲为葡萄牙语《Brejo da Cruz》，索萨唱西班牙语版；西语译者未核实。
+- **El sueño de la vendimia**：流媒体版权署名作 José Ángel Guersenvaig / Jorge Antonio Viñas Berchessi，疑为作者本名。
+- **El manco Arana**：唱片署名作 Hermanos Núñez；另有1974年纽约现场录音，2024年发行。
+- **Tren a Cartagena**：专辑署名仅作 Luis Aravena；智利资料作博卡斯作词、阿拉韦纳作曲。
+- **Canciones y momentos**：原作葡语《Canções e momentos》，索萨唱西语译版。
+- **Despertar**：个别流媒体元数据误署他人；巴拉圭音乐资料与 Cancioneros 专辑页均署 Maneco Galeano 词曲。
+- **Oh, qué será**：原作葡语《O que será (À flor da terra)》，索萨与 Julia Zenko 合唱西语版。
+- **Taki Ongoy II**：出自 Víctor Heredia 概念专辑《Taki Ongoy》(1986)；尾段“Creo en mis dioses…”原属同作《Encuentro en Cajamarca》，索萨现场版连唱。
+- **Caruso**：索萨以意大利语原唱，副歌为那不勒斯方言。
+- **Encuentros y despedidas**：原作葡语《Encontros e despedidas》，索萨唱西语版。
+- **Sino**：原作葡语《Sina》(Djavan, 1982)；索萨西语版在部分目录作 Sina，本专辑作 Sino，并以此为专辑名。
+- **Caserón de tejas**：常归入探戈曲目，实为克里奥尔华尔兹（vals criollo）。
+- **De fiesta en fiesta**：个别专辑页把嘉宾 Peteco Carabajal 列入作者；民谣资料作 Carlos Carabajal 词、Hermanos Ríos 曲。
+- **Fragilidad**：原作 Sting《Fragile》(1987)，西语版署名 Roberto Livi。
+- **Mon amour**：与作者 Nilda Fernández 合唱；原作另有法语歌词，索萨唱西语版。
+- **Por un solo gesto de amor**：部分数据库另署 Ariel Guillermo Espínola 与 Ariel Leira 共同创作。
+- **Serenatero de bombos**：作者全名 Adolfo Nicolás Cabral 与 Ricardo Luis Novo；个别目录只署 Ica Novo。
+- **Calle angosta**：个别数据库另署 Alfredo Alfonso 共同创作；Cancioneros 等民谣资料作 José A. Zavala 词曲。
+- **El otro país**：索萨版含“Como dicho al pasar…”引子，个别目录以此首句为题。
+- **Escondido en mi país**：亦作《Escondido de mi país (o mi país escondido)》。
+- **La Navidad de Luis**：专辑附赠曲，与作者 León Gieco 合唱；歌作于1972年。
+- **Milonga por él**：献给乌拉圭歌者 Alfredo Zitarrosa；作者曾任其吉他手。
+- **Ojos azules**：作者归属有争议：亦有资料署玻利维亚的 Gilberto Rojas Enríquez，或视为安第斯口头传统；索萨版标注玻利维亚瓦伊诺。
+- **Un pedazo de mi sangre**：出自 Víctor Heredia 概念专辑《Taki Ongoy》；本批 occurrence 为《Escondido en mi país》(1996)，与作者合唱。
+- **Viejas promesas**：个别歌词页个别词有异文（如 luz/voz espiritual），大意一致。
+- **Ñare Bainolec**：题名与首段为原住民语；输入备注作瓜拉尼语，公开歌词页未注明语种，待核。拼写亦作 Ñaré Bainolec。
+- **Cerca de la revolución**：本版查理·加西亚献声。
+- **Como mata el viento norte**：歌词页为个人歌词收藏页，含本歌全文。
+- **Cuchillos**：部分来源作单数 Cuchillo，本专辑作 Cuchillos。
+- **El tuerto y los ciegos**：本版查理·加西亚献声；个别歌词页题作 De tuertos y ciegos。
+- **Los sobrevivientes**：阿尔弗雷多·阿尔孔客串。
+- **Como urpillita perdida**：题名拼写有 urpillita/urpilita 两式；歌词页作 urpilita。
+- **Déjame que me vaya**：阿根廷口语重音在第二音节，亦拼 Dejame。
+- **Pueblero de allá ité**：歌词混有瓜拉尼语词汇，个别词拼写各版有异。
+- **Zamba por vos**：部分版本误题 Zamba para vos。
+- **Agnus Dei**：与《Navidad Nuestra》同页收录全文。
+- **Credo**：节奏为 chacarera trunca。
+- **El Nacimiento**：《Navidad Nuestra》第3首。
+- **Gloria**：节奏为 carnavalito-yaraví。
+- **Kyrie**：节奏为 vidala-baguala。
+- **La Anunciación**：《Navidad Nuestra》第1首，chamamé 节奏，含瓜拉尼语词汇。
+- **La Huida**：《Navidad Nuestra》第6首。
+- **La Peregrinación**：《Navidad Nuestra》第2首。
+- **Los Pastores**：《Navidad Nuestra》第4首。
+- **Los Reyes Magos**：《Navidad Nuestra》第5首。
+- **Sanctus**：节奏为 carnaval cochabambino。
+- **Botecitos de papel**：个别词各版有异，如 rumor/humor de chamamé。
+- **Ñangapiri**：题名亦拼 Ñangapirí，植物名。
+- **Buenos Aires (de tus amores)**：本专辑中本曲主要由莱昂·希埃科演唱，索萨为三人合作专辑成员。个别来源题作 de mis amores。
+- **El adiós**：又名 Zamba del adiós；本专辑中由莱昂·希埃科与维克托·埃雷迪亚演唱。
+- **Niños de plástico**：个别目录作 Niñas de plástico；歌词原文为 Niños。
+- **Ídolo de los quemados**：标题中 quemados 为俚语，指被生活烧焦的边缘人，非字面烧伤。
+- **A mis hermanos heridos**：2005年为国际版/数字版附赠曲，阿根廷原版无此曲。
+- **Cantor del obraje**：又名 Canción del obraje。
+- **El olvidau**：又名 Chacarera del olvidao；olvidau 为方言拼写。
+- **Lapachos en primavera**：亦作 Primavera en los lapachos。
+- **Solo pa' bailarla**：又名 La simple。
+- **Y la milonga lo sabe**：又名 A veces canta en milongas；为献给 Alfredo Zitarrosa 之作。
+- **Agua, fuego, tierra y viento**：词序亦作 Agua, tierra, fuego y viento。
+- **Coração vagabundo**：葡萄牙语演唱。
+- **Desarma y sangra**：原为 Serú Girán 乐队曲目，词曲为 Charly García。
+- **Donde termina el asfalto**：词曲分工各来源标注不一（或作 Dumit 词、Coqui 曲，或反之），暂并列。
+- **El ángel de la bicicleta**：词 León Gieco、曲 Luis Gurevich，两人合作；个别目录只记一人。
+- **Insensatez**：索萨唱西班牙语版；原曲为葡萄牙语。
+- **La luna llena**：亦作 Luna llena。
+- **La soledad**：作者为 Pablo Milanés，合唱者 Pedro Guerra 并非作者；此曲为国际版附赠。
+- **Misionera**：个别来源只记 Luiz Carlos Borges 一人。
+- **O que será? (À flor da terra)**：葡萄牙语演唱；此歌另有“À flor da pele”等版本，本条为 À flor da terra 版。
+- **Parao**：Parao 为口语省略，即 parado（站着）。
+- **Pájaro de rodillas**：个别目录作单数 Pájaro de rodilla。
+- **Sea**：标题 Sea 为动词“愿它如此”，非“大海”；中文暂译沿用输入，建议协调者改译如《就这样吧》。
+- **Violetas para Violeta**：版权登记为 Joaquín Sabina 与 Violeta Parra 共同署名，因歌中引用帕拉诗句。
+- **Y así y así**：亦作 Y así, así。
+- **La Celedonia Batista**：现场版含索萨的口头介绍，开场白据公开转录概括。
+- **Canción de lejos**：1974年单曲，另一面为《Corazón》。
+- **Corazón**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。1974年单曲，另一面为《Canción de lejos》。
+- **Canoitas tristes**：作曲署名据流媒体专辑信息为Ciro Rodolfo Ovejero，多数资料仅署瓜拉尼，待进一步核实。
+- **Guitarra de medianoche**：单曲年份各源作1972或1973，Cancioneros作1973。
+- **La diablera**：题名虽为阴性，歌词主角为男性伐木工（diablero）；中文暂译“女魔”易误解，建议协调者考虑改译。单曲年份各源作1970或1971。
+- **Nanourisma**：未找到可靠歌词原文（希腊语），逐段大意据公开介绍概括；关键句仅引题名。流媒体元数据曾误署作者为Theodorakis-Virvos，专辑资料作Hadjidakis-Gatsos，以后者为准。
+- **Sacame chacarera**：题名Sacame为阿根廷口语命令式，意为“替我带走/让我摆脱”，暂译“让我跳恰卡雷拉”与原意有出入，建议协调者考虑改译。
+- **Siempre en ti**：词作者署名各源作José Luis Martí或José Martí，非古巴诗人何塞·马蒂，勿混淆。
+- **Sol negro**：原词为葡萄牙语，关键句保留原文。
+- **Vidala del ultimo dia**：词作者署名：Cancioneros作Raúl Galán，流媒体元数据作Eloísa A. de Galán，待核实。id按规则去重音。
+- **Amarse como antes**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。词作者署名据专辑元数据。
+- **Cólera**：公开转录疑有听写误差（如inaudible标注），题名与歌词内容的对应关系待核实，逐段大意据转录谨慎概括。
+- **El amor después del amor**：未找到可靠歌词原文链接（检索受限），逐段大意据公开介绍概括。
+- **El pregón de las flores**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。
+- **Ni na no**：未找到可靠歌词原文与确切出处，逐段大意据公开介绍概括。
+- **Pensando en ti**：部分歌词站把莱尔内尔另一首《Tal vez otro día》的歌词误标为本曲，本条以Cancioneros所载索萨版为准。
+- **Pobre patria**：原曲为意大利语《Povera patria》，索萨唱西语改编版。
+- **Viento sur**：原作为散文诗，索萨版为演唱/朗诵式演绎，逐段按诗节概括。
+- **Yo canto porque tengo vida**：原曲为德语，索萨唱西语版并夹德语段落。
+- **Zamba del carnaval**：词作者署名存争议，见author字段。
+- **Ángel**：原曲为德语《Engel》，索萨唱西语版；转录个别词句疑有听写误差。
+- **Alma de rezabaile**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。
+- **Caja de música**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。
+- **Como Adán**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。
+- **Gira y gira**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。
+- **Lucerito**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。
+- **Chacarera del olvidao**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。
+- **Solo para mí**：未找到可靠歌词原文，逐段大意据公开介绍概括；关键句仅引题名。词曲分工据专辑署名惯例，待核实。
+- **Entrevista**：访谈口述曲目，无歌词；未核实访谈逐字稿，内容构成据专辑介绍概括。
