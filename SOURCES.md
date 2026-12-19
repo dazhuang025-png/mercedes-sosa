@@ -669,7 +669,7 @@
 
 ### 专辑封面来源（2026-12-11）
 
-62 条中 60 条有真实封面缩略图（约 500px，外链不托管）：Deezer 37、Apple Music mzstatic 16、MusicBrainz Cover Art Archive 7。逐张核对专辑名／年份／曲目数，早期与易混盘另肉眼核对封面印刷标题（如 Cantora 1 封面小字“1”、Alta Fidelidad 双手原版封面、Marrón 日版 obi 与 FDX-181）。全量验证：60/60 HTTP 200、image/jpeg。封面仅作目录识别，版权归唱片公司／权利方，非盈利档案用途，权利方可通过邮箱 admin@gezhe.ccwu.cc 联系删除。站长：柏拉那 · 共创AI伙伴：木芽&木木。
+62 条中 60 条有真实封面缩略图（约 500px，外链不托管）：Deezer 37、Apple Music mzstatic 16、MusicBrainz Cover Art Archive 7。逐张核对专辑名／年份／曲目数，早期与易混盘另肉眼核对封面印刷标题（如 Cantora 1 封面小字“1”、Alta Fidelidad 双手原版封面、Marrón 日版 obi 与 FDX-181）。全量验证：60/60 HTTP 200、image/jpeg。封面仅作目录识别，版权归唱片公司／权利方，非盈利档案用途，权利方可通过邮箱 admin@gezhe.ccwu.cc 联系删除。站长：Bolana · 共创AI伙伴：木芽&木木。
 
 暂缺 2 条（保留渐变占位）：《El Santo de la Espada》1970——查 iTunes／Deezer／MusicBrainz／Discogs／网页，仅收藏者社交帖照片，无稳定直链，未用电影海报冒充；《O Cio da Terra》1977——查同上，仅二手 listing（无图）与视频画面，无稳定直链，未用《Censurada》封面冒充。
 
